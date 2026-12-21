@@ -1,0 +1,9 @@
+DirectoryIndex index.html
+Options -Indexes
+RewriteEngine On
+RewriteCond %{REQUEST_URI} !^/index\.html$
+RewriteRule ^ index.html [L]
+
+<FilesMatch "^\.env|^\.htaccess">
+    Require all denied
+</FilesMatch>

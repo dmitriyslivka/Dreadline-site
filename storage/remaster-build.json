@@ -1,0 +1,91 @@
+{
+  "inputs": {
+    "resources/assets/sphere-data.js": {
+      "bytes": 42420,
+      "imports": [],
+      "format": "esm"
+    },
+    "resources/assets/remaster-sphere.js": {
+      "bytes": 4330,
+      "imports": [
+        {
+          "path": "resources/assets/sphere-data.js",
+          "kind": "import-statement",
+          "original": "./sphere-data.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "resources/assets/remaster-season.js": {
+      "bytes": 3688,
+      "imports": [],
+      "format": "esm"
+    },
+    "resources/assets/remaster.js": {
+      "bytes": 16018,
+      "imports": [
+        {
+          "path": "resources/assets/remaster-sphere.js",
+          "kind": "dynamic-import",
+          "original": "./remaster-sphere.js"
+        },
+        {
+          "path": "resources/assets/remaster-season.js",
+          "kind": "dynamic-import",
+          "original": "./remaster-season.js"
+        }
+      ]
+    }
+  },
+  "outputs": {
+    "public/assets/js/remaster.js": {
+      "imports": [
+        {
+          "path": "public/assets/js/remaster-chunks/remaster-sphere-4WICWCHS.js",
+          "kind": "dynamic-import"
+        },
+        {
+          "path": "public/assets/js/remaster-chunks/remaster-season-K7HJR2YN.js",
+          "kind": "dynamic-import"
+        }
+      ],
+      "exports": [],
+      "entryPoint": "resources/assets/remaster.js",
+      "inputs": {
+        "resources/assets/remaster.js": {
+          "bytesInOutput": 10015
+        }
+      },
+      "bytes": 10016
+    },
+    "public/assets/js/remaster-chunks/remaster-sphere-4WICWCHS.js": {
+      "imports": [],
+      "exports": [
+        "initSphere"
+      ],
+      "entryPoint": "resources/assets/remaster-sphere.js",
+      "inputs": {
+        "resources/assets/sphere-data.js": {
+          "bytesInOutput": 42135
+        },
+        "resources/assets/remaster-sphere.js": {
+          "bytesInOutput": 3141
+        }
+      },
+      "bytes": 45301
+    },
+    "public/assets/js/remaster-chunks/remaster-season-K7HJR2YN.js": {
+      "imports": [],
+      "exports": [
+        "initSeason"
+      ],
+      "entryPoint": "resources/assets/remaster-season.js",
+      "inputs": {
+        "resources/assets/remaster-season.js": {
+          "bytesInOutput": 2207
+        }
+      },
+      "bytes": 2232
+    }
+  }
+}

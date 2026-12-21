@@ -1,0 +1,45 @@
+-- Actual, administrator-managed vacancies. No demo openings are inserted.
+CREATE TABLE IF NOT EXISTS career_vacancies (
+    id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    slug VARCHAR(120) NOT NULL,
+    title_uk VARCHAR(180) NOT NULL DEFAULT '', title_en VARCHAR(180) NOT NULL DEFAULT '',
+    summary_uk VARCHAR(360) NOT NULL DEFAULT '', summary_en VARCHAR(360) NOT NULL DEFAULT '',
+    department VARCHAR(32) NOT NULL DEFAULT 'other', game VARCHAR(80) NULL,
+    engagement VARCHAR(24) NOT NULL DEFAULT 'unspecified',
+    work_format VARCHAR(24) NOT NULL DEFAULT 'unspecified',
+    location_uk VARCHAR(180) NULL, location_en VARCHAR(180) NULL,
+    reward_uk VARCHAR(500) NULL, reward_en VARCHAR(500) NULL,
+    time_uk VARCHAR(500) NULL, time_en VARCHAR(500) NULL,
+    responsibilities_uk TEXT NULL, responsibilities_en TEXT NULL,
+    requirements_uk TEXT NULL, requirements_en TEXT NULL,
+    offer_uk TEXT NULL, offer_en TEXT NULL,
+    application_note_uk TEXT NULL, application_note_en TEXT NULL,
+    status VARCHAR(16) NOT NULL DEFAULT 'draft',
+    published_at DATETIME NULL, closes_at DATETIME NULL,
+    created_by BIGINT UNSIGNED NULL, updated_by BIGINT UNSIGNED NULL,
+    created_at DATETIME NOT NULL, updated_at DATETIME NOT NULL, archived_at DATETIME NULL,
+    UNIQUE KEY career_vacancies_slug_unique (slug),
+    KEY career_vacancies_public_index (status, archived_at, closes_at),
+    CONSTRAINT career_vacancies_creator_fk FOREIGN KEY (created_by) REFERENCES users(id) ON DELETE SET NULL,
+    CONSTRAINT career_vacancies_editor_fk FOREIGN KEY (updated_by) REFERENCES users(id) ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS career_applications (
+    id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    reference VARCHAR(24) NOT NULL,
+    kind VARCHAR(24) NOT NULL,
+    vacancy_id BIGINT UNSIGNED NULL, applicant_user_id BIGINT UNSIGNED NULL,
+    name VARCHAR(120) NOT NULL, contact VARCHAR(190) NOT NULL,
+    project_name VARCHAR(160) NULL, portfolio_url VARCHAR(500) NULL,
+    experience TEXT NULL, availability VARCHAR(500) NULL, message TEXT NOT NULL,
+    locale VARCHAR(2) NOT NULL, consent_version VARCHAR(50) NOT NULL, consented_at DATETIME NOT NULL,
+    status VARCHAR(24) NOT NULL DEFAULT 'new',
+    internal_note TEXT NULL, assigned_admin_id BIGINT UNSIGNED NULL,
+    created_at DATETIME NOT NULL, updated_at DATETIME NOT NULL,
+    UNIQUE KEY career_applications_reference_unique (reference),
+    KEY career_applications_queue_index (status, created_at),
+    KEY career_applications_vacancy_index (vacancy_id, created_at),
+    CONSTRAINT career_applications_vacancy_fk FOREIGN KEY (vacancy_id) REFERENCES career_vacancies(id) ON DELETE SET NULL,
+    CONSTRAINT career_applications_user_fk FOREIGN KEY (applicant_user_id) REFERENCES users(id) ON DELETE SET NULL,
+    CONSTRAINT career_applications_assignee_fk FOREIGN KEY (assigned_admin_id) REFERENCES users(id) ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

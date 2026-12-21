@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090e0e">
+  <title>КПК — симуляция событий Зоны</title>
+  <link rel="preload" href="assets/zone-terrain.webp" as="image" type="image/webp">
+  <link rel="stylesheet" href="prototype.css">
+  <script src="prototype.js" defer></script>
+</head>
+<body>
+  <main class="prototype">
+    <header class="prototype-header">
+      <div class="heading-lockup">
+        <span class="signal-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <div>
+          <p class="prototype-kicker">KRAI NETWORK · ЛОКАЛЬНАЯ СИМУЛЯЦИЯ</p>
+          <h1>КПК: события Зоны</h1>
+        </div>
+      </div>
+      <p class="prototype-note">Сценарий <strong>05:00</strong><span>·</span> NPC действуют независимо от PLAYER · локальная симуляция</p>
+    </header>
+
+    <section class="pda-capture" id="pdaCapture" aria-label="Игровой экран КПК с симуляцией событий">
+      <header class="screen-topline">
+        <div class="screen-brand"><span class="screen-brand-icon" aria-hidden="true">К</span><span>ZONE PDA <small>FIELD SIMULATION</small></span></div>
+        <div class="screen-status"><span class="online-dot" aria-hidden="true"></span><span id="phaseLabel">ЗОНА СПОКОЙНА</span><span class="status-divider">/</span><span>A-LIFE · NPC НЕ ЖДУТ PLAYER</span></div>
+        <div class="screen-clock"><span id="scenarioClock">00:00</span><span class="clock-divider">/</span><span>05:00</span></div>
+      </header>
+
+      <div class="screen-body">
+        <aside class="faction-rail" aria-label="Условные обозначения фракций">
+          <div class="rail-heading"><span>КОНТАКТЫ</span><span>NPC</span></div>
+          <ul class="faction-list">
+            <li><i class="faction-dot free" aria-hidden="true"></i><span>Вольные</span><b>04</b></li>
+            <li><i class="faction-dot military" aria-hidden="true"></i><span>Военные</span><b>05</b></li>
+            <li><i class="faction-dot duty" aria-hidden="true"></i><span>Долг</span><b>04</b></li>
+            <li><i class="faction-dot freedom" aria-hidden="true"></i><span>Свобода</span><b>04</b></li>
+            <li><i class="faction-dot mercenary" aria-hidden="true"></i><span>Наёмники</span><b>03</b></li>
+            <li><i class="faction-dot scientists" aria-hidden="true"></i><span>Учёные</span><b>02</b></li>
+            <li><i class="faction-dot bandit" aria-hidden="true"></i><span>Бандиты</span><b>04</b></li>
+            <li><i class="faction-dot monolith" aria-hidden="true"></i><span>Монолит</span><b>03</b></li>
+          </ul>
+          <div class="rail-divider"></div>
+          <div class="rail-heading"><span>СЛОИ КПК</span></div>
+          <div class="layer-list">
+            <span><i class="layer-glyph glyph-convoy" aria-hidden="true"></i>Конвои</span>
+            <span><i class="layer-glyph glyph-anomaly" aria-hidden="true"></i>Аномалии</span>
+            <span><i class="layer-glyph glyph-danger" aria-hidden="true"></i>Опасность</span>
+            <span><i class="layer-glyph glyph-shelter" aria-hidden="true"></i>Укрытия</span>
+          </div>
+          <div class="player-key"><i aria-hidden="true"></i><span>PLAYER</span></div>
+        </aside>
+
+        <div class="map-column">
+          <div class="map-stage" id="mapStage">
+            <svg id="zoneMap" viewBox="0 0 1000 562" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="mapTitle mapDescription">
+              <title id="mapTitle">Карта событий Зоны</title>
+              <desc id="mapDescription">Условная карта сверху. Движущиеся метки NPC и игрока, конвой, укрытия, аномалия и волна выброса являются локальной визуальной симуляцией.</desc>
+              <defs>
+                <linearGradient id="emissionWash" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#d82023" stop-opacity=".36"></stop>
+                  <stop offset=".72" stop-color="#8c171a" stop-opacity=".18"></stop>
+                  <stop offset="1" stop-color="#581014" stop-opacity=".02"></stop>
+                </linearGradient>
+                <filter id="waveGlow" x="-20%" y="-100%" width="140%" height="300%">
+                  <feGaussianBlur stdDeviation="4" result="blur"></feGaussianBlur>
+                  <feMerge><feMergeNode in="blur"></feMergeNode><feMergeNode in="SourceGraphic"></feMergeNode></feMerge>
+                </filter>
+              </defs>
+
+              <g id="terrainLayer">
+                <image id="terrainImage" href="assets/zone-terrain.webp" x="0" y="0" width="1000" height="562" preserveAspectRatio="none"></image>
+                <rect class="map-vignette" x="0" y="0" width="1000" height="562"></rect>
+                <g class="map-labels" aria-hidden="true">
+                  <text x="742" y="176">ЧАЭС</text>
+                  <text x="76" y="126">СТАРЫЙ БАР</text>
+                  <text x="770" y="390">ПРИПЯТЬ</text>
+                  <text x="340" y="438">КРАСНЫЙ ЛЕС</text>
+                  <text x="510" y="335">БОЛОТА</text>
+                </g>
+                <path class="terrain-road-highlight" d="M0 216 C140 208 155 280 304 252 S506 210 622 250 S812 344 1000 312"></path>
+                <g class="duty-base" transform="translate(205 151)" aria-label="База Долга у Старого Бара">
+                  <circle class="duty-base-ring" r="25"></circle>
+                  <path class="duty-base-shield" d="M0-14 L12-9 V1 C12 9 6 14 0 17 C-6 14-12 9-12 1 V-9 Z"></path>
+                  <path class="duty-base-mark" d="M-6 0 H6 M0-6 V6"></path>
+                  <text class="duty-base-label" x="18" y="-17">ДОЛГ · БАЗА</text>
+                </g>
+              </g>
+
+              <g id="staticMapMarks">
+                <path id="convoyRoute" class="route-line" d="M24 248 C138 227 210 270 302 258 S469 224 563 248 S737 318 976 306"></path>
+                <path class="river-line" d="M570 -20 C516 48 536 119 491 171 S487 281 535 334 S592 441 544 590"></path>
+                <g class="shelter-mark" transform="translate(164 414)">
+                  <circle class="shelter-halo" r="20"></circle><path d="M-10 1 L0-9 L10 1 V10 H-7 V2 H1 V10" class="shelter-icon"></path>
+                </g>
+                <g class="shelter-mark" transform="translate(404 146)">
+                  <circle class="shelter-halo" r="20"></circle><path d="M-10 1 L0-9 L10 1 V10 H-7 V2 H1 V10" class="shelter-icon"></path>
+                </g>
+                <g class="shelter-mark" transform="translate(824 286)">
+                  <circle class="shelter-halo" r="20"></circle><path d="M-10 1 L0-9 L10 1 V10 H-7 V2 H1 V10" class="shelter-icon"></path>
+                </g>
+                <g class="shelter-mark" transform="translate(823 475)">
+                  <circle class="shelter-halo" r="20"></circle><path d="M-10 1 L0-9 L10 1 V10 H-7 V2 H1 V10" class="shelter-icon"></path>
+                </g>
+                <g class="anomaly-mark" transform="translate(295 352)" tabindex="0" role="button" aria-label="Аномальное поле: наведите курсор или нажмите Tab, чтобы посмотреть данные">
+                  <circle r="35" class="anomaly-ring"></circle><circle r="22" class="anomaly-ring anomaly-ring-inner"></circle>
+                  <path d="M0-13 C9-13 11-3 4 1 C-4 5 5 13 11 6 M-2-9 C-9-4-6 2 0 3 C7 5 5 12-1 14" class="anomaly-swirl"></path>
+                </g>
+              </g>
+
+              <g id="eventZone" class="event-zone" visibility="hidden" aria-hidden="true">
+                <circle id="eventRadius" r="88"></circle>
+                <circle class="event-radius-inner" r="79"></circle>
+                <circle class="event-anchor" r="5"></circle>
+                <path d="M0-101 V-88 M0 88 V101 M-101 0 H-88 M88 0 H101" class="radius-ticks"></path>
+                <g id="eventTag" transform="translate(-91 -117)">
+                  <path d="M0 0 H182 V25 H0 Z" class="event-tag-bg"></path>
+                  <text id="eventCode" x="10" y="17">EVENT / WAITING</text>
+                </g>
+              </g>
+
+              <g id="emissionLayer" visibility="hidden" aria-hidden="true">
+                <path id="emissionFill" fill="url(#emissionWash)"></path>
+                <path id="emissionFrontGlow" class="emission-front-glow" fill="none" filter="url(#waveGlow)"></path>
+                <path id="emissionFront" class="emission-front" fill="none"></path>
+                <g id="frontArrows" class="front-arrows"></g>
+              </g>
+
+              <g id="dynamicGroups">
+                <g id="actors"></g>
+                <g id="convoyUnits"></g>
+                <g id="helicopter" class="helicopter" visibility="hidden" aria-label="Вертолёт">
+                  <g class="heli-rotor"><path d="M-21 0 H21 M0-21 V21"></path></g>
+                  <path class="heli-body" d="M-10-3 Q-4-9 6-5 L12 0 L6 5 Q-5 8-10 3 L-17 5 L-18 2 L-12 0 L-18-2 L-17-5 Z"></path>
+                  <circle class="heli-glass" cx="7" cy="0" r="2"></circle>
+                  <text x="0" y="-18" class="unit-label">NPC / ВОЗДУХ</text>
+                </g>
+                <g id="tracers"></g>
+                <g id="deathMarks"></g>
+                <g id="lootMarks"></g>
+                <g id="playerMarker" transform="translate(338 474)" aria-label="Игрок">
+                  <circle class="player-pulse" r="16"></circle>
+                  <path class="player-arrow" d="M0-11 L7 8 L0 5 L-7 8 Z"></path>
+                  <text x="15" y="-10" class="player-label">PLAYER</text>
+                  <text x="15" y="2" class="player-sub-label">YOU</text>
+                </g>
+              </g>
+            </svg>
+
+            <div class="map-coordinates" aria-hidden="true"><span>N ↑</span><span>СЕКТОР 04 / 12</span><span>УСЛОВНАЯ КАРТА</span></div>
+            <div class="map-toast" id="mapToast" role="status" aria-live="polite"></div>
+            <div class="anomaly-preview" id="anomalyPreview" role="status" hidden>
+              <div class="anomaly-preview__image" aria-hidden="true"></div>
+              <div class="anomaly-preview__copy"><b>ANOMALY / FIELD</b><span>Гравитационное поле. Сканирование КПК нестабильно.</span></div>
+            </div>
+            <div class="map-status-note"><span class="map-status-dot"></span><span id="mapStatus">НАБЛЮДЕНИЕ · ЛОКАЛЬНЫЙ СЦЕНАРИЙ</span></div>
+          </div>
+          <aside class="event-inspector" aria-label="Выбранное событие">
+            <div class="inspector-top"><span class="event-kicker" id="eventCategory">СЛЕДИТЕ ЗА СИТУАЦИЕЙ</span><span class="npc-chip">NPC</span></div>
+            <h2 id="eventTitle">Конвой движется по маршруту</h2>
+            <p id="eventDescription">Отряд NPC следует через сектор. Вы можете пройти мимо или вмешаться в событие.</p>
+            <div class="inspector-state"><span id="playerState">PLAYER · НАБЛЮДАЕТ</span><span id="eventRisk">СИТУАЦИЯ НЕИЗВЕСТНА</span></div>
+            <div class="event-actions">
+              <button class="action-button action-quiet" id="passEvent" type="button">Пройти мимо</button>
+              <button class="action-button action-primary" id="joinEvent" type="button">Вмешаться</button>
+            </div>
+            <div class="loot-actions" id="lootActions" hidden>
+              <span>ДОБЫЧА · ВЫБЕРИ ОБЪЕКТ</span>
+              <div>
+                <button type="button" data-loot="ящик">Ящик</button>
+                <button type="button" data-loot="машина">Машина</button>
+                <button type="button" data-loot="тела">Тела</button>
+              </div>
+            </div>
+            <button class="shelter-action" id="seekShelter" type="button" hidden>Увести PLAYER в укрытие</button>
+          </aside>
+          <div class="screen-bottomline">
+            <span id="scenarioSeed">SEED / ----</span>
+            <span class="signal-meter" aria-label="Условный сигнал"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+            <span id="screenMessage">ПОЛЕВОЙ СИГНАЛ СТАБИЛЕН</span>
+          </div>
+        </div>
+      </div>
+      <div class="screen-noise" id="screenNoise" aria-hidden="true"></div>
+    </section>
+
+    <section class="demo-controls" aria-label="Управление прототипом">
+      <div class="control-row">
+        <div class="playback-controls">
+          <button class="control-button play-button" id="togglePlayback" type="button"><span class="control-icon" aria-hidden="true">Ⅱ</span><span id="playLabel">Пауза</span></button>
+          <button class="control-button" id="newScenario" type="button"><span class="control-icon" aria-hidden="true">↻</span>Новый сценарий</button>
+          <button class="control-button" id="speedToggle" type="button">Скорость 1×</button>
+        </div>
+        <div class="jump-controls">
+          <button class="jump-button" id="jumpConvoy" type="button">Показать конвой</button>
+          <button class="jump-button" id="jumpBarAssault" type="button">Атака у Старого Бара</button>
+          <button class="jump-button jump-emission" id="jumpEmission" type="button">Показать выброс</button>
+        </div>
+      </div>
+      <label class="timeline-control" for="timeline">
+        <span>СЦЕНАРИЙ</span>
+        <input id="timeline" type="range" min="0" max="300" step="1" value="0" aria-label="Время сценария">
+        <span id="timelineValue">00:00 / 05:00</span>
+      </label>
+    </section>
+
+    <section class="event-journal" aria-label="Журнал событий симуляции">
+      <div class="journal-heading"><h2>Полевой журнал</h2><span>ПОСЛЕДНИЕ ДЕЙСТВИЯ</span></div>
+      <ol id="journalEntries" aria-live="polite"></ol>
+    </section>
+
+    <p class="simulation-disclaimer">A-Life-подобное поведение здесь показано локально: NPC действуют без участия PLAYER, но это не реальные данные сервера и не подключение к игровому миру. Для экономии ресурсов симуляция приостанавливается, пока блок КПК вне экрана.</p>
+  </main>
+</body>
+</html>

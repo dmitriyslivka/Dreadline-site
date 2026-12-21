@@ -1,0 +1,171 @@
+[
+  {
+    "viewport": "390x844",
+    "brokenImages": [],
+    "font": "Onest, system-ui, sans-serif",
+    "h1": "Стан серверів",
+    "overflow": false,
+    "path": "/monitoring"
+  },
+  {
+    "viewport": "390x844",
+    "brokenImages": [],
+    "font": "Onest, system-ui, sans-serif",
+    "h1": "Rush X10",
+    "overflow": false,
+    "path": "/modes/rust-x10-plus"
+  },
+  {
+    "viewport": "390x844",
+    "brokenImages": [],
+    "font": "Onest, system-ui, sans-serif",
+    "h1": "Welcome back",
+    "overflow": false,
+    "path": "/en/login"
+  },
+  {
+    "viewport": "390x844",
+    "brokenImages": [],
+    "font": "Onest, system-ui, sans-serif",
+    "h1": "Магазин мережі",
+    "overflow": false,
+    "path": "/store"
+  },
+  {
+    "viewport": "320x760",
+    "brokenImages": [],
+    "h1": "Українська мережаігрових серверів.",
+    "menuName": "Меню",
+    "overflow": false,
+    "path": "/"
+  },
+  {
+    "viewport": "320x760",
+    "brokenImages": [],
+    "h1": "Rush X10",
+    "menuName": "Меню",
+    "overflow": false,
+    "path": "/modes/rust-x10-plus"
+  },
+  {
+    "viewport": "320x760",
+    "brokenImages": [],
+    "h1": "Welcome back",
+    "menuName": "Menu",
+    "overflow": false,
+    "path": "/en/login"
+  },
+  {
+    "viewport": "320x760",
+    "brokenImages": [],
+    "h1": "Правила KRAI NETWORK",
+    "menuName": "Меню",
+    "overflow": false,
+    "path": "/rules"
+  },
+  {
+    "viewport": "768x1024",
+    "brokenImages": [],
+    "h1": "Українська мережа ігрових серверів.",
+    "overflow": false,
+    "path": "/"
+  },
+  {
+    "viewport": "768x1024",
+    "brokenImages": [],
+    "h1": "Знайди свій сервер",
+    "overflow": false,
+    "path": "/servers"
+  },
+  {
+    "viewport": "768x1024",
+    "brokenImages": [],
+    "h1": "Стан серверів",
+    "overflow": false,
+    "path": "/monitoring"
+  },
+  {
+    "viewport": "768x1024",
+    "brokenImages": [],
+    "h1": "KRAI ZONE · STALKER RP",
+    "overflow": false,
+    "path": "/modes/dayz-stalker-rp"
+  },
+  {
+    "viewport": "768x1024",
+    "brokenImages": [],
+    "h1": "Більше світів. Більше людей поруч.",
+    "overflow": false,
+    "path": "/partners"
+  },
+  {
+    "viewport": "768x1024",
+    "brokenImages": [],
+    "h1": "Долучитися до команди",
+    "overflow": false,
+    "path": "/opportunities/careers"
+  },
+  {
+    "viewport": "768x1024",
+    "brokenImages": [],
+    "h1": "Новини мережі",
+    "overflow": false,
+    "path": "/news"
+  },
+  {
+    "viewport": "768x1024",
+    "brokenImages": [],
+    "h1": "Welcome back",
+    "overflow": false,
+    "path": "/en/login"
+  },
+  {
+    "viewport": "1440x1100",
+    "brokenImages": [],
+    "h1": "Стан серверів",
+    "overflow": false,
+    "path": "/monitoring"
+  },
+  {
+    "viewport": "1440x1100",
+    "brokenImages": [],
+    "h1": "Знайди свій сервер",
+    "overflow": false,
+    "path": "/servers"
+  },
+  {
+    "viewport": "1440x1100",
+    "brokenImages": [],
+    "h1": "Анархія Plus",
+    "overflow": false,
+    "path": "/modes/minecraft-anarchy-plus"
+  },
+  {
+    "viewport": "1440x1100",
+    "brokenImages": [],
+    "h1": "Твій Minecraft. Твоя спільнота.",
+    "overflow": false,
+    "path": "/minecraft-servers-ukraine"
+  },
+  {
+    "viewport": "1440x1100",
+    "brokenImages": [],
+    "h1": "Welcome back",
+    "overflow": false,
+    "path": "/en/login"
+  },
+  {
+    "viewport": "1440x1100",
+    "brokenImages": [],
+    "h1": "Більше світів. Більше людей поруч.",
+    "overflow": false,
+    "path": "/partners"
+  },
+  {
+    "viewport": "1440x1100",
+    "brokenImages": [],
+    "h1": "Магазин мережі",
+    "overflow": false,
+    "path": "/store"
+  }
+]

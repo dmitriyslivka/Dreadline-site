@@ -1,0 +1,30 @@
+{
+  "checked_at_utc": "2026-10-22T03:11:53.177026+00:00",
+  "tests": {
+    "content_assertions": 558,
+    "preview_production_seo_assertions": 259,
+    "seasonal_date_assertions": 21,
+    "all_passed": true
+  },
+  "source_crawl": {
+    "base": "http://127.0.0.1:8088",
+    "sitemap_entries": 60,
+    "pages_crawled": 78,
+    "assets_checked": 179,
+    "errors": 0,
+    "warnings": 1,
+    "local_robots_disallow_all": true,
+    "noindex_pages": 78,
+    "total_html_bytes": 1432491
+  },
+  "srcset_validation": {
+    "unique_file_descriptors_checked": 113,
+    "mismatches": []
+  },
+  "rendered_php_diagnostics": [],
+  "notes": [
+    "Repeated pumpkins belong to the deliberate seasonal decoration layer.",
+    "Only remaining crawl warning is the genuine Discord channel name on English rules.",
+    "Read-only verification; no application source, configuration, database or hosting changes."
+  ]
+}

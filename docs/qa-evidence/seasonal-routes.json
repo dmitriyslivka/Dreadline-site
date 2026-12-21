@@ -1,0 +1,38 @@
+[
+  {
+    "badVisible": [],
+    "effects": "on",
+    "overflow": -15,
+    "path": "/partners",
+    "stripHeight": 54,
+    "theme": "halloween",
+    "width": 390
+  },
+  {
+    "badVisible": [],
+    "effects": "on",
+    "overflow": -15,
+    "path": "/monitoring",
+    "stripHeight": 54,
+    "theme": "halloween",
+    "width": 390
+  },
+  {
+    "badVisible": [],
+    "effects": "on",
+    "overflow": -15,
+    "path": "/modes/minecraft-anarchy-plus",
+    "stripHeight": 54,
+    "theme": "halloween",
+    "width": 390
+  },
+  {
+    "badVisible": [],
+    "effects": "on",
+    "overflow": -15,
+    "path": "/en/login",
+    "stripHeight": 54,
+    "theme": "halloween",
+    "width": 390
+  }
+]

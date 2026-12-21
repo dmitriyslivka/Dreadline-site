@@ -1,0 +1,20 @@
+.zone-pda-prototype-embed {
+  width: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: #080d0d;
+}
+
+.zone-pda-prototype-embed__frame {
+  display: block;
+  width: 100%;
+  height: 1120px;
+  border: 0;
+  background: #080d0d;
+}
+
+@media (max-width: 740px) {
+  .zone-pda-prototype-embed__frame {
+    height: 1640px;
+  }
+}

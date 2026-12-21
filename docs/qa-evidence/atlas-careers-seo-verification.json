@@ -1,0 +1,47 @@
+{
+  "checked_at_utc": "2026-11-22T19:00:12.226767+00:00",
+  "scope": "Atlas careers, cooperation and sitewide SEO",
+  "service_tests": {
+    "passed": 15,
+    "failed": 0
+  },
+  "http_flow": {
+    "passed": 30,
+    "database": "krai_atlas_test",
+    "cleanup": {
+      "remaining_fixture_jobs": 0,
+      "remaining_fixture_candidates": 0
+    },
+    "external_messages_sent": false
+  },
+  "rendered_qa": {
+    "browser_path": "Browser plugin not available; bundled Playwright with fresh headless Chrome",
+    "viewports": [
+      1365,
+      390,
+      320
+    ],
+    "all_passed": true
+  },
+  "main_preview": {
+    "database": "krai_atlas",
+    "vacancies": 0,
+    "candidate_applications": 0
+  },
+  "source_crawl": {
+    "base": "http://127.0.0.1:8096",
+    "sitemap_entries": 62,
+    "pages_crawled": 88,
+    "assets_checked": 155,
+    "errors": 0,
+    "warnings": 2,
+    "local_robots_disallow_all": true,
+    "noindex_pages": 88,
+    "total_html_bytes": 1533736
+  },
+  "benign_crawl_warnings": [
+    "Original in-game rank labels in the English RC1 article",
+    "Literal Discord rules-channel name"
+  ],
+  "changes_local_only": true
+}

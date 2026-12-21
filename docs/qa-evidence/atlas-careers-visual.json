@@ -1,0 +1,42 @@
+{
+  "browserPath": "Browser plugin not available; bundled Playwright with fresh headless Chrome",
+  "flow": "/careers -> general proposal -> optional details -> required validation (no submission)",
+  "results": [
+    {
+      "width": 1365,
+      "title": "Ролі та можливості у команді | KRAI NETWORK",
+      "h1": "Вакансії та команда KRAI",
+      "blank": false,
+      "overflow": false,
+      "formOverflow": false,
+      "extraVisible": true,
+      "nativeRequired": true,
+      "submissionStayedOnForm": true,
+      "consoleErrors": []
+    },
+    {
+      "width": 390,
+      "title": "Ролі та можливості у команді | KRAI NETWORK",
+      "h1": "Вакансії та команда KRAI",
+      "blank": false,
+      "overflow": false,
+      "formOverflow": false,
+      "extraVisible": true,
+      "nativeRequired": true,
+      "submissionStayedOnForm": true,
+      "consoleErrors": []
+    },
+    {
+      "width": 320,
+      "title": "Ролі та можливості у команді | KRAI NETWORK",
+      "h1": "Вакансії та команда KRAI",
+      "blank": false,
+      "overflow": false,
+      "formOverflow": false,
+      "extraVisible": true,
+      "nativeRequired": true,
+      "submissionStayedOnForm": true,
+      "consoleErrors": []
+    }
+  ]
+}

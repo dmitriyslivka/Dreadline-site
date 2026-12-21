@@ -1,0 +1,37 @@
+<div class="atlas-inner atlas-rules">
+<?php
+$isEnglish = ($locale ?? \Broken\Core\Locale::current()) === 'en';
+$copy = static fn(string $uk, string $en): string => $isEnglish ? $en : $uk;
+$ruleItems = (array) ($rules ?? []); $rulesMeta = (array) ($rulesMeta ?? []);
+$ruleCategories = array_values(array_filter((array) ($rulesCategories ?? $rulesMeta['categories'] ?? []), static fn(mixed $c): bool => is_array($c) && trim((string) ($c['id'] ?? '')) !== ''));
+if ($ruleCategories === []) { $ruleCategories = [['id' => 'general', 'title' => $copy('Загальні правила', 'General rules')]]; }
+$query = is_string($_GET['q'] ?? null) ? mb_substr(trim($_GET['q']), 0, 120) : '';
+$categoryItems = []; $totalMatches = 0;
+foreach ($ruleCategories as $category) { $categoryItems[$category['id']] = []; }
+foreach ($ruleItems as $index => $rule) {
+    $sectionId = (string) ($rule['section'] ?? 'general');
+    if (!array_key_exists($sectionId, $categoryItems)) { $sectionId = array_key_exists('general', $categoryItems) ? 'general' : (string) $ruleCategories[0]['id']; }
+    $code = (string) ($rule['code'] ?? ($index + 1));
+    $id = 'rule-' . preg_replace('/[^a-zA-Z0-9_-]/', '-', $code) . ($sectionId === 'general' ? '' : '-' . preg_replace('/[^a-zA-Z0-9_-]/', '-', $sectionId));
+    $prefix = (string) preg_replace('/[^0-9.].*$/u', '', trim((string) ($rule['point_prefix'] ?? $code))); $prefix = $prefix !== '' ? $prefix : '1';
+    $points = [];
+    foreach ((array) ($rule['items'] ?? []) as $point) {
+        $text = is_array($point) ? (string) ($point['text'] ?? $point['title'] ?? '') : (is_scalar($point) ? (string) $point : '');
+        if (trim($text) === '') { continue; }
+        $points[] = ['code' => is_array($point) && !empty($point['code']) ? (string) $point['code'] : $prefix . '.' . (count($points) + 1), 'text' => $text];
+    }
+    if ($points === [] && isset($rule['text'])) { $points[] = ['code' => $prefix . '.1', 'text' => (string) $rule['text']]; }
+    $searchText = $code . ' ' . ($rule['title'] ?? '') . ' ' . ($rule['category'] ?? '') . ' ' . implode(' ', array_column($points, 'code')) . ' ' . implode(' ', array_column($points, 'text')) . ' ' . ($rule['consequence'] ?? '');
+    if ($query !== '' && mb_stripos($searchText, $query, 0, 'UTF-8') === false) { continue; }
+    $categoryItems[$sectionId][] = compact('rule', 'code', 'id', 'points'); $totalMatches++;
+}
+?>
+<section class="page-hero rm-page-intro"><div class="shell"><span class="rm-kicker"><?= e($rulesMeta['eyebrow'] ?? 'KRAI NETWORK') ?></span><h1><?= e($rulesMeta['title'] ?? $copy('Правила KRAI NETWORK', 'KRAI NETWORK rules')) ?></h1><p><?= e($rulesMeta['description'] ?? '') ?></p><div class="rm-rules-meta"><span><?= e($copy('Джерело: ', 'Source: ')) ?><?= e($rulesMeta['source'] ?? 'Discord') ?></span><?php if (!empty($rulesMeta['version'])): ?><span><?= e($copy('Версія ', 'Version ')) ?><?= e($rulesMeta['version']) ?></span><?php endif; ?><?php if (!empty($rulesMeta['published_at'])): ?><span><?= e($copy('Опубліковано: ', 'Published: ')) ?><?= e($rulesMeta['published_at']) ?></span><?php endif; ?></div></div></section>
+<section class="section rm-rules-page"><div class="shell rm-rules-layout"><aside class="rm-rules-nav"><strong><?= e($copy('Категорії', 'Categories')) ?></strong><?php foreach ($ruleCategories as $category): $sectionId = (string) $category['id']; if ($query !== '' && empty($categoryItems[$sectionId])) { continue; } ?><a href="#rules-category-<?= e(preg_replace('/[^a-zA-Z0-9_-]/', '-', $sectionId)) ?>"><?= e($category['title'] ?? '') ?></a><?php endforeach; ?><a class="text-link" href="<?= e(path_url('/support')) ?>"><?= e($copy('Запитати команду', 'Ask the team')) ?> <?= icon('arrow-right') ?></a></aside><div class="rm-rules-content"><form class="rm-rule-search" method="get" action="<?= e(path_url('/rules#rules-results')) ?>"><div class="field"><label for="rule-search"><?= e($copy('Знайти правило', 'Find a rule')) ?></label><input id="rule-search" type="search" name="q" value="<?= e($query) ?>" maxlength="120" placeholder="<?= e($copy('Наприклад: рейди, чат, 2.1', 'For example: raids, chat, 2.1')) ?>"></div><button class="button button-primary" type="submit"><?= icon('magnifying-glass') ?> <?= e($copy('Знайти', 'Search')) ?></button><?php if ($query !== ''): ?><a class="text-link" href="<?= e(path_url('/rules')) ?>"><?= e($copy('Скинути', 'Clear')) ?></a><?php endif; ?></form>
+<?php if (!empty($rulesMeta['notice']) || !empty($rulesMeta['warning'])): ?><aside class="rm-rules-notice"><h2><?= e($rulesMeta['notice_title'] ?? $copy('Перед участю', 'Before taking part')) ?></h2><?php if (!empty($rulesMeta['notice'])): ?><p><?= e($rulesMeta['notice']) ?></p><?php endif; ?><?php if (!empty($rulesMeta['warning'])): ?><p><?= e($rulesMeta['warning']) ?></p><?php endif; ?><?php if (!empty($rulesMeta['principle'])): ?><strong><?= e($rulesMeta['principle']) ?></strong><?php endif; ?><?php if (!empty($rulesMeta['signature'])): ?><span><?= e($rulesMeta['signature']) ?></span><?php endif; ?></aside><?php endif; ?>
+<?php if ($query !== ''): ?><p id="rules-results" class="rm-data-note rm-rule-results" role="status"><?= e($copy('Знайдено розділів правил: ', 'Matching rule sections: ')) ?><?= e($totalMatches) ?></p><?php endif; ?>
+<div class="rm-rule-categories"><?php foreach ($ruleCategories as $categoryIndex => $category): $sectionId = (string) $category['id']; $entries = $categoryItems[$sectionId] ?? []; $categoryAnchor = 'rules-category-' . preg_replace('/[^a-zA-Z0-9_-]/', '-', $sectionId); if ($query !== '' && $entries === []) { continue; } ?><details class="rm-rule-category" id="<?= e($categoryAnchor) ?>" <?= $categoryIndex === 0 || $query !== '' ? 'open' : '' ?>><summary><div><span class="rm-kicker"><?= e($copy('ПРАВИЛА', 'RULES')) ?> <?= e($category['number'] ?? ($categoryIndex + 1)) ?></span><h2><?= e($category['title'] ?? '') ?></h2><p><?= e($category['description'] ?? '') ?></p></div><?= icon('caret-down') ?></summary><div class="rm-rule-category__body"><?php if ($entries === []): ?><p class="rm-muted"><?= e($copy('Правила цього напряму буде опубліковано перед запуском.', 'Rules for this game will be published before launch.')) ?></p><?php endif; ?><?php foreach ($entries as $entry): extract($entry, EXTR_OVERWRITE); ?><details class="rm-rule" id="<?= e($id) ?>" <?= $query !== '' ? 'open' : '' ?>><summary><span><?= e($code) ?></span><div><h3><?= e($rule['title'] ?? '') ?></h3><small><?= e($rule['category'] ?? '') ?></small></div><?= icon('caret-down') ?></summary><div><ol class="rm-rule-points"><?php foreach ($points as $point): $pointId = $id . '-' . preg_replace('/[^a-zA-Z0-9_-]/', '-', $point['code']); ?><li id="<?= e($pointId) ?>"><span><?= e($point['code']) ?></span><p><?= e($point['text']) ?></p></li><?php endforeach; ?></ol><?php if (!empty($rule['consequence'])): ?><p class="rm-rule-consequence"><strong><?= e($copy('Важливо: ', 'Important: ')) ?></strong><?= e($rule['consequence']) ?></p><?php endif; ?></div></details><?php endforeach; ?></div></details><?php endforeach; ?></div>
+<?php if ($totalMatches === 0 && $query !== ''): ?><div class="empty-state"><h2><?= e($copy('Правило не знайдено', 'No matching rule found')) ?></h2><p><?= e($copy('Спробуй інше слово, номер пункту або переглянь усі категорії.', 'Try another word, a rule number, or browse all categories.')) ?></p><a class="button button-ghost" href="<?= e(path_url('/rules')) ?>"><?= e($copy('Усі правила', 'All rules')) ?></a></div><?php endif; ?>
+</div></div></section>
+
+</div>

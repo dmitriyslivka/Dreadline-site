@@ -1,0 +1,2 @@
+<?php $records = $records ?? $tickets ?? []; ?>
+<?php if (!$records): ?><div class="empty-state">—</div><?php else: ?><div class="record-list"><?php foreach ($records as $record): ?><article><strong><?= e($record['public_code']) ?></strong><span><?= e($record['subject'] ?? $record['product_name'] ?? '') ?></span><small><?= e($record['status']) ?> · <?= e($record['created_at']) ?></small></article><?php endforeach; ?></div><?php endif; ?>

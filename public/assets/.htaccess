@@ -1,0 +1,5 @@
+# Static assets must never execute server-side scripts or expose backups.
+Options -Indexes -MultiViews
+<FilesMatch "(?i)(?:^\.|\.(?:php[0-9]*|phtml|phar|cgi|pl|py|sh)(?:[.~]|$)|\.(?:ini|log|sql(?:\.gz)?|sqlite[0-9]*|bak|backup|old|orig|save|sw[op]|zip|tar|tgz|gz|7z)$)">
+    Require all denied
+</FilesMatch>

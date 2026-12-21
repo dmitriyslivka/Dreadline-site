@@ -1,0 +1,62 @@
+# KRAI access hardening, 2026-11-01. Public sitemap/robots remain available.
+Options -Indexes -MultiViews
+
+DirectoryIndex public/index.php
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    # Deny internal paths before the front-controller rewrite.
+    RewriteRule ^(?:public/)?(?:app|bin|config|database|resources|storage|tests|tools|docs|design-system|vendor|node_modules|rp\.krai\.network)(?:/|$) - [F,L,NC]
+    RewriteRule (^|/)\.(?!well-known(?:/|$)) - [F,L,NC]
+    RewriteRule ^(?:public/)?design-preview[^/]*\.(?:html?|php)$ - [F,L,NC]
+    RewriteRule ^(?:public/)?assets/.*\.(?:php[0-9]*|phtml|phar)(?:[./~]|$) - [F,L,NC]
+    RewriteRule ^(?:composer\.(?:json|lock)|package(?:-lock)?\.json|php\.ini)$ - [F,L,NC]
+
+    RewriteCond %{DOCUMENT_ROOT}/public/$1 -f [OR]
+    RewriteCond %{DOCUMENT_ROOT}/public/$1 -d
+    RewriteRule ^(.+)$ public/$1 [L]
+
+    RewriteRule ^ public/index.php [L,QSA]
+</IfModule>
+
+<FilesMatch "(?i)(?:^\.|^design-preview[^/]*\.(?:html?|php)$|^(?:composer\.(?:json|lock)|package(?:-lock)?\.json|php\.ini)$|\.(?:ini|log|sql(?:\.gz)?|sqlite[0-9]*|bak|backup|old|orig|save|sw[op]|zip|tar|tgz|gz|7z|md)$)">
+    Require all denied
+</FilesMatch>
+
+# Only the front controller is an executable public PHP entry point.
+<FilesMatch "(?i)^(?!index\.php$).*\.(?:php[0-9]*|phtml|phar)(?:[.~]|$)">
+    Require all denied
+</FilesMatch>
+
+# Compression: text assets transfer at ~1/4 size. Images/fonts are already
+# compressed formats and stay untouched.
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/plain text/css text/xml
+    AddOutputFilterByType DEFLATE application/javascript application/json application/xml
+    AddOutputFilterByType DEFLATE image/svg+xml application/rss+xml
+</IfModule>
+
+# Immutable fingerprinted assets: asset() appends ?v=<filemtime>, so a long
+# TTL is safe. HTML is never cached.
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType text/html A0
+    ExpiresByType text/css A31536000
+    ExpiresByType application/javascript A31536000
+    ExpiresByType image/webp A31536000
+    ExpiresByType image/png A31536000
+    ExpiresByType image/jpeg A31536000
+    ExpiresByType image/gif A31536000
+    ExpiresByType image/svg+xml A31536000
+    ExpiresByType font/woff2 A31536000
+    ExpiresByType application/xml A3600
+</IfModule>
+
+<IfModule mod_headers.c>
+    <FilesMatch "\.(css|js|webp|png|jpe?g|gif|svg|woff2)$">
+        Header set Cache-Control "public, max-age=31536000, immutable"
+    </FilesMatch>
+    <FilesMatch "\.xml$">
+        Header set Cache-Control "public, max-age=3600"
+    </FilesMatch>
+</IfModule>

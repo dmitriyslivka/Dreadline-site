@@ -1,0 +1,210 @@
+[
+  {
+    "test": "toggle-off",
+    "state": {
+      "canvasHidden": true,
+      "effects": "off",
+      "overflow": -15,
+      "scrollY": 0,
+      "theme": "halloween",
+      "toggles": [
+        {
+          "hidden": false,
+          "pressed": "false"
+        },
+        {
+          "hidden": false,
+          "pressed": "false"
+        },
+        {
+          "hidden": false,
+          "pressed": "false"
+        }
+      ],
+      "url": "/",
+      "width": 390
+    }
+  },
+  {
+    "test": "persist-off-after-reload",
+    "state": {
+      "canvasHidden": true,
+      "effects": "off",
+      "overflow": -15,
+      "scrollY": 0,
+      "theme": "halloween",
+      "toggles": [
+        {
+          "hidden": false,
+          "pressed": "false"
+        },
+        {
+          "hidden": false,
+          "pressed": "false"
+        },
+        {
+          "hidden": false,
+          "pressed": "false"
+        }
+      ],
+      "url": "/",
+      "width": 390
+    }
+  },
+  {
+    "test": "toggle-on",
+    "state": {
+      "canvasHidden": false,
+      "effects": "on",
+      "overflow": -15,
+      "scrollY": 0,
+      "theme": "halloween",
+      "toggles": [
+        {
+          "hidden": false,
+          "pressed": "true"
+        },
+        {
+          "hidden": false,
+          "pressed": "true"
+        },
+        {
+          "hidden": false,
+          "pressed": "true"
+        }
+      ],
+      "url": "/",
+      "width": 390
+    }
+  },
+  {
+    "test": "dialog-pauses-animation",
+    "state": {
+      "canvasHidden": true,
+      "effects": "on",
+      "overflow": 0,
+      "scrollY": 0,
+      "theme": "halloween",
+      "toggles": [
+        {
+          "hidden": false,
+          "pressed": "true"
+        },
+        {
+          "hidden": false,
+          "pressed": "true"
+        },
+        {
+          "hidden": false,
+          "pressed": "true"
+        }
+      ],
+      "url": "/",
+      "width": 390
+    }
+  },
+  {
+    "test": "reduced-motion-with-saved-on",
+    "state": {
+      "canvasHidden": true,
+      "effects": "on",
+      "overflow": -15,
+      "scrollY": 0,
+      "theme": "halloween",
+      "toggles": [
+        {
+          "hidden": false,
+          "pressed": "true"
+        },
+        {
+          "hidden": false,
+          "pressed": "true"
+        },
+        {
+          "hidden": false,
+          "pressed": "true"
+        }
+      ],
+      "url": "/",
+      "width": 390
+    }
+  },
+  {
+    "test": "reduced-motion-after-reload",
+    "state": {
+      "canvasHidden": true,
+      "effects": "on",
+      "overflow": -15,
+      "scrollY": 0,
+      "theme": "halloween",
+      "toggles": [
+        {
+          "hidden": false,
+          "pressed": "true"
+        },
+        {
+          "hidden": false,
+          "pressed": "true"
+        },
+        {
+          "hidden": false,
+          "pressed": "true"
+        }
+      ],
+      "url": "/",
+      "width": 390
+    }
+  },
+  {
+    "test": "global-preference-off-on-another-page",
+    "state": {
+      "canvasHidden": true,
+      "effects": "off",
+      "overflow": -15,
+      "scrollY": 0,
+      "theme": "halloween",
+      "toggles": [
+        {
+          "hidden": false,
+          "pressed": "false"
+        },
+        {
+          "hidden": false,
+          "pressed": "false"
+        },
+        {
+          "hidden": false,
+          "pressed": "false"
+        }
+      ],
+      "url": "/monitoring",
+      "width": 390
+    }
+  },
+  {
+    "test": "global-inner-page-reduced-motion",
+    "state": {
+      "canvasHidden": true,
+      "effects": "on",
+      "overflow": -15,
+      "scrollY": 0,
+      "theme": "halloween",
+      "toggles": [
+        {
+          "hidden": false,
+          "pressed": "true"
+        },
+        {
+          "hidden": false,
+          "pressed": "true"
+        },
+        {
+          "hidden": false,
+          "pressed": "true"
+        }
+      ],
+      "url": "/monitoring",
+      "width": 390
+    }
+  }
+]

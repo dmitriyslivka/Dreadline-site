@@ -1,0 +1,43 @@
+{
+  "base": "http://127.0.0.1:8097",
+  "database": "krai_atlas_test",
+  "checks_passed": 30,
+  "checks": [
+    "Local QA owner authenticated without exposing credentials",
+    "Admin creates an unpublished draft",
+    "Draft is inaccessible publicly",
+    "Admin publication opens the actual role",
+    "Published role renders in uk",
+    "Published role renders in /en",
+    "Open role appears in sitemap",
+    "Anonymous visitors cannot read the candidate queue",
+    "Candidate form is not cacheable",
+    "Missing consent is rejected with field feedback",
+    "Authenticated private queue loads",
+    "Rejected application creates no private record",
+    "Valid guest submission redirects to a private receipt",
+    "Receipt does not echo private contact data",
+    "Receipt is not cacheable",
+    "Authenticated private queue loads",
+    "Submission reaches the authenticated admin queue",
+    "Consent version, timestamp and locale are recorded",
+    "Authenticated private queue loads",
+    "Duplicate form token cannot create a second application",
+    "Invalid CSRF is rejected",
+    "Admin can review the actual private submission",
+    "Admin can close the role",
+    "Authenticated private queue loads",
+    "A stale form cannot submit after role closure",
+    "Closing immediately removes the role from sitemap",
+    "A reference URL cannot reveal someone else’s receipt",
+    "Archiving removes the public role URL",
+    "Authenticated private queue loads",
+    "Exact synthetic job/application IDs are cleaned"
+  ],
+  "fixture_cleanup": {
+    "remaining_fixture_jobs": 0,
+    "remaining_fixture_candidates": 0
+  },
+  "external_messages_sent": false,
+  "main_preview_database_mutated": false
+}

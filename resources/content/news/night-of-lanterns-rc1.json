@@ -1,0 +1,442 @@
+{
+  "slug": "anarchy-plus-nich-likhtariv-rc1",
+  "title_uk": "«Ніч ліхтарів»: велике оновлення Анархії Плюс",
+  "title_en": "Night of Lanterns: a major Anarchy Plus update",
+  "subtitle_uk": "Сезон 1 · 1.0.0.0-RC1",
+  "subtitle_en": "Season 1 · 1.0.0.0-RC1",
+  "excerpt_uk": "Сучасний інтерфейс, Battlepass на 200 рівнів, зрозуміла торгівля й сезонний світ. Знайомимося з великим оновленням українського Minecraft-сервера KRAI.",
+  "excerpt_en": "A modern interface, a 200-level Battlepass, clearer trading and a seasonal world. Explore the major update to KRAI’s Ukrainian Minecraft server.",
+  "category": "Оновлення",
+  "cover_path": "assets/img/news/night-of-lanterns-20261102/season-banner.webp",
+  "author_name": "KRAI NETWORK",
+  "featured": true,
+  "pinned": true,
+  "status": "published",
+  "published_at": null,
+  "seo_title_uk": "Ніч ліхтарів — оновлення Анархії Плюс RC1 | KRAI MC",
+  "seo_title_en": "Night of Lanterns — Anarchy Plus RC1 update | KRAI MC",
+  "seo_description_uk": "Велике оновлення Анархії Плюс 1.0.0.0-RC1: новий інтерфейс Minecraft, 200 рівнів Battlepass, торгівля, ранги й сезон «Ніч ліхтарів».",
+  "seo_description_en": "Anarchy Plus 1.0.0.0-RC1 brings a new Minecraft interface, a 200-level Battlepass, trading, ranks and the Night of Lanterns season.",
+  "og_title_uk": "Ніч ліхтарів · Анархія Плюс 1.0.0.0-RC1",
+  "og_title_en": "Night of Lanterns · Anarchy Plus 1.0.0.0-RC1",
+  "robots_index": true,
+  "robots_follow": true,
+  "tags": [
+    "Minecraft",
+    "Анархія Плюс",
+    "Ніч ліхтарів",
+    "RC1"
+  ],
+  "content_json": {
+    "schema": "krai/doc/v1",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "На Краю світяться ліхтарі, а звичні дії отримують новий вигляд. Перший сезон **«Ніч ліхтарів»** об’єднує великий перегляд інтерфейсу, сезонний розвиток, торгівлю, спорядження й подорожі. Це оновлення українського Minecraft-сервера **«Анархія Плюс»**, з яким хочеться познайомитися без поспіху — від власного профілю до наступної нагороди."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Почни з /menu",
+        "text": "Зайди на сервер із серверним ресурс-паком і відкрий **/menu**. Тут починається знайомство з новими екранами. Відкриття кейсів та окремі особливі послуги, як і раніше, пов’язані зі своїми NPC і звичними умовами доступу."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "1.0.0.0-RC1 · перший кандидат у реліз",
+        "text": "Ми продовжуємо фінальне ігрове тестування. **RC1 ще не є остаточною стабільною версією 1.0.0.0.** Враження й повідомлення про помилки допоможуть підготувати наступні виправлення."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Інтерфейс, який допомагає грати"
+      },
+      {
+        "type": "paragraph",
+        "text": "Найпомітніша зміна — те, як ти взаємодієш із сервером щодня. Ми зібрали меню в єдиному стилі KRAI: прозорі панелі, зрозуміла ієрархія, плавний курсор, прокрутка та анімації переходів. Сезонні деталі додають настрою, а головні дії залишаються помітними."
+      },
+      {
+        "type": "paragraph",
+        "text": "Для цього достатньо **звичайного Minecraft і серверного ресурс-пака**. Пак поєднує ресурси меню та предметів. Прийми його завантаження під час входу, щоб побачити задумане оформлення. Якщо щось відображається неправильно, повідом команді свою версію гри та додай скриншот."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Своя компоновка для кожної задачі"
+      },
+      {
+        "type": "paragraph",
+        "text": "Магазин, скупник, аукціон, профіль, клани, контракти, зачарування, кейси та телепортації отримали власні екрани й сценарії. У кожному місці важлива різна інформація: десь — кількість і ціна, десь — прогрес, умова чи наступний крок. Навігація, переходи й повернення допомагають рухатися між цими задачами."
+      },
+      {
+        "type": "paragraph",
+        "text": "Картки предметів показують характеристики та потрібні умови перед дією. Це дає змогу спочатку роздивитися спорядження, оцінити його користь або прочитати обмеження, а вже потім вирішити, що робити. У великих списках працює прокрутка; окремі каталоги мають свої категорії та пошук."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Твій профіль — про твого персонажа"
+      },
+      {
+        "type": "paragraph",
+        "text": "Особиста картка збирає реальні баланси, статистику, клан і розвиток персонажа. Нагороди та прогрес мають власні місця перегляду. У налаштуваннях чату можна вибрати оформлення з палітри й побачити попередній вигляд тексту перед застосуванням."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Торгівля: зрозуміло до підтвердження"
+      },
+      {
+        "type": "paragraph",
+        "text": "Оновлення найкраще відчувається на конкретних діях. Ми приділили увагу тому, що видно перед покупкою чи продажем, як розділені списки та куди повертатися після перегляду."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Магазин · кількість → підсумок → покупка",
+        "text": "Відкрий картку потрібного предмета, вибери кількість і переглянь підсумкову вартість. Інтерфейс показує, що саме ти купуєш; видача покупки проходить серверну перевірку."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Скупник · кошик ресурсів → виплата",
+        "text": "Збери вибрані ресурси в кошик, переглянь підсумкову виплату й підтвердь продаж. Кошик допомагає оцінити обсяг угоди до завершення."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Аукціон · лоти, покупки та історія",
+        "text": "Списки лотів, покупок та історії розділено. Виправлено їхнє змішування й стан під час завантаження, щоб легше було розуміти, який список зараз відкритий."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Контрабандист · спочатку умови",
+        "text": "Товари розкладено за категоріями. Умови доступу й оновлення асортименту видно в інтерфейсі — їх можна прочитати перед дією."
+      },
+      {
+        "type": "image",
+        "src": "/assets/img/news/night-of-lanterns-20261102/lantern-divider.webp",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Сезон 1: цілі, прогрес і нагороди"
+      },
+      {
+        "type": "paragraph",
+        "text": "**Battlepass на 200 рівнів** задає довгу сезонну дорогу. Виконуй завдання, отримуй сезонний досвід і стеж за просуванням. Активне завдання можна відстежувати через HUD на екрані; подробиці та нагороди доступні у відповідних меню."
+      },
+      {
+        "type": "paragraph",
+        "text": "Досягнення пропонують цілі для різних стилів гри. Ступені показують просування, а медалі біля ніка відзначають здобутки. У колекціях можна переглядати улюбленців, міньонів та скіни, а окрема пошта допомагає отримувати нагороди."
+      },
+      {
+        "type": "paragraph",
+        "text": "Конкретну винагороду та умови її отримання перевіряй у сезонному каталозі. Ми не прив’язуємо в цій новині кожен предмет до певного рівня: актуальний перелік має бути перед очима в грі."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Привілеї та спорядження з ясними описами"
+      },
+      {
+        "type": "paragraph",
+        "text": "Оновлено назви, права й описи **восьми українських рангів**. Послідовність розвитку збережена в одному зрозумілому ряду:"
+      },
+      {
+        "type": "callout",
+        "variant": "success",
+        "title": "Вісім рангів Краю",
+        "text": "**БЛУКАЧ → СЛІДОПИТ → РЕЙДЕР → МИСЛИВЕЦЬ → ШТУРМОВИК → ЗАВОЙОВНИК → ДОМІНАТОР → ЛЕГЕНДА.**"
+      },
+      {
+        "type": "paragraph",
+        "text": "Каталог містить **18 унікальних наборів**, зокрема будівельні, рейдові й бонусні. Перед вибором можна переглянути склад та умови. Для особливого снаряження запроваджено єдиний стиль описів зі значками характеристик; кастомні зачарування мають українські назви й пояснення."
+      },
+      {
+        "type": "paragraph",
+        "text": "Окремо виправлено причину втрати моделей талісманів і кузнечної оздоби броні під час оновлення предметів. Це зміна збереження їхнього оформлення, а не обіцянка нових моделей для кожної речі."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Світ під світлом ліхтарів"
+      },
+      {
+        "type": "paragraph",
+        "text": "Спавн і арена отримали хелловінське оформлення. Ліхтарі, декорації та сезонний настрій супроводжують початок подорожі й повернення до знайомих місць."
+      },
+      {
+        "type": "paragraph",
+        "text": "У меню телепортацій окремо представлені RTP та ключові локації. **Класичний RTP залишається безкоштовним.** Тайгові й малі снігові села включено для генерації в нових чанках — уже досліджені території ця зміна не перебудовує."
+      },
+      {
+        "type": "paragraph",
+        "text": "Банери цієї публікації — святкові ілюстрації сезону. Вони передають його настрій і не є скриншотами фактичної забудови спавну."
+      },
+      {
+        "type": "image",
+        "src": "/assets/img/news/night-of-lanterns-20261102/lantern-divider.webp",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Стабільність, вхід і захист"
+      },
+      {
+        "type": "paragraph",
+        "text": "Перед введенням пароля проходиться CAPTCHA. Виправлено ситуації, коли її показ закривав чат або перекривався підказками авторизації. Також усунено окремі помилкові спрацювання захисту під час польоту в креативі."
+      },
+      {
+        "type": "paragraph",
+        "text": "Кілька шарів захисту працюють проти ботів, небезпечних пакетів і механізмів, які створюють надмірне навантаження. У перевірках приватів прибрано зайве завантаження чанків. Ці зміни спрямовані на зменшення непотрібної роботи сервера та спокійнішу щоденну гру."
+      },
+      {
+        "type": "paragraph",
+        "text": "Водночас ми не обіцяємо виміряного приросту FPS, відсутності всіх лагів або однакового результату з будь-якими шейдерами. Остаточна перевірка в реальній грі триває разом із RC1."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Запалюй свій ліхтар — і заходь"
+      },
+      {
+        "type": "paragraph",
+        "text": "Дякуємо кожному, хто грає на Краю, кличе друзів і допомагає знаходити помилки. Відкрий **/menu**, роздивись нові екрани, вибери наступну сезонну ціль і поділися враженнями. **З Хелловіном! Нехай світло цієї ночі буде на твоєму боці.**"
+      },
+      {
+        "type": "image",
+        "src": "/assets/img/news/night-of-lanterns-20261102/release-banner.webp",
+        "alt": "Банер першого кандидата в реліз Анархії Плюс: 1.0.0.0-RC1",
+        "caption": "1.0.0.0-RC1 · фінальне ігрове тестування"
+      },
+      {
+        "type": "button",
+        "label": "Повний Changelog у Discord",
+        "url": "https://discord.com/channels/1502529115960512593/1509506486559309854/1566637954598834206",
+        "style": "primary"
+      },
+      {
+        "type": "button",
+        "label": "Повідомити про помилку",
+        "url": "https://discord.com/channels/1502529115960512593/1524323133400551454",
+        "style": "ghost"
+      },
+      {
+        "type": "paragraph",
+        "text": "У повідомленні про помилку напиши, що ти робив, що очікував і що сталося. Додай скриншот, версію Minecraft та назву меню — так команді буде простіше відтворити ситуацію."
+      }
+    ]
+  },
+  "content_json_en": {
+    "schema": "krai/doc/v1",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Lanterns are glowing across KRAI, and familiar actions have a new look. **Night of Lanterns**, our first season, brings together a major interface update, seasonal progression, trading, equipment and travel. This is an update to the Ukrainian Minecraft server **Anarchy Plus**, with plenty to explore—from your own profile to your next reward."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Start with /menu",
+        "text": "Join with the server resource pack and open **/menu** to start exploring the new screens. Opening cases and using certain special services still takes place at their NPCs, under the existing access conditions."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "1.0.0.0-RC1 · first release candidate",
+        "text": "Final in-game testing is continuing. **RC1 is not the final stable 1.0.0.0 release.** Your feedback and bug reports will help shape the next fixes."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "An interface that helps you play"
+      },
+      {
+        "type": "paragraph",
+        "text": "The most noticeable change is how you interact with the server each day. The menus now share KRAI’s visual language: translucent panels, a clear hierarchy, a smooth cursor, scrolling and animated transitions. Seasonal details add atmosphere while the main actions remain easy to find."
+      },
+      {
+        "type": "paragraph",
+        "text": "**Regular Minecraft and the server resource pack** are enough to use this interface. The pack combines menu and item resources. Accept it when joining to see the intended presentation. If something looks wrong, tell the team your game version and include a screenshot."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "A layout for each task"
+      },
+      {
+        "type": "paragraph",
+        "text": "The shop, resource buyer, auction, profile, clans, contracts, enchantments, cases and teleportation each have their own screens and flows. Different information matters in each place: quantity and price, progress, a requirement or the next step. Navigation, transitions and back actions help connect those tasks."
+      },
+      {
+        "type": "paragraph",
+        "text": "Item cards show properties and relevant requirements before you act. You can inspect equipment, decide whether it is useful or read a restriction before making a choice. Long lists support scrolling, and individual catalogues have their own categories and search tools."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Your profile reflects your character"
+      },
+      {
+        "type": "paragraph",
+        "text": "Your personal card brings together actual balances, statistics, clan information and character progression. Rewards and progress have their own views. Chat settings include a palette and a text preview so you can see a style before applying it."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Trading: clarity before confirmation"
+      },
+      {
+        "type": "paragraph",
+        "text": "The changes are easiest to understand through everyday actions. We focused on what you see before buying or selling, how lists are separated, and where you return after inspecting something."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Shop · quantity → total → purchase",
+        "text": "Open an item card, choose a quantity and review the total price. The interface makes the intended purchase clear, and the server checks delivery."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Resource buyer · basket → payout",
+        "text": "Collect the selected resources into a basket, review the total payout and confirm the sale. The basket lets you check the scope of the trade before completing it."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Auction · listings, purchases and history",
+        "text": "Listings, purchases and history have separate views. Their lists and loading states have been corrected so it is easier to understand which view you are using."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Smuggler · check the conditions first",
+        "text": "Goods are grouped by category. Access requirements and stock-refresh conditions are visible in the interface, so you can read them before acting."
+      },
+      {
+        "type": "image",
+        "src": "/assets/img/news/night-of-lanterns-20261102/lantern-divider.webp",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Season 1: goals, progress and rewards"
+      },
+      {
+        "type": "paragraph",
+        "text": "A **200-level Battlepass** provides a long seasonal journey. Complete quests, earn seasonal experience and follow your progress. The active quest can be tracked through the on-screen HUD, with details and rewards available in the relevant menus."
+      },
+      {
+        "type": "paragraph",
+        "text": "Achievements offer goals for different play styles. Progress tiers show advancement, while medals beside your name mark accomplishments. Collections let you browse pets, minions and skins, and a separate mailbox helps you collect rewards."
+      },
+      {
+        "type": "paragraph",
+        "text": "Check the seasonal catalogue for each reward and its requirements. This article does not assign every item to a specific level—the current reward list is available in the game."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Ranks and equipment with clear descriptions"
+      },
+      {
+        "type": "paragraph",
+        "text": "The names, permissions and descriptions of **eight Ukrainian ranks** have been updated. Their progression follows one clear sequence:"
+      },
+      {
+        "type": "callout",
+        "variant": "success",
+        "title": "Eight KRAI ranks",
+        "text": "**БЛУКАЧ → СЛІДОПИТ → РЕЙДЕР → МИСЛИВЕЦЬ → ШТУРМОВИК → ЗАВОЙОВНИК → ДОМІНАТОР → ЛЕГЕНДА.**"
+      },
+      {
+        "type": "paragraph",
+        "text": "The catalogue contains **18 unique kits**, including building, raiding and bonus kits. You can inspect their contents and requirements before choosing. Special equipment uses consistent descriptions with stat icons, and custom enchantments have Ukrainian names and explanations."
+      },
+      {
+        "type": "paragraph",
+        "text": "We also fixed a cause of talisman models and armour trims being lost during item refreshes. This preserves their presentation; it does not mean every item has received a new model."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "A world lit by lanterns"
+      },
+      {
+        "type": "paragraph",
+        "text": "The spawn and arena have Halloween decorations. Lanterns and seasonal details accompany the start of a journey and your return to familiar locations."
+      },
+      {
+        "type": "paragraph",
+        "text": "The teleportation menu separates RTP from key locations. **Classic RTP remains free.** Taiga villages and small snowy villages are enabled for generation in new chunks; this change does not rebuild already explored terrain."
+      },
+      {
+        "type": "paragraph",
+        "text": "The banners in this article are seasonal illustrations. They convey the atmosphere and are not screenshots of the actual spawn build."
+      },
+      {
+        "type": "image",
+        "src": "/assets/img/news/night-of-lanterns-20261102/lantern-divider.webp",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Stability, joining and protection"
+      },
+      {
+        "type": "paragraph",
+        "text": "CAPTCHA is completed before entering a password. We fixed cases where showing it closed the chat or conflicted with authentication hints. Some false protection alerts during creative flight have also been corrected."
+      },
+      {
+        "type": "paragraph",
+        "text": "Several protection layers address bots, dangerous packets and mechanisms that create excessive load. Unnecessary chunk loading has been removed from claim checks. These changes aim to reduce avoidable server work and make everyday play more comfortable."
+      },
+      {
+        "type": "paragraph",
+        "text": "We are not promising a measured FPS increase, the absence of all lag or identical results with every shader setup. Final validation in real gameplay is continuing with RC1."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Light your lantern and join us"
+      },
+      {
+        "type": "paragraph",
+        "text": "Thank you to everyone who plays on KRAI, invites friends and helps us find bugs. Open **/menu**, explore the screens, choose your next seasonal goal and share your impressions. **Happy Halloween! May the light be on your side tonight.**"
+      },
+      {
+        "type": "image",
+        "src": "/assets/img/news/night-of-lanterns-20261102/release-banner.webp",
+        "alt": "Anarchy Plus release-candidate banner: 1.0.0.0-RC1",
+        "caption": "1.0.0.0-RC1 · final in-game testing"
+      },
+      {
+        "type": "button",
+        "label": "Full changelog on Discord",
+        "url": "https://discord.com/channels/1502529115960512593/1509506486559309854/1566637954598834206",
+        "style": "primary"
+      },
+      {
+        "type": "button",
+        "label": "Report a bug",
+        "url": "https://discord.com/channels/1502529115960512593/1524323133400551454",
+        "style": "ghost"
+      },
+      {
+        "type": "paragraph",
+        "text": "When reporting a bug, describe what you did, what you expected and what happened. Include a screenshot, your Minecraft version and the menu name to help the team reproduce the issue."
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+[OK] career drafts are never public
+[OK] career publishing requires both languages
+[OK] career content rejects stored HTML
+[OK] career opening publishes the real row and sitemap URL
+[OK] published career slugs remain stable
+[OK] career application requires explicit consent
+[OK] career application rejects active URL schemes
+[OK] guest application is stored privately with consent and locale
+[OK] private candidate queue can filter and change review state
+[OK] career closing removes listing and blocks stale application forms
+[OK] career deadline expires even before an admin changes the status
+[OK] general cooperation has a separate kind and no invented vacancy
+[OK] CMS noindex removes fixed pages from the sitemap
+[OK] career archive preserves private submissions but removes public URL
+[OK] production SEO excludes career and partner intake receipts
+{"passed":15,"failed":0}

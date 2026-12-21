@@ -1,0 +1,21 @@
+{
+  "name": "krai-network-site-tooling",
+  "private": true,
+  "description": "Frontend tooling for the server-rendered KRAI NETWORK site",
+  "scripts": {
+    "dev": "php -S 127.0.0.1:8096 -t public tools/dev-router.php",
+    "build": "node tools/build-remaster.mjs",
+    "check:static": "node tests/static-check.mjs",
+    "test:backend": "pwsh -NoProfile -ExecutionPolicy Bypass -File tests/backend/run-local.ps1",
+    "test:content": "php tests/remaster-content.php",
+    "db:migrate": "php bin/migrate.php",
+    "db:seed": "php bin/seed.php",
+    "check:weight": "node tools/check-weight.mjs",
+    "build:assets": "esbuild resources/assets/app.js --bundle --minify --format=iife --outfile=public/assets/js/app.js && esbuild resources/assets/zone-simulation.js --bundle --minify --format=iife --outfile=public/assets/js/zone-simulation.js && esbuild resources/assets/admin.js --bundle --minify --format=iife --outfile=public/assets/js/admin.js && esbuild public/assets/css/app.css --minify --outfile=public/assets/css/app.min.css && esbuild resources/assets/admin.css --minify --outfile=public/assets/css/admin.min.css && esbuild resources/assets/mode-stories.css --minify --outfile=public/assets/css/mode-editorial.min.css && esbuild resources/assets/zone-pda.js --bundle --minify --format=iife --outfile=public/assets/js/zone-pda.js && esbuild resources/assets/zone-pda.css --minify --outfile=public/assets/css/zone-pda.min.css",
+    "build:admin": "node tools/build-admin.mjs",
+    "test:admin": "pwsh -NoProfile -ExecutionPolicy Bypass -File tests/admin/run-local.ps1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

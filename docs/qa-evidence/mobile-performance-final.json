@@ -1,0 +1,466 @@
+{
+  "viewport": [
+    390,
+    844
+  ],
+  "date": "2026-10-22",
+  "season": "halloween-on",
+  "conditions": {
+    "latencyMs": 150,
+    "downloadBytesPerSecond": 200000,
+    "cpuSlowdown": 4,
+    "cacheDisabled": true
+  },
+  "scope": "Localhost lab emulation, not real mobile hardware or production field CWV.",
+  "samples": [
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "responseStart": 59.29999999701977,
+      "domContentLoaded": 1742.3999999985099,
+      "load": 2012.5999999940395,
+      "fcp": 1384,
+      "lcp": 1696,
+      "cls": 0,
+      "resourceBytes": 262202,
+      "fonts": [
+        "http://127.0.0.1:8088/assets/fonts/onest-cyrillic.woff2?v=1789939920",
+        "http://127.0.0.1:8088/assets/fonts/onest-latin.woff2?v=1789939920"
+      ],
+      "resources": [
+        {
+          "name": "http://127.0.0.1:8088/assets/fonts/onest-cyrillic.woff2?v=1789939920",
+          "encodedBodySize": 15860,
+          "transferSize": 16160
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/css/remaster.min.css?v=1792638938",
+          "encodedBodySize": 19379,
+          "transferSize": 19679
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/icons/list.svg?v=1788169310",
+          "encodedBodySize": 253,
+          "transferSize": 553
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/icons/sparkle.svg?v=1788169315",
+          "encodedBodySize": 339,
+          "transferSize": 639
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/img/remaster/halloween-pumpkins-240.webp?v=1792638599",
+          "encodedBodySize": 17524,
+          "transferSize": 17824
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/icons/arrow-right.svg?v=1788169300",
+          "encodedBodySize": 245,
+          "transferSize": 545
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/icons/copy.svg?v=1788169304",
+          "encodedBodySize": 279,
+          "transferSize": 579
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/img/krai/modes/home-picker/anarchy-plus-480.webp?v=1790608631",
+          "encodedBodySize": 14842,
+          "transferSize": 15142
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/icons/discord-logo.svg?v=1788169305",
+          "encodedBodySize": 568,
+          "transferSize": 868
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/icons/info.svg?v=1788169310",
+          "encodedBodySize": 348,
+          "transferSize": 648
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/icons/envelope.svg?v=1788169306",
+          "encodedBodySize": 336,
+          "transferSize": 636
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/icons/arrow-up-right.svg?v=1788169300",
+          "encodedBodySize": 217,
+          "transferSize": 517
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/js/remaster.js?v=1792638938",
+          "encodedBodySize": 3585,
+          "transferSize": 3885
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/img/krai/hero-space-v2.webp",
+          "encodedBodySize": 19304,
+          "transferSize": 19604
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/fonts/onest-latin.woff2?v=1789939920",
+          "encodedBodySize": 33760,
+          "transferSize": 34060
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/img/krai/modes/home-picker/darkrp-480.webp?v=1790608644",
+          "encodedBodySize": 16656,
+          "transferSize": 16956
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/img/krai/modes/home-picker/stalker-rp-480.webp?v=1790608634",
+          "encodedBodySize": 17392,
+          "transferSize": 17692
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/img/krai/games/minecraft-480.webp?v=1790611707",
+          "encodedBodySize": 24562,
+          "transferSize": 24862
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/img/krai/games/logos/krai-crest-192.webp?v=1790612546",
+          "encodedBodySize": 11496,
+          "transferSize": 11796
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/img/krai/games/logos/minecraft.svg?v=1790609506",
+          "encodedBodySize": 1253,
+          "transferSize": 1553
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/img/krai/games/gmod-480.webp?v=1790611707",
+          "encodedBodySize": 20826,
+          "transferSize": 21126
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/img/krai/games/logos/garrys-mod.svg?v=1790609506",
+          "encodedBodySize": 1509,
+          "transferSize": 1809
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/img/krai/modes/home-picker/smp-plus-480.webp?v=1790608629",
+          "encodedBodySize": 16420,
+          "transferSize": 16720
+        },
+        {
+          "name": "http://127.0.0.1:8088/favicon.ico?v=1792637179",
+          "encodedBodySize": 2911,
+          "transferSize": 3211
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/js/remaster-chunks/remaster-season-K7HJR2YN.js",
+          "encodedBodySize": 1169,
+          "transferSize": 1469
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/js/remaster-chunks/remaster-sphere-4WICWCHS.js",
+          "encodedBodySize": 21169,
+          "transferSize": 21469
+        }
+      ],
+      "scrollY": 0
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "responseStart": 67.39999999850988,
+      "domContentLoaded": 1865,
+      "load": 1918.3000000044703,
+      "lcp": null,
+      "cls": 0,
+      "resourceBytes": 262202,
+      "fonts": [
+        "http://127.0.0.1:8088/assets/fonts/onest-cyrillic.woff2?v=1789939920",
+        "http://127.0.0.1:8088/assets/fonts/onest-latin.woff2?v=1789939920"
+      ],
+      "resources": [
+        {
+          "name": "http://127.0.0.1:8088/assets/fonts/onest-cyrillic.woff2?v=1789939920",
+          "encodedBodySize": 15860,
+          "transferSize": 16160
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/css/remaster.min.css?v=1792638938",
+          "encodedBodySize": 19379,
+          "transferSize": 19679
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/icons/list.svg?v=1788169310",
+          "encodedBodySize": 253,
+          "transferSize": 553
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/icons/sparkle.svg?v=1788169315",
+          "encodedBodySize": 339,
+          "transferSize": 639
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/img/remaster/halloween-pumpkins-240.webp?v=1792638599",
+          "encodedBodySize": 17524,
+          "transferSize": 17824
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/icons/arrow-right.svg?v=1788169300",
+          "encodedBodySize": 245,
+          "transferSize": 545
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/icons/copy.svg?v=1788169304",
+          "encodedBodySize": 279,
+          "transferSize": 579
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/img/krai/modes/home-picker/anarchy-plus-480.webp?v=1790608631",
+          "encodedBodySize": 14842,
+          "transferSize": 15142
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/icons/discord-logo.svg?v=1788169305",
+          "encodedBodySize": 568,
+          "transferSize": 868
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/icons/info.svg?v=1788169310",
+          "encodedBodySize": 348,
+          "transferSize": 648
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/icons/envelope.svg?v=1788169306",
+          "encodedBodySize": 336,
+          "transferSize": 636
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/icons/arrow-up-right.svg?v=1788169300",
+          "encodedBodySize": 217,
+          "transferSize": 517
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/js/remaster.js?v=1792638938",
+          "encodedBodySize": 3585,
+          "transferSize": 3885
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/img/krai/hero-space-v2.webp",
+          "encodedBodySize": 19304,
+          "transferSize": 19604
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/fonts/onest-latin.woff2?v=1789939920",
+          "encodedBodySize": 33760,
+          "transferSize": 34060
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/img/krai/modes/home-picker/darkrp-480.webp?v=1790608644",
+          "encodedBodySize": 16656,
+          "transferSize": 16956
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/img/krai/modes/home-picker/stalker-rp-480.webp?v=1790608634",
+          "encodedBodySize": 17392,
+          "transferSize": 17692
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/img/krai/games/minecraft-480.webp?v=1790611707",
+          "encodedBodySize": 24562,
+          "transferSize": 24862
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/img/krai/games/logos/krai-crest-192.webp?v=1790612546",
+          "encodedBodySize": 11496,
+          "transferSize": 11796
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/img/krai/games/logos/minecraft.svg?v=1790609506",
+          "encodedBodySize": 1253,
+          "transferSize": 1553
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/img/krai/games/gmod-480.webp?v=1790611707",
+          "encodedBodySize": 20826,
+          "transferSize": 21126
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/img/krai/games/logos/garrys-mod.svg?v=1790609506",
+          "encodedBodySize": 1509,
+          "transferSize": 1809
+        },
+        {
+          "name": "http://127.0.0.1:8088/favicon.ico?v=1792637179",
+          "encodedBodySize": 2911,
+          "transferSize": 3211
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/img/krai/modes/home-picker/smp-plus-480.webp?v=1790608629",
+          "encodedBodySize": 16420,
+          "transferSize": 16720
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/js/remaster-chunks/remaster-season-K7HJR2YN.js",
+          "encodedBodySize": 1169,
+          "transferSize": 1469
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/js/remaster-chunks/remaster-sphere-4WICWCHS.js",
+          "encodedBodySize": 21169,
+          "transferSize": 21469
+        }
+      ],
+      "scrollY": 0
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "responseStart": 97.70000000298023,
+      "domContentLoaded": 1137.5,
+      "load": 1153.5,
+      "fcp": 1148,
+      "lcp": 1192,
+      "cls": 0,
+      "resourceBytes": 262202,
+      "fonts": [
+        "http://127.0.0.1:8088/assets/fonts/onest-cyrillic.woff2?v=1789939920",
+        "http://127.0.0.1:8088/assets/fonts/onest-latin.woff2?v=1789939920"
+      ],
+      "resources": [
+        {
+          "name": "http://127.0.0.1:8088/assets/fonts/onest-cyrillic.woff2?v=1789939920",
+          "encodedBodySize": 15860,
+          "transferSize": 16160
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/css/remaster.min.css?v=1792638938",
+          "encodedBodySize": 19379,
+          "transferSize": 19679
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/icons/list.svg?v=1788169310",
+          "encodedBodySize": 253,
+          "transferSize": 553
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/icons/sparkle.svg?v=1788169315",
+          "encodedBodySize": 339,
+          "transferSize": 639
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/img/remaster/halloween-pumpkins-240.webp?v=1792638599",
+          "encodedBodySize": 17524,
+          "transferSize": 17824
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/icons/arrow-right.svg?v=1788169300",
+          "encodedBodySize": 245,
+          "transferSize": 545
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/icons/copy.svg?v=1788169304",
+          "encodedBodySize": 279,
+          "transferSize": 579
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/img/krai/modes/home-picker/anarchy-plus-480.webp?v=1790608631",
+          "encodedBodySize": 14842,
+          "transferSize": 15142
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/icons/discord-logo.svg?v=1788169305",
+          "encodedBodySize": 568,
+          "transferSize": 868
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/icons/info.svg?v=1788169310",
+          "encodedBodySize": 348,
+          "transferSize": 648
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/icons/envelope.svg?v=1788169306",
+          "encodedBodySize": 336,
+          "transferSize": 636
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/icons/arrow-up-right.svg?v=1788169300",
+          "encodedBodySize": 217,
+          "transferSize": 517
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/js/remaster.js?v=1792638938",
+          "encodedBodySize": 3585,
+          "transferSize": 3885
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/img/krai/hero-space-v2.webp",
+          "encodedBodySize": 19304,
+          "transferSize": 19604
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/fonts/onest-latin.woff2?v=1789939920",
+          "encodedBodySize": 33760,
+          "transferSize": 34060
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/img/krai/modes/home-picker/darkrp-480.webp?v=1790608644",
+          "encodedBodySize": 16656,
+          "transferSize": 16956
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/img/krai/modes/home-picker/stalker-rp-480.webp?v=1790608634",
+          "encodedBodySize": 17392,
+          "transferSize": 17692
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/img/krai/games/logos/minecraft.svg?v=1790609506",
+          "encodedBodySize": 1253,
+          "transferSize": 1553
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/img/krai/games/logos/krai-crest-192.webp?v=1790612546",
+          "encodedBodySize": 11496,
+          "transferSize": 11796
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/img/krai/games/minecraft-480.webp?v=1790611707",
+          "encodedBodySize": 24562,
+          "transferSize": 24862
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/img/krai/games/logos/garrys-mod.svg?v=1790609506",
+          "encodedBodySize": 1509,
+          "transferSize": 1809
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/img/krai/games/gmod-480.webp?v=1790611707",
+          "encodedBodySize": 20826,
+          "transferSize": 21126
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/img/krai/modes/home-picker/smp-plus-480.webp?v=1790608629",
+          "encodedBodySize": 16420,
+          "transferSize": 16720
+        },
+        {
+          "name": "http://127.0.0.1:8088/favicon.ico?v=1792637179",
+          "encodedBodySize": 2911,
+          "transferSize": 3211
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/js/remaster-chunks/remaster-season-K7HJR2YN.js",
+          "encodedBodySize": 1169,
+          "transferSize": 1469
+        },
+        {
+          "name": "http://127.0.0.1:8088/assets/js/remaster-chunks/remaster-sphere-4WICWCHS.js",
+          "encodedBodySize": 21169,
+          "transferSize": 21469
+        }
+      ],
+      "scrollY": 0
+    }
+  ]
+}

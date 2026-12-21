@@ -1,0 +1,5 @@
+<?php require BASE_PATH . '/resources/views/partials/page-header.php'; ?>
+<section class="section page-section admin-page"><div class="shell">
+    <?php require BASE_PATH . '/resources/views/partials/admin-nav.php'; ?>
+    <section class="admin-card"><div class="section-heading"><div><span class="eyebrow">Безпека та контроль</span><h2>Журнал дій</h2></div><span class="muted">Останні 100 подій</span></div><div class="admin-table-wrap"><table class="admin-table"><thead><tr><th>Час</th><th>Користувач</th><th>Дія</th><th>IP</th><th>Контекст</th></tr></thead><tbody><?php foreach ($events as $event): ?><tr><td><?= e($event['created_at']) ?></td><td><?= e($event['username'] ?? 'Система') ?></td><td><strong><?= e($event['event']) ?></strong></td><td><code><?= e($event['ip_address'] ?? '—') ?></code></td><td><small><?= e($event['context_label'] ?? '—') ?></small></td></tr><?php endforeach; ?><?php if (!$events): ?><tr><td colspan="5"><div class="empty-state"><strong>Подій ще немає</strong><p>Адміністративні зміни з’являтимуться тут.</p></div></td></tr><?php endif; ?></tbody></table></div></section>
+</div></section>

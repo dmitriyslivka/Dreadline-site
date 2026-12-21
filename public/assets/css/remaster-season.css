@@ -1,0 +1,33 @@
+/* A dated decorative layer; the underlying KRAI layout stays the same. */
+.rm-season-strip{height:58px;border-bottom:1px solid #253047;background:#080e1b;overflow:hidden}
+.rm-season-strip>.rm-shell{height:100%;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.rm-season-strip__label{display:flex;align-items:center;gap:12px;min-width:0;color:#aebcd4;font-size:10px;letter-spacing:.16em;font-weight:600;line-height:1.2;white-space:nowrap}
+.rm-season-strip__label>img{width:58px;height:44px;object-fit:contain;flex:none}
+.rm-season-strip .rm-season-toggle{flex:none;min-height:38px;padding:7px 12px;font-size:11px}
+html[data-seasonal-effects=off] .rm-season-strip__label>img{visibility:hidden}
+html[data-seasonal-theme=halloween][data-seasonal-effects=on] .rm-season-strip{background:linear-gradient(100deg,#16141b,#080e1b 65%);border-bottom-color:#513b2b}
+html[data-seasonal-theme=halloween][data-seasonal-effects=on] .rm-season-strip__label{color:#e5b581}
+html[data-seasonal-theme=halloween][data-seasonal-effects=on] .rm-header{border-bottom-color:#59402b}
+html[data-seasonal-theme=halloween][data-seasonal-effects=on] :is(.rm-button,.button):not(.rm-button--ghost):not(.button-ghost):not(.button-secondary){background:linear-gradient(115deg,#d88c46,#efb46d);border-color:#e4aa6a;box-shadow:0 8px 28px #9f4b1526;color:#211207}
+html[data-seasonal-theme=halloween][data-seasonal-effects=on] :is(.rm-button,.button):not(.rm-button--ghost):not(.button-ghost):not(.button-secondary) .ui-icon{filter:brightness(0)}
+html[data-seasonal-theme=halloween][data-seasonal-effects=on] .text-link{color:#e2b17d}
+html[data-seasonal-theme=halloween][data-seasonal-effects=on] .rm-kicker{color:#cbab83}
+.rm-season-toggle{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:9px 13px;border:1px solid #61452d;border-radius:10px;background:#15151c;color:#edbc86;font-size:12px;line-height:1.4;text-align:left;width:fit-content}
+.rm-season-toggle:hover{background:#28201c;border-color:#ac7745;color:#ffdcad}.rm-season-toggle[aria-pressed=true]{border-color:#ab7748;background:#241b16}.rm-season-toggle .ui-icon{width:16px;height:16px}.rm-season-toggle small{font-size:10px;opacity:.8;border-left:1px solid #7d593d;padding-left:9px}.rm-footer>.rm-shell>.rm-season-toggle{margin-top:22px;position:relative;z-index:2}
+.rm-hero-season{margin-top:18px;min-height:44px}.rm-hero-season .rm-season-toggle{background:#15151dba;backdrop-filter:blur(5px)}
+.rm-season-embers{position:fixed;inset:0;width:100%;height:100%;z-index:40;pointer-events:none!important;contain:strict}
+.rm-season-pumpkins{pointer-events:none;user-select:none;position:absolute;object-fit:contain;z-index:0;display:none;filter:drop-shadow(0 8px 24px #03050a88)}
+html[data-seasonal-theme=halloween][data-seasonal-effects=on] .rm-season-pumpkins{display:block}
+.rm-season-pumpkins--hero{width:250px;height:167px;right:13px;bottom:1px;opacity:.85}
+.rm-season-pumpkins--footer{width:250px;height:167px;right:25px;bottom:35px;opacity:.5;z-index:-1}
+html[data-seasonal-theme=halloween][data-seasonal-effects=on] .rm-hero:before{background:radial-gradient(ellipse at 5% 80%,#99532125,transparent 47%),linear-gradient(90deg,#030912ad,#03091222 75%),linear-gradient(0deg,var(--bg),transparent 20%)}
+html[data-seasonal-theme=halloween][data-seasonal-effects=on] .rm-hero h1 em{background-image:linear-gradient(95deg,#9ec7ff,#efb779)}
+html[data-seasonal-theme=halloween][data-seasonal-effects=on] .rm-hero .rm-kicker{color:#dfae78}
+html[data-seasonal-theme=halloween][data-seasonal-effects=on] .rm-hero__copy>.rm-actions>.rm-button:first-child{background:linear-gradient(115deg,#d88c46,#efb46d);border-color:#e4aa6a;box-shadow:0 8px 28px #9f4b1526;color:#211207}
+html[data-seasonal-theme=halloween][data-seasonal-effects=on] .rm-hero__copy>.rm-actions>.rm-button:first-child .ui-icon{filter:brightness(0)}
+html[data-seasonal-theme=halloween][data-seasonal-effects=on] .rm-footer{background:radial-gradient(ellipse at 90% 100%,#8d46181a,transparent 60%),#050a14}
+@media(min-width:851px){.rm-hero__copy:has(.rm-hero-season){padding-block:45px}}
+@media(max-width:850px){.rm-season-pumpkins--hero{width:180px;height:120px;bottom:0;right:0;opacity:.65}}
+@media(max-width:600px){.rm-season-pumpkins--hero{width:140px;height:94px;bottom:-5px;right:0;opacity:.7}.rm-season-pumpkins--footer{width:160px;height:107px;right:0;bottom:42px;opacity:.28}.rm-hero-season .rm-season-toggle{font-size:11px;min-height:44px}.rm-menu__bottom>.rm-season-toggle{width:100%}}
+@media(prefers-reduced-motion:reduce){.rm-season-embers{display:none!important}}
+@media(max-width:600px){.rm-season-strip{height:54px}.rm-season-strip>.rm-shell{gap:7px}.rm-season-strip__label{gap:6px;font-size:9px;letter-spacing:.08em}.rm-season-strip__label>img{width:35px;height:33px}.rm-season-strip__brand{display:none}.rm-season-strip .rm-season-toggle{min-height:44px;font-size:11px;padding:7px 9px;gap:7px}.rm-season-strip .rm-season-toggle small{font-size:9px;padding-left:7px}}

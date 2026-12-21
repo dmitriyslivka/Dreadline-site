@@ -1,0 +1,284 @@
+[
+    {
+        "source": "resources/assets/remaster-art/guide-arrival.png",
+        "source_sha256": "6071d1f87f9f6333ed5413bffd87011e42c199e0f8a8c2ebd55ca8320a918634",
+        "variants": [
+            {
+                "path": "public/assets/img/remaster/guide-arrival-480.webp",
+                "width": 480,
+                "height": 270,
+                "bytes": 35272,
+                "sha256": "fedd37ec0fb831b20267adb20cb983a7285d76c171f1c247e4c617b046ec7a84"
+            },
+            {
+                "path": "public/assets/img/remaster/guide-arrival-960.webp",
+                "width": 960,
+                "height": 540,
+                "bytes": 115102,
+                "sha256": "6a77e9e9fb2c57ec18570922f639852a8fd6831df53b62365c959035fc6a49b6"
+            },
+            {
+                "path": "public/assets/img/remaster/guide-arrival.webp",
+                "width": 1672,
+                "height": 941,
+                "bytes": 220840,
+                "sha256": "3a7a4229f8ee869dc495ee6e20389882d27decc8fd8b9ff4e4c6088c793648e4"
+            }
+        ]
+    },
+    {
+        "source": "resources/assets/remaster-art/community-campfire.png",
+        "source_sha256": "75808a34a45055880a33882e82c5044073459da8272b900f53237281f3467784",
+        "variants": [
+            {
+                "path": "public/assets/img/remaster/community-campfire-480.webp",
+                "width": 480,
+                "height": 270,
+                "bytes": 22954,
+                "sha256": "504c4d5366a7bf2f981f760f18a30e160209077613c647514bcc549274accd89"
+            },
+            {
+                "path": "public/assets/img/remaster/community-campfire-960.webp",
+                "width": 960,
+                "height": 540,
+                "bytes": 71398,
+                "sha256": "ec46c32f3785c2d50ab54287d9f06f83fcfb5396a80fafb7b065f2cff81154c7"
+            },
+            {
+                "path": "public/assets/img/remaster/community-campfire.webp",
+                "width": 1672,
+                "height": 941,
+                "bytes": 136272,
+                "sha256": "a32a1b86b234ebc2da152af980f9dc304f8d3255bf520916b6a7db4ff9aaf852"
+            }
+        ]
+    },
+    {
+        "source": "resources/assets/remaster-art/world-builder.png",
+        "source_sha256": "30dbda3e7f5f3b60a28ad4aa9f9ffcebd32c7b889ef7e80cba0895067e539206",
+        "variants": [
+            {
+                "path": "public/assets/img/remaster/world-builder-480.webp",
+                "width": 480,
+                "height": 270,
+                "bytes": 37708,
+                "sha256": "a367bc70099239ccbab3b186d1c0af4ccac8c26e6c32c20e6162414f08d2d15c"
+            },
+            {
+                "path": "public/assets/img/remaster/world-builder-960.webp",
+                "width": 960,
+                "height": 540,
+                "bytes": 114018,
+                "sha256": "5ca226fb6764901e60dbc5bc9a90dd53d2e7cd24631b43939206ce194cfd5a78"
+            },
+            {
+                "path": "public/assets/img/remaster/world-builder.webp",
+                "width": 1672,
+                "height": 941,
+                "bytes": 218432,
+                "sha256": "aac7dd039a61f9d35e94f6598117174e7df4d3777ebf4e74eebb9a9d609329e5"
+            }
+        ]
+    },
+    {
+        "source": "resources/assets/remaster-art/team-studio.png",
+        "source_sha256": "b7c69d143f843e7b5212ed4a5c64b047875e9aa237eddfac41ed40f24e435580",
+        "variants": [
+            {
+                "path": "public/assets/img/remaster/team-studio-480.webp",
+                "width": 480,
+                "height": 270,
+                "bytes": 25426,
+                "sha256": "e24d02118f45acebe0af0f457d8947e92d2cd0c6148aa13f41b47db0f94928ce"
+            },
+            {
+                "path": "public/assets/img/remaster/team-studio-960.webp",
+                "width": 960,
+                "height": 540,
+                "bytes": 74954,
+                "sha256": "ba29a7759e16082167369ff001dd47aa9439b291a4432dcc0114c4e3ef7c8f84"
+            },
+            {
+                "path": "public/assets/img/remaster/team-studio.webp",
+                "width": 1672,
+                "height": 941,
+                "bytes": 140642,
+                "sha256": "c89e10fd442e9f1d9944c32b521d0750d7b7a463c4d37b135e5ed6efc7eb708d"
+            }
+        ]
+    },
+    {
+        "source": "resources/assets/remaster-art/halloween-pumpkins.png",
+        "source_sha256": "379b3abaa74d7b1068e988c487a52454b9bd8937a6f10dc2fdddda063302ccb4",
+        "variants": [
+            {
+                "path": "public/assets/img/remaster/halloween-pumpkins-240.webp",
+                "width": 240,
+                "height": 160,
+                "bytes": 17524,
+                "sha256": "b0a8b2b5d561e1005919ba79854c77d6695abe8a1a648473ff452f66923e20d9"
+            },
+            {
+                "path": "public/assets/img/remaster/halloween-pumpkins-480.webp",
+                "width": 480,
+                "height": 320,
+                "bytes": 52356,
+                "sha256": "3075f94fe6756ba10b515240e2db53823e839f552a06913f4b920a0c0ac7b7b9"
+            },
+            {
+                "path": "public/assets/img/remaster/halloween-pumpkins-960.webp",
+                "width": 960,
+                "height": 640,
+                "bytes": 133706,
+                "sha256": "2384ebf6a93090a2c585cea9024adc2e3eaf8f82460e08df2f9c67f6d9c02c2c"
+            },
+            {
+                "path": "public/assets/img/remaster/halloween-pumpkins.webp",
+                "width": 1536,
+                "height": 1024,
+                "bytes": 163192,
+                "sha256": "1cb332dcd04aa3001b2ab4301ff84b2ccb9111587b12c368cc7e9937fa9ad500"
+            }
+        ]
+    },
+    {
+        "source": "public/assets/img/krai/modes/survival-plus/survival-community.webp",
+        "source_sha256": "e325a2879a94d8b7f43a13799e551be1543ae64ff61594e9155661fa8d0edb77",
+        "variants": [
+            {
+                "path": "public/assets/img/krai/modes/survival-plus/survival-community-480.webp",
+                "width": 480,
+                "height": 270,
+                "bytes": 46506,
+                "sha256": "7ec7e42fe24c72018474349635bcf2c6c3f076005f61bf9711e58cda48493349"
+            },
+            {
+                "path": "public/assets/img/krai/modes/survival-plus/survival-community-960.webp",
+                "width": 960,
+                "height": 540,
+                "bytes": 144344,
+                "sha256": "4764c9a72979e2d52eb7e80c3f0ddfc46325a03c517ba65811d2458009bb0c20"
+            }
+        ]
+    },
+    {
+        "source": "public/assets/img/krai/modes/survival-plus/survival-village.webp",
+        "source_sha256": "bc4b0506e8ad8d5164069ee29726f48f0b724d6b391ddf70c4ef21cb7a8a078d",
+        "variants": [
+            {
+                "path": "public/assets/img/krai/modes/survival-plus/survival-village-480.webp",
+                "width": 480,
+                "height": 270,
+                "bytes": 44342,
+                "sha256": "11ac090eb729bec6c322944b33cd120a4623916cd1b3b86c6bdcdbc873f314fa"
+            },
+            {
+                "path": "public/assets/img/krai/modes/survival-plus/survival-village-960.webp",
+                "width": 960,
+                "height": 540,
+                "bytes": 142642,
+                "sha256": "7de3e74da338428b98f1ac09b7d05aad64af12ee1e46a66a2aa5a5c02b3a7419"
+            }
+        ]
+    },
+    {
+        "source": "public/assets/img/krai/modes/editorial/rust-core.webp",
+        "source_sha256": "c17bfe9ff918f6a56e30b83ea2f5aafc374f690d5bb3408ce734d5e9ea9475e5",
+        "variants": [
+            {
+                "path": "public/assets/img/krai/modes/editorial/rust-core-480.webp",
+                "width": 480,
+                "height": 270,
+                "bytes": 22524,
+                "sha256": "7ea2f205566c403a154ce5025c9c0b465aff4275e49ea11b17b3d95312bf64dc"
+            },
+            {
+                "path": "public/assets/img/krai/modes/editorial/rust-core-960.webp",
+                "width": 960,
+                "height": 540,
+                "bytes": 72936,
+                "sha256": "add71d6f6a3764b7843211037912d8fd18a23fcba145b8c3f17dc6a206cb3e56"
+            }
+        ]
+    },
+    {
+        "source": "public/assets/img/krai/modes/editorial/city-block.webp",
+        "source_sha256": "773b6dacd77f8b3a1da751d9a1f8fcc5fc167f8fcb65c4da908fa7d6d974c9da",
+        "variants": [
+            {
+                "path": "public/assets/img/krai/modes/editorial/city-block-480.webp",
+                "width": 480,
+                "height": 270,
+                "bytes": 33536,
+                "sha256": "4d5cd8a1813d809b2ee68365d32bb0e4cc5628f0b3a9f4981531d4f47d7d3dc5"
+            },
+            {
+                "path": "public/assets/img/krai/modes/editorial/city-block-960.webp",
+                "width": 960,
+                "height": 540,
+                "bytes": 107584,
+                "sha256": "b25079198294f239236df1b145983f01abcb30a1d331e6e8d5afc6ea50cd5cab"
+            }
+        ]
+    },
+    {
+        "source": "public/assets/img/krai/modes/anarchy-editorial-final.webp",
+        "source_sha256": "66412039370e221dca414611aebfe8d7285025f132a5851f2e828f5fd19401c5",
+        "variants": [
+            {
+                "path": "public/assets/img/krai/modes/anarchy-editorial-final-480.webp",
+                "width": 480,
+                "height": 214,
+                "bytes": 18760,
+                "sha256": "afc205b27b7d7d80c4a79def9458ebd5272a985d4c0df9d05b3379a7b64d6122"
+            },
+            {
+                "path": "public/assets/img/krai/modes/anarchy-editorial-final-960.webp",
+                "width": 960,
+                "height": 429,
+                "bytes": 62562,
+                "sha256": "966fe2cfdc2b08dc3dab5b809dfe6b6cd99984d6a2a65af165eb9ccd5957006f"
+            }
+        ]
+    },
+    {
+        "source": "public/assets/img/krai/modes/anarchy-economy.webp",
+        "source_sha256": "d1c0f775e20e6c2222ba4ef4f66138cc7f7ef5fd0ea0f2131499fd429dfa72c6",
+        "variants": [
+            {
+                "path": "public/assets/img/krai/modes/anarchy-economy-480.webp",
+                "width": 480,
+                "height": 270,
+                "bytes": 31478,
+                "sha256": "e5d9bd3b9f13ff3c3c9d2ab31c08bff3af0d4a7b3ac37ff8d6bb53301e2b3652"
+            },
+            {
+                "path": "public/assets/img/krai/modes/anarchy-economy-960.webp",
+                "width": 960,
+                "height": 540,
+                "bytes": 91620,
+                "sha256": "1e24dc29ff828862641440b60086f91d12f2a13965dd5655269345fbaa1094af"
+            }
+        ]
+    },
+    {
+        "source": "public/assets/img/krai/news/krai-network-update.webp",
+        "source_sha256": "48f3f5fc31bcd92cd9940d2b82013275cccbe46e9d95e6d34b0856fee0b9b564",
+        "variants": [
+            {
+                "path": "public/assets/img/krai/news/krai-network-update-480.webp",
+                "width": 480,
+                "height": 270,
+                "bytes": 30740,
+                "sha256": "40779fe6238764777299bffc4e601b23edeed6e378397c74668a7564de54537b"
+            },
+            {
+                "path": "public/assets/img/krai/news/krai-network-update-960.webp",
+                "width": 960,
+                "height": 540,
+                "bytes": 103116,
+                "sha256": "070ef861828d9cce4ee25e8412d3b16f179a04e035c01b282f24f2ac5b026175"
+            }
+        ]
+    }
+]

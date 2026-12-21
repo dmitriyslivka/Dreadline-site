@@ -1,0 +1,805 @@
+{
+  "checked_at_utc": "2026-10-22T03:23:44.729102+00:00",
+  "summary": {
+    "pages_checked": 78,
+    "themed_pages": 78,
+    "exactly_one_season_strip": 78,
+    "toggle_present": 78,
+    "rendered_php_diagnostics": 0,
+    "sitemap_entries": 60,
+    "assets_checked": 177,
+    "crawl_errors": 0,
+    "compiled_strip_58px_desktop_54px_mobile": true,
+    "sources_changed_during_check": [],
+    "failed_pages": [],
+    "homepage_wording_verified": true
+  },
+  "pages": {
+    "/": {
+      "status": 200,
+      "final_path": "/",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "9b49ac6430bc397a207eb42272e3a968a527d9d8d381e308d36346085a62dc03"
+    },
+    "/cart": {
+      "status": 200,
+      "final_path": "/cart",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "1a5fc521e5079bc32c0abf902d3a2e5cbd8c5a4026b38eadcae138d40bd23630"
+    },
+    "/cookies": {
+      "status": 200,
+      "final_path": "/cookies",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "556ccf4f769bdbfe10c0814a125001a8400e61b59b62166c26857ec71d25211d"
+    },
+    "/dayz-stalker-rp-ukraine": {
+      "status": 200,
+      "final_path": "/dayz-stalker-rp-ukraine",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "9d9d2a353b9abe53d942eef55d5d902e8239f54a13db5499fe1f00f0f24389e2"
+    },
+    "/en": {
+      "status": 200,
+      "final_path": "/en",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "2850d156a99feddba19bd0f804737d8d364a133b2517ebd2c6566420cae9ab00"
+    },
+    "/en/cart": {
+      "status": 200,
+      "final_path": "/en/cart",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "27958854268799d74760d51bc339477e53440c74ba3dbdaf514f6e7207f73e5e"
+    },
+    "/en/cookies": {
+      "status": 200,
+      "final_path": "/en/cookies",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "cdf8141e301aef19ade7229a414acda2a1ad6192737fc4be2a9f4656536d9aac"
+    },
+    "/en/dayz-stalker-rp-ukraine": {
+      "status": 200,
+      "final_path": "/en/dayz-stalker-rp-ukraine",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "2d43f83ee4ea977594a606ce04578a03a6740d7c2c5f6f41d5c1bec7f516234f"
+    },
+    "/en/forgot-password": {
+      "status": 200,
+      "final_path": "/en/forgot-password",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "48e37ef46faa141982238ec43258fb4f0bbe85dd6db5836e1a3719ee262c0aac"
+    },
+    "/en/garrys-mod-server-ukraine": {
+      "status": 200,
+      "final_path": "/en/garrys-mod-server-ukraine",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "5f2159c5669187c46a99ffd4c4bbe5d2f748136e5c2eb8a29cf42858c4548425"
+    },
+    "/en/login": {
+      "status": 200,
+      "final_path": "/en/login",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "5a799b9d47678f566551829c2c138bffa3ea0b1b5e305648f83106fea40227c8"
+    },
+    "/en/minecraft-servers-ukraine": {
+      "status": 200,
+      "final_path": "/en/minecraft-servers-ukraine",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "f6eb08d7b34f783f9be446291d179bddedfdd3d192ceb5bf12d52b5d5fb0b272"
+    },
+    "/en/modes/dayz-stalker-rp": {
+      "status": 200,
+      "final_path": "/en/modes/dayz-stalker-rp",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "4a22271b73a5fb96cc5f23b8dbed29b3b2d0b907d8753083c0ba8e2a9effd2af"
+    },
+    "/en/modes/dayz-vanilla": {
+      "status": 200,
+      "final_path": "/en/modes/dayz-vanilla",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "f32630adcfc0e16dc81c681a63c84e66ffe256093a2091561a7ab3db7930048f"
+    },
+    "/en/modes/gmod-darkrp": {
+      "status": 200,
+      "final_path": "/en/modes/gmod-darkrp",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "99ede9de917fde82615b0ad5622efb7d3017fe2f4aefe557193619610ae9e8a4"
+    },
+    "/en/modes/minecraft-anarchy-plus": {
+      "status": 200,
+      "final_path": "/en/modes/minecraft-anarchy-plus",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "814ac8021854825c1aa4461032b50ae603056a1ab96e714a2db37563b92314bf"
+    },
+    "/en/modes/minecraft-survival-plus": {
+      "status": 200,
+      "final_path": "/en/modes/minecraft-survival-plus",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "d3013318b90a936b3d71a1bccfa32e20608abf8a0ff42399ce21e37a7a03b5b8"
+    },
+    "/en/modes/rust-x10-plus": {
+      "status": 200,
+      "final_path": "/en/modes/rust-x10-plus",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "9bc6cd09c163d4be0c01d5683481a626c296fc179d4a8444c1b993d59f6735fb"
+    },
+    "/en/modes/rust-x2-vanilla": {
+      "status": 200,
+      "final_path": "/en/modes/rust-x2-vanilla",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "188988f54319b8f2e3e7650ab0df0c3c89522ce1b82680b7df29c444c7329316"
+    },
+    "/en/monitoring": {
+      "status": 200,
+      "final_path": "/en/monitoring",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "bc287855f87fabe8c9416e455b4bf43fe61c6d5ee766fc88d04faf0568af7bee"
+    },
+    "/en/news": {
+      "status": 200,
+      "final_path": "/en/news",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "29f8a001b609699bc032a9e9e1740164529cbb21605af469b8ca9c3637abf43f"
+    },
+    "/en/news/krai-network-site-update-september-2026": {
+      "status": 200,
+      "final_path": "/en/news/krai-network-site-update-september-2026",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "e1d34bc4a1279ee12ce62907ea4756e40b5a066b3d4398e57367fe2ed735c7ac"
+    },
+    "/en/opportunities": {
+      "status": 200,
+      "final_path": "/en/opportunities",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "f182878d68a86db6e4e7e59426a4e9f74c186b3a7fce558038859757dde19851"
+    },
+    "/en/opportunities/careers": {
+      "status": 200,
+      "final_path": "/en/opportunities/careers",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "df5ece173bef019d31f570209b6a91aee5f6573b54d09004eaba52aa234543eb"
+    },
+    "/en/opportunities/franchise": {
+      "status": 200,
+      "final_path": "/en/opportunities/franchise",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "a4d878cd7885252c90f2c7c8c3cf2f35462a9a3a13ff044bd90dc4175f7ab509"
+    },
+    "/en/opportunities/sponsorship": {
+      "status": 200,
+      "final_path": "/en/opportunities/sponsorship",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "687f8b5cae099b949a2db169d5b579d482d4f0b91629e5fea3dc084eec1b3a73"
+    },
+    "/en/partners": {
+      "status": 200,
+      "final_path": "/en/partners",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "68a6d682df985fc8b2681bfa160cdfd236240677633860f97f57d09310b477cd"
+    },
+    "/en/privacy": {
+      "status": 200,
+      "final_path": "/en/privacy",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "e373b9d97425f2272a71402130d5b8108233ddd8630b5a264b09e3a1b6ea9a31"
+    },
+    "/en/projects/arma-reforger": {
+      "status": 200,
+      "final_path": "/en/projects/arma-reforger",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "7f2404c76fb9486bbcc94a5f562055f7fd70aa6c614ba02207f553266980d443"
+    },
+    "/en/projects/minecraft-future": {
+      "status": 200,
+      "final_path": "/en/projects/minecraft-future",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "a9bee889a9f8f462820af1921ea7061283ee9dc2d082abe868792e2935fd0a3b"
+    },
+    "/en/projects/rust-future": {
+      "status": 200,
+      "final_path": "/en/projects/rust-future",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "effcebdfdc66db8d97d18ff3bc15278fc6d9d2b309b659e6be3805dc218c26ec"
+    },
+    "/en/register": {
+      "status": 200,
+      "final_path": "/en/register",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "a2ad206cfe8cb6820837bbab3facb53181e8d71d10c23e58acc530d297eef0b6"
+    },
+    "/en/roadmap": {
+      "status": 200,
+      "final_path": "/en/news",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "55b615c56180a0f4ef44335a20bb51f28081c6f8e2075bc5c1cf9f257c965e09"
+    },
+    "/en/rules": {
+      "status": 200,
+      "final_path": "/en/rules",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "eca26007e34e905d415dacd72301f2c55e29d5f72776fc854d71ea3a82dbac55"
+    },
+    "/en/servers": {
+      "status": 200,
+      "final_path": "/en/servers",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "47e2a1228b790957f5624566df2c481bd83bcd291c2aef2b07ef50d19f3e2d4c"
+    },
+    "/en/servers/dayz-krai-zone": {
+      "status": 200,
+      "final_path": "/en/servers/dayz-krai-zone",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "cc7805369aeefa3987888352985b81287a651a46683da8363c71955b81be42ea"
+    },
+    "/en/servers/gmod-krai-city": {
+      "status": 200,
+      "final_path": "/en/servers/gmod-krai-city",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "45c91e6e6762d12084f57e09f535921e9dbcdb242f9e5e5d89c90644e0764d8c"
+    },
+    "/en/servers/minecraft-anarchy-plus": {
+      "status": 200,
+      "final_path": "/en/servers/minecraft-anarchy-plus",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "2171c1afdf7981c1563b930b549a9b52b6f6ad614b6ba921301e458232abe332"
+    },
+    "/en/store": {
+      "status": 200,
+      "final_path": "/en/store",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "55a88c9a202d175b36548b73efd7c1cbfe9649e75f074e247afd21e6936cc84c"
+    },
+    "/en/support": {
+      "status": 200,
+      "final_path": "/en/support",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "ce88240e4372762d1b84bc87ae1fbfc1bd63de68f589f9ac1790df3c1164e183"
+    },
+    "/en/terms": {
+      "status": 200,
+      "final_path": "/en/terms",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "3acc78848334dd8a428d81d4c7bee61bb7416558574979c67252403b2ad55526"
+    },
+    "/en/wiki": {
+      "status": 200,
+      "final_path": "/en/wiki",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "4ad445838fecd0cdbdd51a76b81a64c8bb3b94e6038b5e9f5738a83201f26a40"
+    },
+    "/forgot-password": {
+      "status": 200,
+      "final_path": "/forgot-password",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "b9f10688a2e37192b3a8e27d7cdc6bd7e57092dd7714d726a6a52f64f7db7326"
+    },
+    "/garrys-mod-server-ukraine": {
+      "status": 200,
+      "final_path": "/garrys-mod-server-ukraine",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "7e015b8f2344c1388419ad675de4a695c51b662d57cd637116a33ac81729faaa"
+    },
+    "/login": {
+      "status": 200,
+      "final_path": "/login",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "db68fe88615fd397eeb5abcc2754f40578b3e6c43d01ded1cdc1768d23821b7f"
+    },
+    "/minecraft-servers-ukraine": {
+      "status": 200,
+      "final_path": "/minecraft-servers-ukraine",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "6c2fd979382133adad7770abdd9262df2a2057a37ec4907808a6bebb4d751e13"
+    },
+    "/modes/dayz-stalker-rp": {
+      "status": 200,
+      "final_path": "/modes/dayz-stalker-rp",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "1a5dc5890a25ed17d467af36e75f9e9266c2057ac78f9470a0acab93f1730f6d"
+    },
+    "/modes/dayz-vanilla": {
+      "status": 200,
+      "final_path": "/modes/dayz-vanilla",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "4bdb842e65ca951153010be7b2333ac2ac63b9b17898674b5e28689a4b1d6c66"
+    },
+    "/modes/gmod-darkrp": {
+      "status": 200,
+      "final_path": "/modes/gmod-darkrp",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "a63f20b723aacd8761a3db881c772ecbfdb86d734404c38dbd446889eb15517f"
+    },
+    "/modes/minecraft-anarchy-plus": {
+      "status": 200,
+      "final_path": "/modes/minecraft-anarchy-plus",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "e27c8a14ff81519333e8d38044f28f5383b7e876f279d9b53fd9ec804c5675b5"
+    },
+    "/modes/minecraft-survival-plus": {
+      "status": 200,
+      "final_path": "/modes/minecraft-survival-plus",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "f8e9d11f43b757e8545d982607e7bc3c54daa7b6c16dba5d3a1e4b6f05ff4c5e"
+    },
+    "/modes/rust-x10-plus": {
+      "status": 200,
+      "final_path": "/modes/rust-x10-plus",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "9360ed5d7361ea5457b7d0359dada6a80c43795ecbb88fd52c0ede2807920309"
+    },
+    "/modes/rust-x2-vanilla": {
+      "status": 200,
+      "final_path": "/modes/rust-x2-vanilla",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "76deceda1f7a2712b4e1984d23f8d059df0c909a14895aaefa9001ef7a672021"
+    },
+    "/monitoring": {
+      "status": 200,
+      "final_path": "/monitoring",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "2087fd4793bd2e8d1c54209620c862258ddf26dfa5374f8cf6f403e9e4b21f44"
+    },
+    "/news": {
+      "status": 200,
+      "final_path": "/news",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "2c72000752a4d165eb23f44539b5ed14acfaed85b8f5edf676f9c6c198ca3166"
+    },
+    "/news/krai-network-site-update-september-2026": {
+      "status": 200,
+      "final_path": "/news/krai-network-site-update-september-2026",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "c366f68b307639fc3eb4f649242dbc2744e37ee6aca65a9c98add0de2a1b1dff"
+    },
+    "/opportunities": {
+      "status": 200,
+      "final_path": "/opportunities",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "217b9442a05a32bc1908004770754651a8e4e7ab33977a0e00ca0def55aed3f0"
+    },
+    "/opportunities/careers": {
+      "status": 200,
+      "final_path": "/opportunities/careers",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "11b67247581857e3a11850bf8ca0121f2ea04db5785ade358a7dda9b3f1c0875"
+    },
+    "/opportunities/franchise": {
+      "status": 200,
+      "final_path": "/opportunities/franchise",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "a9e7bbba667cb230c30b940bdb411b28f237721f3b8e023026cb5d9c1fa413d6"
+    },
+    "/opportunities/sponsorship": {
+      "status": 200,
+      "final_path": "/opportunities/sponsorship",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "5440aeb90d5fecc89fa1079e17fe20600af57f93dfa7af9ddce34a84a42ccb58"
+    },
+    "/partners": {
+      "status": 200,
+      "final_path": "/partners",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "ba4100964e373a4a958ddde3de9c0b5eb2543b33ec5c827eae25f92ce5e68a48"
+    },
+    "/privacy": {
+      "status": 200,
+      "final_path": "/privacy",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "085cf3323d9371957af74220b260951af74ebf980ec6ff92ddb1e71ccac87107"
+    },
+    "/projects/arma-reforger": {
+      "status": 200,
+      "final_path": "/projects/arma-reforger",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "32e764ab97ca12eece8e87dfb711b72c58e29931b9d87013d4eaf4bad3de4659"
+    },
+    "/projects/minecraft-future": {
+      "status": 200,
+      "final_path": "/projects/minecraft-future",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "a4194896572ffad92300da42195369847e9c04659e404674f5988b3c891673cb"
+    },
+    "/projects/rust-future": {
+      "status": 200,
+      "final_path": "/projects/rust-future",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "cdcd577b65587f7d7d30674bb32af7df53195b343ab6ceb64eb3856489cbb68b"
+    },
+    "/register": {
+      "status": 200,
+      "final_path": "/register",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "40c5465b8c5bed45fae2e7fe8231b87854ce14a359bd3c5616d8bef04f4470a1"
+    },
+    "/roadmap": {
+      "status": 200,
+      "final_path": "/news",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "9ace2c066adf1ee5b5936acf6426a690f3d0a58a6830124e888896ce2b3eee87"
+    },
+    "/rules": {
+      "status": 200,
+      "final_path": "/rules",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "6dc828df51461b631e72cdd8bd215c10b6f7277f7e996c2fe4c315a505b67923"
+    },
+    "/servers": {
+      "status": 200,
+      "final_path": "/servers",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "a7bec56048395b9096698c47c1118c874f20756eb823064185fb26cd7585234a"
+    },
+    "/servers/dayz-krai-zone": {
+      "status": 200,
+      "final_path": "/servers/dayz-krai-zone",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "c196c90adbb8a1dc1b958d2454d408649b432e4d558765474007bce0c07de15e"
+    },
+    "/servers/gmod-krai-city": {
+      "status": 200,
+      "final_path": "/servers/gmod-krai-city",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "6bee6a759ce84396ebadeed164f8b34f49627d30c5d705e78901e1fafb8a8efa"
+    },
+    "/servers/minecraft-anarchy-plus": {
+      "status": 200,
+      "final_path": "/servers/minecraft-anarchy-plus",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "b6635b86647be10bf0c8b73950feed76cf2bdc1de9fbf13698cdb5db0676fc74"
+    },
+    "/store": {
+      "status": 200,
+      "final_path": "/store",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "78e32f4c2e35e7b3dc50ef9c0aedfd93648ff7cb17049caf5881d96e6b933ec0"
+    },
+    "/support": {
+      "status": 200,
+      "final_path": "/support",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "fc421482278e85a53714f349e91cedc135ebef0736c39f852b89a90b0bc80f53"
+    },
+    "/terms": {
+      "status": 200,
+      "final_path": "/terms",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "b6ed5b6340eb106fdd13b8fd7a7af946399d6a3a4f455427b32d8ef727b64e6a"
+    },
+    "/wiki": {
+      "status": 200,
+      "final_path": "/wiki",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "4d366b27d02db51215141748a2c98f3aacb64c62fe97ecd151258c1ccff67401"
+    },
+    "/checkout": {
+      "status": 200,
+      "final_path": "/checkout",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "11304c8e1be2f2c972c3e50ea73429f563fb54d99f15486059beb071d78797d6"
+    },
+    "/en/checkout": {
+      "status": 200,
+      "final_path": "/en/checkout",
+      "theme": true,
+      "season_strip_count": 1,
+      "toggle": true,
+      "php_diagnostics": false,
+      "html_sha256": "def2cde6fca2bbe323ef12414e875e9328f86ad888f85a45f5bc421bedc33947"
+    }
+  },
+  "loaded_css": {
+    "assets/css/remaster.min.css": {
+      "sha256": "6b156ca5584d17928f198f56c521c08175e52b2c73a47ca5a887a8a43fa7169b",
+      "contains_58px_strip": true,
+      "contains_54px_mobile_strip": true
+    }
+  },
+  "source_fingerprints": {
+    "resources/views/layout.php": {
+      "sha256": "a8cf00ae18ee8581ddab102fc9879e7b274a6ffb23994fc50a489ee83731f920",
+      "bytes": 18541,
+      "modified_utc": "2026-10-22T03:12:11.853736+00:00"
+    },
+    "resources/views/partials/season-strip.php": {
+      "sha256": "400d25b42e00d29c1113464c2a5e59f6f316582d71930b6a3004ec0c56ab694a",
+      "bytes": 566,
+      "modified_utc": "2026-10-22T03:16:23.225264+00:00"
+    },
+    "resources/views/partials/season-toggle.php": {
+      "sha256": "552ec0d085ab5c077d4a4445ca524899e123237b3593199f26ba7f9ee8a3ef92",
+      "bytes": 400,
+      "modified_utc": "2026-10-22T03:12:11.856754+00:00"
+    },
+    "app/Core/SeasonalTheme.php": {
+      "sha256": "f00c1138d50c1a56f2a04c629379fe892d348179ffe5924e5931a8c4436c96a7",
+      "bytes": 1195,
+      "modified_utc": "2026-10-22T03:07:47.086779+00:00"
+    },
+    "config/seasonal.php": {
+      "sha256": "1148d9370b7f8b85b815d4827bf448388b6a5afe4058fcf4fd65fdd95cbc4c82",
+      "bytes": 221,
+      "modified_utc": "2026-10-22T03:07:47.086779+00:00"
+    },
+    "public/assets/css/remaster-season.css": {
+      "sha256": "c04e97d56b7fb36cdfba3bd68c797bd45e260454b3c40cce1f3fa2e8b737b271",
+      "bytes": 5037,
+      "modified_utc": "2026-10-22T03:15:35.832433+00:00"
+    },
+    "public/assets/css/remaster.min.css": {
+      "sha256": "6b156ca5584d17928f198f56c521c08175e52b2c73a47ca5a887a8a43fa7169b",
+      "bytes": 91897,
+      "modified_utc": "2026-10-22T03:15:38.237344+00:00"
+    },
+    "public/assets/js/remaster.js": {
+      "sha256": "b840a2c1e3a9ad9ec16c6825ec7bc1f01a7a3e3ed5151db9f24e99b083af6194",
+      "bytes": 9962,
+      "modified_utc": "2026-10-22T03:15:38.257942+00:00"
+    },
+    "public/assets/js/remaster-chunks/remaster-season-K7HJR2YN.js": {
+      "sha256": "08bc830821c0ad8620cc193f642fccbbfa153c636b760d257baf059882abf824",
+      "bytes": 2232,
+      "modified_utc": "2026-10-22T03:15:38.258482+00:00"
+    },
+    "public/assets/js/remaster-chunks/remaster-sphere-4WICWCHS.js": {
+      "sha256": "6234260651c8593a392aed1235c85759fb20c301cfc0bf1e5045616207e94e40",
+      "bytes": 45301,
+      "modified_utc": "2026-10-22T03:15:38.259015+00:00"
+    },
+    "resources/views/home.php": {
+      "sha256": "cf36f5f59106b7c4c2c51050bb22b58b09fd65ba41cdbf3926e673c72c0fb412",
+      "bytes": 22540,
+      "modified_utc": "2026-10-22T03:21:22.396183+00:00"
+    }
+  },
+  "notes": [
+    "All78 requested public HTML responses include the Halloween theme, one compact seasonal strip and an effects control.",
+    "Decorative pumpkin repetition is intentional and separate from the21 distinct homepage photographic scenes.",
+    "Authenticated admin screens are deliberately outside the public seasonal presentation.",
+    "Read-only source and HTTP verification; no application, configuration, database or hosting changes.",
+    "Only benign crawl warning is the actual Discord channel name on English rules.",
+    "Refreshed after final homepage wording: Ukrainian gaming servers, with matching bilingual H1 and updated title/description. No application source changes."
+  ],
+  "homepage_metadata": {
+    "/": {
+      "h1": "Українські ігрові сервери.",
+      "title": "Українські ігрові сервери — KRAI NETWORK",
+      "description": "Українські ігрові сервери KRAI NETWORK: Minecraft Анархія Plus, KRAI CITY DarkRP і KRAI ZONE STALKER RP. Режими, правила та інструкції підключення."
+    },
+    "/en": {
+      "h1": "Ukrainian gaming servers.",
+      "title": "Ukrainian gaming servers — KRAI NETWORK",
+      "description": "Ukrainian gaming servers at KRAI NETWORK: Minecraft Anarchy Plus, KRAI CITY DarkRP and KRAI ZONE STALKER RP. Explore modes, rules and connection guides."
+    }
+  }
+}

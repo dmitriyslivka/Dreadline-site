@@ -1,0 +1,23 @@
+import { chromium } from 'playwright';
+const browser = await chromium.launch({ headless: true });
+const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 } });
+const page = await ctx.newPage();
+const fails = [];
+page.on('pageerror', (e) => fails.push('pageerror: ' + e.message));
+page.on('console', (m) => { if (m.type() === 'error') fails.push('console: ' + m.text()); });
+await page.goto('http://127.0.0.1:8080/', { waitUntil: 'networkidle' });
+await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight / 2));
+await page.waitForTimeout(900);
+const hidden = await page.evaluate(() => [...document.querySelectorAll('[data-reveal]')].filter((el) => getComputedStyle(el).opacity === '0').map((el) => el.className || el.tagName));
+console.log('unrevealed after scroll:', JSON.stringify(hidden));
+const introBox = await page.evaluate(() => { const el = document.querySelector('.krai-section-intro'); if (!el) return null; const r = el.getBoundingClientRect(); return { top: Math.round(r.top), h: Math.round(r.height), opacity: getComputedStyle(el).opacity }; });
+console.log('intro:', JSON.stringify(introBox));
+await page.screenshot({ path: 'tools/audit-shots/check-home-mid.png' });
+// cookie banner state
+await page.waitForTimeout(1500);
+const cookieVisible = await page.evaluate(() => { const el = document.querySelector('[data-cookie-consent]'); return el ? !el.hidden : null; });
+console.log('cookie visible after 1.5s:', cookieVisible);
+const overflow = await page.evaluate(() => document.documentElement.scrollWidth > document.documentElement.clientWidth + 1);
+console.log('h-overflow:', overflow);
+console.log(fails.length ? fails.join('\n') : 'no page errors');
+await browser.close();

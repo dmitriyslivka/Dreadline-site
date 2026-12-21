@@ -1,0 +1,2857 @@
+{
+  "summary": {
+    "base": "http://127.0.0.1:8096",
+    "sitemap_entries": 62,
+    "pages_crawled": 88,
+    "assets_checked": 155,
+    "errors": 0,
+    "warnings": 2,
+    "local_robots_disallow_all": true,
+    "noindex_pages": 88,
+    "total_html_bytes": 1533736
+  },
+  "errors": [],
+  "warnings": [
+    {
+      "path": "/en/news/anarchy-plus-nich-likhtariv-rc1",
+      "kind": "English body contains Cyrillic",
+      "examples": [
+        " Their progression follows one clear sequence: Eight KRAI ranks БЛУКАЧ → СЛІДОПИТ → РЕЙДЕР → МИСЛИВЕЦЬ → ШТУРМОВИК → ЗАВОЙОВНИК → ДОМІНАТОР → ЛЕГЕНДА"
+      ]
+    },
+    {
+      "path": "/en/rules",
+      "kind": "English body contains Cyrillic",
+      "examples": [
+        " Source: Discord • #📜・правила Version 1"
+      ]
+    }
+  ],
+  "pages": {
+    "/": {
+      "status": 200,
+      "final_path": "/",
+      "redirected": false,
+      "bytes": 21750,
+      "response_ms": 93,
+      "title": "KRAI NETWORK — українські ігрові сервери та спільнота",
+      "description": "Знайди свій світ у KRAI NETWORK: Minecraft Анархія Plus, KRAI CITY DarkRP і KRAI ZONE STALKER RP. Статус серверів, підключення та новини спільноти.",
+      "h1": [
+        "Українські ігрові сервери"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/",
+        "en": "http://127.0.0.1:8096/en",
+        "x-default": "http://127.0.0.1:8096/"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "WebSite"
+      ]
+    },
+    "/careers": {
+      "status": 200,
+      "final_path": "/careers",
+      "redirected": false,
+      "bytes": 14668,
+      "response_ms": 78,
+      "title": "Ролі та можливості у команді | KRAI NETWORK",
+      "description": "Переглянь реальні відкриті ролі KRAI NETWORK, задачі й умови участі або надішли команді власну пропозицію співпраці.",
+      "h1": [
+        "Вакансії та команда KRAI"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/careers",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/careers",
+        "en": "http://127.0.0.1:8096/en/careers",
+        "x-default": "http://127.0.0.1:8096/careers"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "CollectionPage"
+      ]
+    },
+    "/cart": {
+      "status": 200,
+      "final_path": "/cart",
+      "redirected": false,
+      "bytes": 13669,
+      "response_ms": 78,
+      "title": "Кошик — KRAI NETWORK",
+      "description": "Перевір товари перед оформленням.",
+      "h1": [
+        "Твій кошик"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/cart",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/cart",
+        "en": "http://127.0.0.1:8096/en/cart",
+        "x-default": "http://127.0.0.1:8096/cart"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "Organization"
+      ]
+    },
+    "/cookies": {
+      "status": 200,
+      "final_path": "/cookies",
+      "redirected": false,
+      "bytes": 18129,
+      "response_ms": 78,
+      "title": "Файли cookies та вибір приватності — KRAI NETWORK",
+      "description": "Які cookies використовує KRAI NETWORK для сеансів і безпеки, як працює необов’язкова аналітика та як змінити свої налаштування cookies.",
+      "h1": [
+        "Файли cookies та вибір приватності"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/cookies",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/cookies",
+        "en": "http://127.0.0.1:8096/en/cookies",
+        "x-default": "http://127.0.0.1:8096/cookies"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "Organization"
+      ]
+    },
+    "/dayz-stalker-rp-ukraine": {
+      "status": 200,
+      "final_path": "/dayz-stalker-rp-ukraine",
+      "redirected": false,
+      "bytes": 20291,
+      "response_ms": 63,
+      "title": "Український DayZ STALKER RP — KRAI ZONE | KRAI",
+      "description": "Український DayZ STALKER RP у KRAI ZONE: атмосфера Зони, рольовий відіграш і виживання. Закрита бета; доступ та новини — у Discord.",
+      "h1": [
+        "KRAI ZONE — український STALKER RP у DayZ"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/dayz-stalker-rp-ukraine",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/dayz-stalker-rp-ukraine",
+        "en": "http://127.0.0.1:8096/en/dayz-stalker-rp-ukraine",
+        "x-default": "http://127.0.0.1:8096/dayz-stalker-rp-ukraine"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "CollectionPage",
+        "FAQPage",
+        "BreadcrumbList"
+      ]
+    },
+    "/en": {
+      "status": 200,
+      "final_path": "/en",
+      "redirected": false,
+      "bytes": 19925,
+      "response_ms": 78,
+      "title": "KRAI NETWORK — Ukrainian gaming servers & community",
+      "description": "Find your world at KRAI NETWORK: Minecraft Anarchy Plus, KRAI CITY DarkRP and KRAI ZONE STALKER RP. Server status, connection help and community news.",
+      "h1": [
+        "Ukrainian gaming servers"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/",
+        "en": "http://127.0.0.1:8096/en",
+        "x-default": "http://127.0.0.1:8096/"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "WebSite"
+      ]
+    },
+    "/en/careers": {
+      "status": 200,
+      "final_path": "/en/careers",
+      "redirected": false,
+      "bytes": 12894,
+      "response_ms": 46,
+      "title": "Team roles and opportunities | KRAI NETWORK",
+      "description": "Explore real open roles at KRAI NETWORK, review responsibilities and terms, or send your own collaboration proposal to the team.",
+      "h1": [
+        "Careers and the KRAI team"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/careers",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/careers",
+        "en": "http://127.0.0.1:8096/en/careers",
+        "x-default": "http://127.0.0.1:8096/careers"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "CollectionPage"
+      ]
+    },
+    "/en/cart": {
+      "status": 200,
+      "final_path": "/en/cart",
+      "redirected": false,
+      "bytes": 12424,
+      "response_ms": 79,
+      "title": "Cart — KRAI NETWORK",
+      "description": "Review products before checkout.",
+      "h1": [
+        "Your cart"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/cart",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/cart",
+        "en": "http://127.0.0.1:8096/en/cart",
+        "x-default": "http://127.0.0.1:8096/cart"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "Organization"
+      ]
+    },
+    "/en/cookies": {
+      "status": 200,
+      "final_path": "/en/cookies",
+      "redirected": false,
+      "bytes": 14808,
+      "response_ms": 62,
+      "title": "Cookies and privacy choices — KRAI NETWORK",
+      "description": "Learn which cookies KRAI NETWORK uses for sessions and security, how optional analytics works, and how to change your cookie preferences.",
+      "h1": [
+        "Cookies and privacy choices"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/cookies",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/cookies",
+        "en": "http://127.0.0.1:8096/en/cookies",
+        "x-default": "http://127.0.0.1:8096/cookies"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "Organization"
+      ]
+    },
+    "/en/dayz-stalker-rp-ukraine": {
+      "status": 200,
+      "final_path": "/en/dayz-stalker-rp-ukraine",
+      "redirected": false,
+      "bytes": 17842,
+      "response_ms": 63,
+      "title": "Ukrainian DayZ STALKER RP — KRAI ZONE | KRAI",
+      "description": "Explore Ukrainian DayZ STALKER RP at KRAI ZONE: the Zone’s atmosphere, roleplay and survival. In closed beta; access and news are on Discord.",
+      "h1": [
+        "KRAI ZONE, Ukrainian STALKER roleplay in DayZ"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/dayz-stalker-rp-ukraine",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/dayz-stalker-rp-ukraine",
+        "en": "http://127.0.0.1:8096/en/dayz-stalker-rp-ukraine",
+        "x-default": "http://127.0.0.1:8096/dayz-stalker-rp-ukraine"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "CollectionPage",
+        "FAQPage",
+        "BreadcrumbList"
+      ]
+    },
+    "/en/forgot-password": {
+      "status": 200,
+      "final_path": "/en/forgot-password",
+      "redirected": false,
+      "bytes": 12901,
+      "response_ms": 47,
+      "title": "Recover your KRAI Account",
+      "description": "Sign in to your KRAI Account to manage profile settings and connected services, or recover access using your account email.",
+      "h1": [
+        "Recover your account"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/forgot-password",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/forgot-password",
+        "en": "http://127.0.0.1:8096/en/forgot-password",
+        "x-default": "http://127.0.0.1:8096/forgot-password"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "Organization"
+      ]
+    },
+    "/en/garrys-mod-server-ukraine": {
+      "status": 200,
+      "final_path": "/en/garrys-mod-server-ukraine",
+      "redirected": false,
+      "bytes": 17206,
+      "response_ms": 62,
+      "title": "Ukrainian Garry’s Mod DarkRP — KRAI CITY | KRAI",
+      "description": "KRAI CITY is Ukrainian Garry’s Mod DarkRP in closed beta. Explore the city roleplay concept and find announcements about testing access.",
+      "h1": [
+        "KRAI CITY, a Ukrainian DarkRP server for Garry’s Mod"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/garrys-mod-server-ukraine",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/garrys-mod-server-ukraine",
+        "en": "http://127.0.0.1:8096/en/garrys-mod-server-ukraine",
+        "x-default": "http://127.0.0.1:8096/garrys-mod-server-ukraine"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "CollectionPage",
+        "FAQPage",
+        "BreadcrumbList"
+      ]
+    },
+    "/en/login": {
+      "status": 200,
+      "final_path": "/en/login",
+      "redirected": false,
+      "bytes": 13064,
+      "response_ms": 78,
+      "title": "Sign in to KRAI Account",
+      "description": "Sign in to your KRAI Account to manage profile settings and connected services, or recover access using your account email.",
+      "h1": [
+        "Welcome back"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/login",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/login",
+        "en": "http://127.0.0.1:8096/en/login",
+        "x-default": "http://127.0.0.1:8096/login"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "Organization"
+      ]
+    },
+    "/en/minecraft-servers-ukraine": {
+      "status": 200,
+      "final_path": "/en/minecraft-servers-ukraine",
+      "redirected": false,
+      "bytes": 17833,
+      "response_ms": 63,
+      "title": "Ukrainian Minecraft server — Anarchy Plus | KRAI",
+      "description": "Discover KRAI NETWORK’s Ukrainian Minecraft server, Anarchy Plus: current status, server address, rules and help with your first connection.",
+      "h1": [
+        "Anarchy Plus, a Ukrainian Minecraft server"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/minecraft-servers-ukraine",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/minecraft-servers-ukraine",
+        "en": "http://127.0.0.1:8096/en/minecraft-servers-ukraine",
+        "x-default": "http://127.0.0.1:8096/minecraft-servers-ukraine"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "CollectionPage",
+        "FAQPage",
+        "BreadcrumbList"
+      ]
+    },
+    "/en/modes/dayz-stalker-rp": {
+      "status": 200,
+      "final_path": "/en/modes/dayz-stalker-rp",
+      "redirected": false,
+      "bytes": 16808,
+      "response_ms": 62,
+      "title": "KRAI ZONE — Ukrainian DayZ STALKER RP | KRAI",
+      "description": "KRAI ZONE is a Ukrainian DayZ STALKER RP server in closed beta. Explore the format, preparation advice and announcements for testers.",
+      "h1": [
+        "KRAI ZONE · STALKER RP"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/modes/dayz-stalker-rp",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/modes/dayz-stalker-rp",
+        "en": "http://127.0.0.1:8096/en/modes/dayz-stalker-rp",
+        "x-default": "http://127.0.0.1:8096/modes/dayz-stalker-rp"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "WebPage",
+        "FAQPage"
+      ]
+    },
+    "/en/modes/dayz-vanilla": {
+      "status": 200,
+      "final_path": "/en/modes/dayz-vanilla",
+      "redirected": false,
+      "bytes": 16574,
+      "response_ms": 47,
+      "title": "DayZ Frontier++ — upcoming survival mode | KRAI",
+      "description": "Frontier++ is a KRAI NETWORK DayZ concept focused on survival and exploration. Public launch and final settings have not been announced.",
+      "h1": [
+        "Frontier++"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/modes/dayz-vanilla",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/modes/dayz-vanilla",
+        "en": "http://127.0.0.1:8096/en/modes/dayz-vanilla",
+        "x-default": "http://127.0.0.1:8096/modes/dayz-vanilla"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "WebPage",
+        "FAQPage"
+      ]
+    },
+    "/en/modes/gmod-darkrp": {
+      "status": 200,
+      "final_path": "/en/modes/gmod-darkrp",
+      "redirected": false,
+      "bytes": 15623,
+      "response_ms": 47,
+      "title": "KRAI CITY — Ukrainian Garry’s Mod DarkRP | KRAI",
+      "description": "KRAI CITY is a Ukrainian Garry’s Mod DarkRP server in closed beta. Explore its city roleplay concept and follow tester announcements.",
+      "h1": [
+        "KRAI CITY · DarkRP"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/modes/gmod-darkrp",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/modes/gmod-darkrp",
+        "en": "http://127.0.0.1:8096/en/modes/gmod-darkrp",
+        "x-default": "http://127.0.0.1:8096/modes/gmod-darkrp"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "WebPage",
+        "FAQPage"
+      ]
+    },
+    "/en/modes/minecraft-anarchy-plus": {
+      "status": 200,
+      "final_path": "/en/modes/minecraft-anarchy-plus",
+      "redirected": false,
+      "bytes": 18246,
+      "response_ms": 62,
+      "title": "Minecraft Anarchy Plus — Ukrainian server | KRAI",
+      "description": "Anarchy Plus at KRAI NETWORK: a Ukrainian Minecraft survival server. Check its current status, address and connection guide.",
+      "h1": [
+        "Anarchy Plus"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/modes/minecraft-anarchy-plus",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/modes/minecraft-anarchy-plus",
+        "en": "http://127.0.0.1:8096/en/modes/minecraft-anarchy-plus",
+        "x-default": "http://127.0.0.1:8096/modes/minecraft-anarchy-plus"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "WebPage",
+        "FAQPage"
+      ]
+    },
+    "/en/modes/minecraft-survival-plus": {
+      "status": 200,
+      "final_path": "/en/modes/minecraft-survival-plus",
+      "redirected": false,
+      "bytes": 16685,
+      "response_ms": 63,
+      "title": "Minecraft SMP Plus — upcoming mode | KRAI",
+      "description": "Explore the SMP Plus concept at KRAI NETWORK: shared Minecraft survival and building. In development; follow news and discussion on Discord.",
+      "h1": [
+        "SMP Plus"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/modes/minecraft-survival-plus",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/modes/minecraft-survival-plus",
+        "en": "http://127.0.0.1:8096/en/modes/minecraft-survival-plus",
+        "x-default": "http://127.0.0.1:8096/modes/minecraft-survival-plus"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "WebPage",
+        "FAQPage"
+      ]
+    },
+    "/en/modes/rust-x10-plus": {
+      "status": 200,
+      "final_path": "/en/modes/rust-x10-plus",
+      "redirected": false,
+      "bytes": 16607,
+      "response_ms": 47,
+      "title": "Rust Rush X10 — upcoming fast-paced mode | KRAI",
+      "description": "Rush X10 is a fast-paced Rust concept at KRAI NETWORK with planned ×10 rates. In development; testing announcements will appear on Discord.",
+      "h1": [
+        "Rush X10"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/modes/rust-x10-plus",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/modes/rust-x10-plus",
+        "en": "http://127.0.0.1:8096/en/modes/rust-x10-plus",
+        "x-default": "http://127.0.0.1:8096/modes/rust-x10-plus"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "WebPage",
+        "FAQPage"
+      ]
+    },
+    "/en/modes/rust-x2-vanilla": {
+      "status": 200,
+      "final_path": "/en/modes/rust-x2-vanilla",
+      "redirected": false,
+      "bytes": 16535,
+      "response_ms": 47,
+      "title": "Rust Core X2 — in development | KRAI",
+      "description": "Upcoming Rust Core X2 at KRAI NETWORK: a survival concept with planned ×2 rates. In development; no launch date has been announced.",
+      "h1": [
+        "Core X2"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/modes/rust-x2-vanilla",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/modes/rust-x2-vanilla",
+        "en": "http://127.0.0.1:8096/en/modes/rust-x2-vanilla",
+        "x-default": "http://127.0.0.1:8096/modes/rust-x2-vanilla"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "WebPage",
+        "FAQPage"
+      ]
+    },
+    "/en/monitoring": {
+      "status": 200,
+      "final_path": "/en/monitoring",
+      "redirected": false,
+      "bytes": 14636,
+      "response_ms": 63,
+      "title": "Server monitoring — KRAI NETWORK",
+      "description": "Actual availability of KRAI NETWORK directions and verified live readings when they are connected.",
+      "h1": [
+        "Game server status"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/monitoring",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/monitoring",
+        "en": "http://127.0.0.1:8096/en/monitoring",
+        "x-default": "http://127.0.0.1:8096/monitoring"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "CollectionPage"
+      ]
+    },
+    "/en/news": {
+      "status": 200,
+      "final_path": "/en/news",
+      "redirected": false,
+      "bytes": 14946,
+      "response_ms": 156,
+      "title": "Gaming community news | KRAI NETWORK",
+      "description": "Published KRAI NETWORK news: game-world updates, development and changes around the community.",
+      "h1": [
+        "Network news"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/news",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/news",
+        "en": "http://127.0.0.1:8096/en/news",
+        "x-default": "http://127.0.0.1:8096/news"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "Organization"
+      ]
+    },
+    "/en/news/anarchy-plus-nich-likhtariv-rc1": {
+      "status": 200,
+      "final_path": "/en/news/anarchy-plus-nich-likhtariv-rc1",
+      "redirected": false,
+      "bytes": 24577,
+      "response_ms": 219,
+      "title": "Night of Lanterns — Anarchy Plus RC1 update | KRAI MC",
+      "description": "Anarchy Plus 1.0.0.0-RC1 brings a new Minecraft interface, a 200-level Battlepass, trading, ranks and the Night of Lanterns season.",
+      "h1": [
+        "Night of Lanterns: a major Anarchy Plus update"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/news/anarchy-plus-nich-likhtariv-rc1",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/news/anarchy-plus-nich-likhtariv-rc1",
+        "en": "http://127.0.0.1:8096/en/news/anarchy-plus-nich-likhtariv-rc1",
+        "x-default": "http://127.0.0.1:8096/news/anarchy-plus-nich-likhtariv-rc1"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "NewsArticle"
+      ]
+    },
+    "/en/news/krai-network-site-update-september-2026": {
+      "status": 200,
+      "final_path": "/en/news/krai-network-site-update-september-2026",
+      "redirected": false,
+      "bytes": 15373,
+      "response_ms": 125,
+      "title": "KRAI NETWORK: a site update and new directions",
+      "description": "We are updating the site, developing Minecraft, Garry’s Mod and DayZ, and preparing a major update for the next month.",
+      "h1": [
+        "KRAI NETWORK: a site update and new directions"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/news/krai-network-site-update-september-2026",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/news/krai-network-site-update-september-2026",
+        "en": "http://127.0.0.1:8096/en/news/krai-network-site-update-september-2026",
+        "x-default": "http://127.0.0.1:8096/news/krai-network-site-update-september-2026"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "NewsArticle"
+      ]
+    },
+    "/en/opportunities": {
+      "status": 200,
+      "final_path": "/en/opportunities",
+      "redirected": false,
+      "bytes": 13692,
+      "response_ms": 78,
+      "title": "Build with KRAI — cooperation and projects",
+      "description": "Choose how to work with KRAI: a game project, network support, community partnership or a role on the team.",
+      "h1": [
+        "Work with KRAI"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/opportunities",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/opportunities",
+        "en": "http://127.0.0.1:8096/en/opportunities",
+        "x-default": "http://127.0.0.1:8096/opportunities"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "Organization"
+      ]
+    },
+    "/en/opportunities/franchise": {
+      "status": 200,
+      "final_path": "/en/opportunities/franchise",
+      "redirected": false,
+      "bytes": 12646,
+      "response_ms": 78,
+      "title": "Your game project with KRAI",
+      "description": "Discuss your game project, audience, responsibilities and launch plan with the KRAI team.",
+      "h1": [
+        "Your game project"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/opportunities/franchise",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/opportunities/franchise",
+        "en": "http://127.0.0.1:8096/en/opportunities/franchise",
+        "x-default": "http://127.0.0.1:8096/opportunities/franchise"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "Organization"
+      ]
+    },
+    "/en/opportunities/sponsorship": {
+      "status": 200,
+      "final_path": "/en/opportunities/sponsorship",
+      "redirected": false,
+      "bytes": 12705,
+      "response_ms": 63,
+      "title": "Support the KRAI network",
+      "description": "Propose support for infrastructure, development or community content and agree on the scope with the team.",
+      "h1": [
+        "Support the network"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/opportunities/sponsorship",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/opportunities/sponsorship",
+        "en": "http://127.0.0.1:8096/en/opportunities/sponsorship",
+        "x-default": "http://127.0.0.1:8096/opportunities/sponsorship"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "Organization"
+      ]
+    },
+    "/en/partners": {
+      "status": 200,
+      "final_path": "/en/partners",
+      "redirected": false,
+      "bytes": 27623,
+      "response_ms": 78,
+      "title": "KRAI NETWORK partnership program",
+      "description": "Meet the communities working with KRAI NETWORK, explore partnership formats, and join Ukrainian Gamers Community on Discord.",
+      "h1": [
+        "Partnership program KRAI NETWORK"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/partners",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/partners",
+        "en": "http://127.0.0.1:8096/en/partners",
+        "x-default": "http://127.0.0.1:8096/partners"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "CollectionPage"
+      ]
+    },
+    "/en/privacy": {
+      "status": 200,
+      "final_path": "/en/privacy",
+      "redirected": false,
+      "bytes": 16762,
+      "response_ms": 46,
+      "title": "Privacy policy | KRAI NETWORK",
+      "description": "How KRAI NETWORK handles account data, website sessions, support requests, and optional analytics. Contact us about your privacy choices.",
+      "h1": [
+        "Privacy policy"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/privacy",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/privacy",
+        "en": "http://127.0.0.1:8096/en/privacy",
+        "x-default": "http://127.0.0.1:8096/privacy"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "Organization"
+      ]
+    },
+    "/en/projects/arma-reforger": {
+      "status": 200,
+      "final_path": "/en/projects/arma-reforger",
+      "redirected": false,
+      "bytes": 13449,
+      "response_ms": 47,
+      "title": "Arma Reforger at KRAI — upcoming direction | KRAI NETWORK",
+      "description": "A candidate direction for tactical team play in Arma Reforger with the Ukrainian community. The concept is being considered; there is no public server yet.",
+      "h1": [
+        "Arma Reforger at KRAI"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/projects/arma-reforger",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/projects/arma-reforger",
+        "en": "http://127.0.0.1:8096/en/projects/arma-reforger",
+        "x-default": "http://127.0.0.1:8096/projects/arma-reforger"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "WebPage"
+      ]
+    },
+    "/en/projects/minecraft-future": {
+      "status": 200,
+      "final_path": "/en/projects/minecraft-future",
+      "redirected": false,
+      "bytes": 14432,
+      "response_ms": 62,
+      "title": "Minecraft at KRAI — upcoming direction | KRAI NETWORK",
+      "description": "SMP Plus is the next Minecraft concept: shared survival, building and community projects. It is still in development.",
+      "h1": [
+        "Minecraft at KRAI"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/projects/minecraft-future",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/projects/minecraft-future",
+        "en": "http://127.0.0.1:8096/en/projects/minecraft-future",
+        "x-default": "http://127.0.0.1:8096/projects/minecraft-future"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "WebPage"
+      ]
+    },
+    "/en/projects/rust-future": {
+      "status": 200,
+      "final_path": "/en/projects/rust-future",
+      "redirected": false,
+      "bytes": 15184,
+      "response_ms": 47,
+      "title": "Rust at KRAI — upcoming direction | KRAI NETWORK",
+      "description": "Two planned Rust formats: the moderate pace of Core X2 and the faster sessions of Rush X10. Both are still in development.",
+      "h1": [
+        "Rust at KRAI"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/projects/rust-future",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/projects/rust-future",
+        "en": "http://127.0.0.1:8096/en/projects/rust-future",
+        "x-default": "http://127.0.0.1:8096/projects/rust-future"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "WebPage"
+      ]
+    },
+    "/en/register": {
+      "status": 200,
+      "final_path": "/en/register",
+      "redirected": false,
+      "bytes": 13411,
+      "response_ms": 62,
+      "title": "Create a KRAI Account",
+      "description": "Sign in to your KRAI Account to manage profile settings and connected services, or recover access using your account email.",
+      "h1": [
+        "Create your KRAI Account"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/register",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/register",
+        "en": "http://127.0.0.1:8096/en/register",
+        "x-default": "http://127.0.0.1:8096/register"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "Organization"
+      ]
+    },
+    "/en/roadmap": {
+      "status": 200,
+      "final_path": "/en/news",
+      "redirected": true,
+      "bytes": 14946,
+      "response_ms": 110,
+      "title": "Gaming community news | KRAI NETWORK",
+      "description": "Published KRAI NETWORK news: game-world updates, development and changes around the community.",
+      "h1": [
+        "Network news"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/news",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/news",
+        "en": "http://127.0.0.1:8096/en/news",
+        "x-default": "http://127.0.0.1:8096/news"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": []
+    },
+    "/en/rules": {
+      "status": 200,
+      "final_path": "/en/rules",
+      "redirected": false,
+      "bytes": 39595,
+      "response_ms": 94,
+      "title": "Gaming community rules | KRAI NETWORK",
+      "description": "Read the KRAI NETWORK rules before joining: communication, fair participation, privacy and how to ask for help.",
+      "h1": [
+        "KRAI NETWORK rules"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/rules",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/rules",
+        "en": "http://127.0.0.1:8096/en/rules",
+        "x-default": "http://127.0.0.1:8096/rules"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "Organization"
+      ]
+    },
+    "/en/servers": {
+      "status": 200,
+      "final_path": "/en/servers",
+      "redirected": false,
+      "bytes": 18220,
+      "response_ms": 125,
+      "title": "Ukrainian Minecraft, DayZ and Garry’s Mod servers",
+      "description": "Browse KRAI NETWORK servers: Minecraft Anarchy Plus, Garry’s Mod KRAI City and DayZ Stalker RP KRAI ZONE. Check each direction, status and connection details.",
+      "h1": [
+        "KRAI game servers"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/servers",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/servers",
+        "en": "http://127.0.0.1:8096/en/servers",
+        "x-default": "http://127.0.0.1:8096/servers"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "CollectionPage"
+      ]
+    },
+    "/en/servers/dayz-krai-zone": {
+      "status": 200,
+      "final_path": "/en/servers/dayz-krai-zone",
+      "redirected": false,
+      "bytes": 14728,
+      "response_ms": 109,
+      "title": "KRAI ZONE · STALKER RP — status & connection | KRAI",
+      "description": "Current status and connection information for KRAI ZONE · STALKER RP at KRAI NETWORK. Check access, server details and the getting started guide.",
+      "h1": [
+        "KRAI ZONE · STALKER RP"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/servers/dayz-krai-zone",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/servers/dayz-krai-zone",
+        "en": "http://127.0.0.1:8096/en/servers/dayz-krai-zone",
+        "x-default": "http://127.0.0.1:8096/servers/dayz-krai-zone"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "WebPage"
+      ]
+    },
+    "/en/servers/gmod-krai-city": {
+      "status": 200,
+      "final_path": "/en/servers/gmod-krai-city",
+      "redirected": false,
+      "bytes": 14677,
+      "response_ms": 78,
+      "title": "KRAI CITY · DarkRP — status & connection | KRAI",
+      "description": "Current status and connection information for KRAI CITY · DarkRP at KRAI NETWORK. Check access, server details and the getting started guide.",
+      "h1": [
+        "KRAI CITY · DarkRP"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/servers/gmod-krai-city",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/servers/gmod-krai-city",
+        "en": "http://127.0.0.1:8096/en/servers/gmod-krai-city",
+        "x-default": "http://127.0.0.1:8096/servers/gmod-krai-city"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "WebPage"
+      ]
+    },
+    "/en/servers/minecraft-anarchy-plus": {
+      "status": 200,
+      "final_path": "/en/servers/minecraft-anarchy-plus",
+      "redirected": false,
+      "bytes": 15364,
+      "response_ms": 109,
+      "title": "Anarchy Plus — status & connection | KRAI",
+      "description": "Current status and connection information for Anarchy Plus at KRAI NETWORK. Check access, server details and the getting started guide.",
+      "h1": [
+        "Anarchy Plus"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/servers/minecraft-anarchy-plus",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/servers/minecraft-anarchy-plus",
+        "en": "http://127.0.0.1:8096/en/servers/minecraft-anarchy-plus",
+        "x-default": "http://127.0.0.1:8096/servers/minecraft-anarchy-plus"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "WebPage"
+      ]
+    },
+    "/en/store": {
+      "status": 200,
+      "final_path": "/en/store",
+      "redirected": false,
+      "bytes": 12587,
+      "response_ms": 78,
+      "title": "Network store | KRAI NETWORK",
+      "description": "Explore ways to support KRAI NETWORK. Check the store page for current catalogue, payment and delivery availability.",
+      "h1": [
+        "Network store"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/store",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/store",
+        "en": "http://127.0.0.1:8096/en/store",
+        "x-default": "http://127.0.0.1:8096/store"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "Organization"
+      ]
+    },
+    "/en/support": {
+      "status": 200,
+      "final_path": "/en/support",
+      "redirected": false,
+      "bytes": 13189,
+      "response_ms": 63,
+      "title": "Support — KRAI NETWORK",
+      "description": "Create tickets and get help from the KRAI NETWORK team.",
+      "h1": [
+        "How can we help?"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/support",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/support",
+        "en": "http://127.0.0.1:8096/en/support",
+        "x-default": "http://127.0.0.1:8096/support"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "Organization"
+      ]
+    },
+    "/en/terms": {
+      "status": 200,
+      "final_path": "/en/terms",
+      "redirected": false,
+      "bytes": 15537,
+      "response_ms": 94,
+      "title": "Terms of use — KRAI NETWORK",
+      "description": "Terms for using the KRAI NETWORK website, accounts, game services, and community features, including store availability and support contacts.",
+      "h1": [
+        "Terms of use"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/terms",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/terms",
+        "en": "http://127.0.0.1:8096/en/terms",
+        "x-default": "http://127.0.0.1:8096/terms"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "Organization"
+      ]
+    },
+    "/en/wiki": {
+      "status": 200,
+      "final_path": "/en/wiki",
+      "redirected": false,
+      "bytes": 19850,
+      "response_ms": 219,
+      "title": "How to join KRAI — Minecraft connection guide & FAQ",
+      "description": "Join KRAI NETWORK: add the Minecraft server, check its status and find help. Access information for KRAI CITY and KRAI ZONE closed betas.",
+      "h1": [
+        "How to join KRAI servers"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/wiki",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/wiki",
+        "en": "http://127.0.0.1:8096/en/wiki",
+        "x-default": "http://127.0.0.1:8096/wiki"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "WebPage",
+        "FAQPage"
+      ]
+    },
+    "/forgot-password": {
+      "status": 200,
+      "final_path": "/forgot-password",
+      "redirected": false,
+      "bytes": 14366,
+      "response_ms": 62,
+      "title": "Відновлення доступу до KRAI Account",
+      "description": "Увійди до KRAI Account, керуй налаштуваннями профілю та підключеними сервісами або віднови доступ за допомогою email.",
+      "h1": [
+        "Відновити доступ"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/forgot-password",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/forgot-password",
+        "en": "http://127.0.0.1:8096/en/forgot-password",
+        "x-default": "http://127.0.0.1:8096/forgot-password"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "Organization"
+      ]
+    },
+    "/garrys-mod-server-ukraine": {
+      "status": 200,
+      "final_path": "/garrys-mod-server-ukraine",
+      "redirected": false,
+      "bytes": 19514,
+      "response_ms": 78,
+      "title": "Український Garry’s Mod DarkRP — KRAI CITY | KRAI",
+      "description": "KRAI CITY — український DarkRP у Garry’s Mod. Зараз закрита бета: коротко про місто, рольовий формат і де стежити за доступом до тестування.",
+      "h1": [
+        "KRAI CITY — український DarkRP у Garry’s Mod"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/garrys-mod-server-ukraine",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/garrys-mod-server-ukraine",
+        "en": "http://127.0.0.1:8096/en/garrys-mod-server-ukraine",
+        "x-default": "http://127.0.0.1:8096/garrys-mod-server-ukraine"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "CollectionPage",
+        "FAQPage",
+        "BreadcrumbList"
+      ]
+    },
+    "/login": {
+      "status": 200,
+      "final_path": "/login",
+      "redirected": false,
+      "bytes": 14405,
+      "response_ms": 63,
+      "title": "Вхід до KRAI Account",
+      "description": "Увійди до KRAI Account, керуй налаштуваннями профілю та підключеними сервісами або віднови доступ за допомогою email.",
+      "h1": [
+        "Радий бачити знову"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/login",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/login",
+        "en": "http://127.0.0.1:8096/en/login",
+        "x-default": "http://127.0.0.1:8096/login"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "Organization"
+      ]
+    },
+    "/minecraft-servers-ukraine": {
+      "status": 200,
+      "final_path": "/minecraft-servers-ukraine",
+      "redirected": false,
+      "bytes": 20506,
+      "response_ms": 78,
+      "title": "Український сервер Minecraft — Анархія Plus | KRAI",
+      "description": "Шукаєш український сервер Minecraft? Познайомся з Анархією Plus у KRAI NETWORK: адреса, поточний статус, правила й допомога з підключенням.",
+      "h1": [
+        "Український Minecraft-сервер «Анархія Plus»"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/minecraft-servers-ukraine",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/minecraft-servers-ukraine",
+        "en": "http://127.0.0.1:8096/en/minecraft-servers-ukraine",
+        "x-default": "http://127.0.0.1:8096/minecraft-servers-ukraine"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "CollectionPage",
+        "FAQPage",
+        "BreadcrumbList"
+      ]
+    },
+    "/modes/dayz-stalker-rp": {
+      "status": 200,
+      "final_path": "/modes/dayz-stalker-rp",
+      "redirected": false,
+      "bytes": 19036,
+      "response_ms": 62,
+      "title": "KRAI ZONE — український DayZ STALKER RP | KRAI",
+      "description": "KRAI ZONE — український DayZ STALKER RP на стадії закритої бети. Дізнайся про формат, підготовку до гри та оголошення для тестувальників.",
+      "h1": [
+        "KRAI ZONE · STALKER RP"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/modes/dayz-stalker-rp",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/modes/dayz-stalker-rp",
+        "en": "http://127.0.0.1:8096/en/modes/dayz-stalker-rp",
+        "x-default": "http://127.0.0.1:8096/modes/dayz-stalker-rp"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "WebPage",
+        "FAQPage"
+      ]
+    },
+    "/modes/dayz-vanilla": {
+      "status": 200,
+      "final_path": "/modes/dayz-vanilla",
+      "redirected": false,
+      "bytes": 18869,
+      "response_ms": 62,
+      "title": "DayZ Frontier++ — майбутній режим виживання | KRAI",
+      "description": "Frontier++ — концепція DayZ-сервера KRAI NETWORK про виживання та дослідження. Публічний запуск і остаточні налаштування ще не оголошені.",
+      "h1": [
+        "Frontier++"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/modes/dayz-vanilla",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/modes/dayz-vanilla",
+        "en": "http://127.0.0.1:8096/en/modes/dayz-vanilla",
+        "x-default": "http://127.0.0.1:8096/modes/dayz-vanilla"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "WebPage",
+        "FAQPage"
+      ]
+    },
+    "/modes/gmod-darkrp": {
+      "status": 200,
+      "final_path": "/modes/gmod-darkrp",
+      "redirected": false,
+      "bytes": 17805,
+      "response_ms": 78,
+      "title": "KRAI CITY — український DarkRP у Garry’s Mod | KRAI",
+      "description": "KRAI CITY — український DarkRP-сервер Garry’s Mod на стадії закритої бети. Дізнайся про формат міста та стеж за набором тестувальників.",
+      "h1": [
+        "KRAI CITY · DarkRP"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/modes/gmod-darkrp",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/modes/gmod-darkrp",
+        "en": "http://127.0.0.1:8096/en/modes/gmod-darkrp",
+        "x-default": "http://127.0.0.1:8096/modes/gmod-darkrp"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "WebPage",
+        "FAQPage"
+      ]
+    },
+    "/modes/minecraft-anarchy-plus": {
+      "status": 200,
+      "final_path": "/modes/minecraft-anarchy-plus",
+      "redirected": false,
+      "bytes": 21020,
+      "response_ms": 63,
+      "title": "Minecraft Анархія Plus — український сервер | KRAI",
+      "description": "Анархія Plus у KRAI NETWORK: український Minecraft, виживання та суперництво. Перевір статус, адресу сервера й інструкцію підключення.",
+      "h1": [
+        "Анархія Plus"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/modes/minecraft-anarchy-plus",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/modes/minecraft-anarchy-plus",
+        "en": "http://127.0.0.1:8096/en/modes/minecraft-anarchy-plus",
+        "x-default": "http://127.0.0.1:8096/modes/minecraft-anarchy-plus"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "WebPage",
+        "FAQPage"
+      ]
+    },
+    "/modes/minecraft-survival-plus": {
+      "status": 200,
+      "final_path": "/modes/minecraft-survival-plus",
+      "redirected": false,
+      "bytes": 18845,
+      "response_ms": 47,
+      "title": "Minecraft SMP Plus — майбутній режим | KRAI",
+      "description": "Концепція SMP Plus у KRAI NETWORK: спільне виживання та будівництво в Minecraft. Режим у розробці; новини й обговорення — у Discord.",
+      "h1": [
+        "SMP Plus"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/modes/minecraft-survival-plus",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/modes/minecraft-survival-plus",
+        "en": "http://127.0.0.1:8096/en/modes/minecraft-survival-plus",
+        "x-default": "http://127.0.0.1:8096/modes/minecraft-survival-plus"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "WebPage",
+        "FAQPage"
+      ]
+    },
+    "/modes/rust-x10-plus": {
+      "status": 200,
+      "final_path": "/modes/rust-x10-plus",
+      "redirected": false,
+      "bytes": 18727,
+      "response_ms": 62,
+      "title": "Rust Rush X10 — майбутній швидкий режим | KRAI",
+      "description": "Rush X10 — концепція швидкого Rust у KRAI NETWORK із запланованим темпом ×10. Поки у розробці; набір на тести оголосимо в Discord.",
+      "h1": [
+        "Rush X10"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/modes/rust-x10-plus",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/modes/rust-x10-plus",
+        "en": "http://127.0.0.1:8096/en/modes/rust-x10-plus",
+        "x-default": "http://127.0.0.1:8096/modes/rust-x10-plus"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "WebPage",
+        "FAQPage"
+      ]
+    },
+    "/modes/rust-x2-vanilla": {
+      "status": 200,
+      "final_path": "/modes/rust-x2-vanilla",
+      "redirected": false,
+      "bytes": 18679,
+      "response_ms": 47,
+      "title": "Rust Core X2 — режим у розробці | KRAI",
+      "description": "Майбутній Rust Core X2 у KRAI NETWORK: концепція виживання з темпом ×2. Сервер у розробці, дата запуску ще не оголошена.",
+      "h1": [
+        "Core X2"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/modes/rust-x2-vanilla",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/modes/rust-x2-vanilla",
+        "en": "http://127.0.0.1:8096/en/modes/rust-x2-vanilla",
+        "x-default": "http://127.0.0.1:8096/modes/rust-x2-vanilla"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "WebPage",
+        "FAQPage"
+      ]
+    },
+    "/monitoring": {
+      "status": 200,
+      "final_path": "/monitoring",
+      "redirected": false,
+      "bytes": 16083,
+      "response_ms": 63,
+      "title": "Моніторинг серверів — KRAI NETWORK",
+      "description": "Фактичний стан напрямів KRAI NETWORK і підтверджені live-показники, коли вони доступні.",
+      "h1": [
+        "Стан ігрових серверів"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/monitoring",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/monitoring",
+        "en": "http://127.0.0.1:8096/en/monitoring",
+        "x-default": "http://127.0.0.1:8096/monitoring"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "CollectionPage"
+      ]
+    },
+    "/news": {
+      "status": 200,
+      "final_path": "/news",
+      "redirected": false,
+      "bytes": 16658,
+      "response_ms": 62,
+      "title": "Новини ігрової спільноти | KRAI NETWORK",
+      "description": "Опубліковані новини KRAI NETWORK: оновлення ігрових світів, розробка та зміни в житті спільноти.",
+      "h1": [
+        "Новини мережі"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/news",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/news",
+        "en": "http://127.0.0.1:8096/en/news",
+        "x-default": "http://127.0.0.1:8096/news"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "Organization"
+      ]
+    },
+    "/news/anarchy-plus-nich-likhtariv-rc1": {
+      "status": 200,
+      "final_path": "/news/anarchy-plus-nich-likhtariv-rc1",
+      "redirected": false,
+      "bytes": 31601,
+      "response_ms": 79,
+      "title": "Ніч ліхтарів — оновлення Анархії Плюс RC1 | KRAI MC",
+      "description": "Велике оновлення Анархії Плюс 1.0.0.0-RC1: новий інтерфейс Minecraft, 200 рівнів Battlepass, торгівля, ранги й сезон «Ніч ліхтарів».",
+      "h1": [
+        "«Ніч ліхтарів»: велике оновлення Анархії Плюс"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/news/anarchy-plus-nich-likhtariv-rc1",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/news/anarchy-plus-nich-likhtariv-rc1",
+        "en": "http://127.0.0.1:8096/en/news/anarchy-plus-nich-likhtariv-rc1",
+        "x-default": "http://127.0.0.1:8096/news/anarchy-plus-nich-likhtariv-rc1"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "NewsArticle"
+      ]
+    },
+    "/news/krai-network-site-update-september-2026": {
+      "status": 200,
+      "final_path": "/news/krai-network-site-update-september-2026",
+      "redirected": false,
+      "bytes": 17847,
+      "response_ms": 78,
+      "title": "KRAI NETWORK: оновлення сайту та нові напрями",
+      "description": "Ми оновлюємо сайт, розвиваємо Minecraft, Garry’s Mod і DayZ та готуємо великий Update протягом наступного місяця.",
+      "h1": [
+        "KRAI NETWORK: оновлення сайту та нові напрями"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/news/krai-network-site-update-september-2026",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/news/krai-network-site-update-september-2026",
+        "en": "http://127.0.0.1:8096/en/news/krai-network-site-update-september-2026",
+        "x-default": "http://127.0.0.1:8096/news/krai-network-site-update-september-2026"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "NewsArticle"
+      ]
+    },
+    "/opportunities": {
+      "status": 200,
+      "final_path": "/opportunities",
+      "redirected": false,
+      "bytes": 15508,
+      "response_ms": 78,
+      "title": "Створюй разом з KRAI — співпраця та проєкти",
+      "description": "Обери свій формат співпраці з KRAI: ігровий проєкт, підтримка мережі, партнерство спільнот або роль у команді.",
+      "h1": [
+        "Співпраця з KRAI"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/opportunities",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/opportunities",
+        "en": "http://127.0.0.1:8096/en/opportunities",
+        "x-default": "http://127.0.0.1:8096/opportunities"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "Organization"
+      ]
+    },
+    "/opportunities/franchise": {
+      "status": 200,
+      "final_path": "/opportunities/franchise",
+      "redirected": false,
+      "bytes": 14276,
+      "response_ms": 47,
+      "title": "Твій ігровий проєкт разом з KRAI",
+      "description": "Обговори з командою KRAI свій ігровий проєкт, аудиторію, відповідальність і план запуску.",
+      "h1": [
+        "Твій ігровий проєкт"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/opportunities/franchise",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/opportunities/franchise",
+        "en": "http://127.0.0.1:8096/en/opportunities/franchise",
+        "x-default": "http://127.0.0.1:8096/opportunities/franchise"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "Organization"
+      ]
+    },
+    "/opportunities/sponsorship": {
+      "status": 200,
+      "final_path": "/opportunities/sponsorship",
+      "redirected": false,
+      "bytes": 14465,
+      "response_ms": 78,
+      "title": "Підтримай розвиток мережі KRAI",
+      "description": "Запропонуй підтримку інфраструктури, розробки або контенту та узгодь із командою конкретний обсяг співпраці.",
+      "h1": [
+        "Підтримка розвитку"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/opportunities/sponsorship",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/opportunities/sponsorship",
+        "en": "http://127.0.0.1:8096/en/opportunities/sponsorship",
+        "x-default": "http://127.0.0.1:8096/opportunities/sponsorship"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "Organization"
+      ]
+    },
+    "/partners": {
+      "status": 200,
+      "final_path": "/partners",
+      "redirected": false,
+      "bytes": 31312,
+      "response_ms": 94,
+      "title": "Партнерська програма KRAI NETWORK",
+      "description": "Знайомся зі спільнотами-партнерами KRAI NETWORK, дізнавайся про формати взаємодії та долучайся до Ukrainian Gamers Community у Discord.",
+      "h1": [
+        "Партнерська програма KRAI NETWORK"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/partners",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/partners",
+        "en": "http://127.0.0.1:8096/en/partners",
+        "x-default": "http://127.0.0.1:8096/partners"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "CollectionPage"
+      ]
+    },
+    "/privacy": {
+      "status": 200,
+      "final_path": "/privacy",
+      "redirected": false,
+      "bytes": 22411,
+      "response_ms": 63,
+      "title": "Політика приватності — KRAI NETWORK",
+      "description": "Як KRAI NETWORK обробляє дані акаунта, сеанси сайту, звернення та необов’язкову аналітику. Контакти для питань щодо приватності.",
+      "h1": [
+        "Політика приватності"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/privacy",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/privacy",
+        "en": "http://127.0.0.1:8096/en/privacy",
+        "x-default": "http://127.0.0.1:8096/privacy"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "Organization"
+      ]
+    },
+    "/projects/arma-reforger": {
+      "status": 200,
+      "final_path": "/projects/arma-reforger",
+      "redirected": false,
+      "bytes": 15034,
+      "response_ms": 94,
+      "title": "Arma Reforger у KRAI — майбутній напрям | KRAI NETWORK",
+      "description": "Напрям-кандидат для тактичної командної гри в Arma Reforger з українською спільнотою. Концепцію розглядаємо; публічного сервера поки немає.",
+      "h1": [
+        "Arma Reforger у KRAI"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/projects/arma-reforger",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/projects/arma-reforger",
+        "en": "http://127.0.0.1:8096/en/projects/arma-reforger",
+        "x-default": "http://127.0.0.1:8096/projects/arma-reforger"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "WebPage"
+      ]
+    },
+    "/projects/minecraft-future": {
+      "status": 200,
+      "final_path": "/projects/minecraft-future",
+      "redirected": false,
+      "bytes": 16088,
+      "response_ms": 62,
+      "title": "Minecraft у KRAI — майбутній напрям | KRAI NETWORK",
+      "description": "SMP Plus — наступна концепція Minecraft: спільне виживання, будівництво та проєкти спільноти. Режим ще в розробці.",
+      "h1": [
+        "Minecraft у KRAI"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/projects/minecraft-future",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/projects/minecraft-future",
+        "en": "http://127.0.0.1:8096/en/projects/minecraft-future",
+        "x-default": "http://127.0.0.1:8096/projects/minecraft-future"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "WebPage"
+      ]
+    },
+    "/projects/rust-future": {
+      "status": 200,
+      "final_path": "/projects/rust-future",
+      "redirected": false,
+      "bytes": 16816,
+      "response_ms": 47,
+      "title": "Rust у KRAI — майбутній напрям | KRAI NETWORK",
+      "description": "Два майбутні формати Rust: помірний темп Core X2 і швидші сесії Rush X10. Обидва режими ще в розробці.",
+      "h1": [
+        "Rust у KRAI"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/projects/rust-future",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/projects/rust-future",
+        "en": "http://127.0.0.1:8096/en/projects/rust-future",
+        "x-default": "http://127.0.0.1:8096/projects/rust-future"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "WebPage"
+      ]
+    },
+    "/register": {
+      "status": 200,
+      "final_path": "/register",
+      "redirected": false,
+      "bytes": 14865,
+      "response_ms": 47,
+      "title": "Створення KRAI Account",
+      "description": "Увійди до KRAI Account, керуй налаштуваннями профілю та підключеними сервісами або віднови доступ за допомогою email.",
+      "h1": [
+        "Створи KRAI Account"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/register",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/register",
+        "en": "http://127.0.0.1:8096/en/register",
+        "x-default": "http://127.0.0.1:8096/register"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "Organization"
+      ]
+    },
+    "/roadmap": {
+      "status": 200,
+      "final_path": "/news",
+      "redirected": true,
+      "bytes": 16658,
+      "response_ms": 109,
+      "title": "Новини ігрової спільноти | KRAI NETWORK",
+      "description": "Опубліковані новини KRAI NETWORK: оновлення ігрових світів, розробка та зміни в житті спільноти.",
+      "h1": [
+        "Новини мережі"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/news",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/news",
+        "en": "http://127.0.0.1:8096/en/news",
+        "x-default": "http://127.0.0.1:8096/news"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": []
+    },
+    "/rules": {
+      "status": 200,
+      "final_path": "/rules",
+      "redirected": false,
+      "bytes": 52052,
+      "response_ms": 47,
+      "title": "Правила ігрової спільноти | KRAI NETWORK",
+      "description": "Ознайомся з правилами KRAI NETWORK перед грою: спілкування, чесна участь, приватність і звернення по допомогу.",
+      "h1": [
+        "Правила KRAI NETWORK"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/rules",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/rules",
+        "en": "http://127.0.0.1:8096/en/rules",
+        "x-default": "http://127.0.0.1:8096/rules"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "Organization"
+      ]
+    },
+    "/servers": {
+      "status": 200,
+      "final_path": "/servers",
+      "redirected": false,
+      "bytes": 20322,
+      "response_ms": 63,
+      "title": "Українські сервери Minecraft, DayZ та Garry’s Mod — KRAI NETWORK",
+      "description": "Переглядай сервери KRAI NETWORK: Minecraft Анархія Plus, Garry’s Mod KRAI City і DayZ Stalker RP KRAI ZONE. Перевіряй статус, режим і деталі кожного напряму.",
+      "h1": [
+        "Ігрові сервери KRAI"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/servers",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/servers",
+        "en": "http://127.0.0.1:8096/en/servers",
+        "x-default": "http://127.0.0.1:8096/servers"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "CollectionPage"
+      ]
+    },
+    "/servers/dayz-krai-zone": {
+      "status": 200,
+      "final_path": "/servers/dayz-krai-zone",
+      "redirected": false,
+      "bytes": 16426,
+      "response_ms": 62,
+      "title": "KRAI ZONE · STALKER RP — статус і підключення | KRAI",
+      "description": "Поточний статус і підключення до KRAI ZONE · STALKER RP у KRAI NETWORK. Перевір доступ, дані сервера та інструкцію для першого входу.",
+      "h1": [
+        "KRAI ZONE · STALKER RP"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/servers/dayz-krai-zone",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/servers/dayz-krai-zone",
+        "en": "http://127.0.0.1:8096/en/servers/dayz-krai-zone",
+        "x-default": "http://127.0.0.1:8096/servers/dayz-krai-zone"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "WebPage"
+      ]
+    },
+    "/servers/gmod-krai-city": {
+      "status": 200,
+      "final_path": "/servers/gmod-krai-city",
+      "redirected": false,
+      "bytes": 16378,
+      "response_ms": 63,
+      "title": "KRAI CITY · DarkRP — статус і підключення | KRAI",
+      "description": "Поточний статус і підключення до KRAI CITY · DarkRP у KRAI NETWORK. Перевір доступ, дані сервера та інструкцію для першого входу.",
+      "h1": [
+        "KRAI CITY · DarkRP"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/servers/gmod-krai-city",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/servers/gmod-krai-city",
+        "en": "http://127.0.0.1:8096/en/servers/gmod-krai-city",
+        "x-default": "http://127.0.0.1:8096/servers/gmod-krai-city"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "WebPage"
+      ]
+    },
+    "/servers/minecraft-anarchy-plus": {
+      "status": 200,
+      "final_path": "/servers/minecraft-anarchy-plus",
+      "redirected": false,
+      "bytes": 17351,
+      "response_ms": 47,
+      "title": "Анархія Plus — статус і підключення | KRAI",
+      "description": "Поточний статус і підключення до Анархія Plus у KRAI NETWORK. Перевір доступ, дані сервера та інструкцію для першого входу.",
+      "h1": [
+        "Анархія Plus"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/servers/minecraft-anarchy-plus",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/servers/minecraft-anarchy-plus",
+        "en": "http://127.0.0.1:8096/en/servers/minecraft-anarchy-plus",
+        "x-default": "http://127.0.0.1:8096/servers/minecraft-anarchy-plus"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "WebPage"
+      ]
+    },
+    "/store": {
+      "status": 200,
+      "final_path": "/store",
+      "redirected": false,
+      "bytes": 14116,
+      "response_ms": 47,
+      "title": "Магазин мережі | KRAI NETWORK",
+      "description": "Каталог можливостей підтримати KRAI NETWORK. Поточну доступність товарів, оплати та видачі перевіряй на сторінці магазину.",
+      "h1": [
+        "Магазин мережі"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/store",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/store",
+        "en": "http://127.0.0.1:8096/en/store",
+        "x-default": "http://127.0.0.1:8096/store"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "Organization"
+      ]
+    },
+    "/support": {
+      "status": 200,
+      "final_path": "/support",
+      "redirected": false,
+      "bytes": 14856,
+      "response_ms": 47,
+      "title": "Підтримка — KRAI NETWORK",
+      "description": "Створюй тікети та отримуй допомогу від команди KRAI NETWORK.",
+      "h1": [
+        "Чим допомогти?"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/support",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/support",
+        "en": "http://127.0.0.1:8096/en/support",
+        "x-default": "http://127.0.0.1:8096/support"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "Organization"
+      ]
+    },
+    "/terms": {
+      "status": 200,
+      "final_path": "/terms",
+      "redirected": false,
+      "bytes": 19628,
+      "response_ms": 63,
+      "title": "Умови користування — KRAI NETWORK",
+      "description": "Умови користування сайтом, акаунтом, ігровими сервісами та спільнотою KRAI NETWORK. Доступність магазину й контакти підтримки.",
+      "h1": [
+        "Умови користування"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/terms",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/terms",
+        "en": "http://127.0.0.1:8096/en/terms",
+        "x-default": "http://127.0.0.1:8096/terms"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "Organization"
+      ]
+    },
+    "/wiki": {
+      "status": 200,
+      "final_path": "/wiki",
+      "redirected": false,
+      "bytes": 23252,
+      "response_ms": 62,
+      "title": "Як почати грати на KRAI — підключення Minecraft і FAQ",
+      "description": "Як підключитися до KRAI NETWORK: додати Minecraft-сервер, перевірити статус і знайти допомогу. Доступ до закритої бети KRAI CITY та KRAI ZONE.",
+      "h1": [
+        "Як підключитися до серверів KRAI"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/wiki",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/wiki",
+        "en": "http://127.0.0.1:8096/en/wiki",
+        "x-default": "http://127.0.0.1:8096/wiki"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "WebPage",
+        "FAQPage"
+      ]
+    },
+    "/careers/apply": {
+      "status": 200,
+      "final_path": "/careers/apply",
+      "redirected": false,
+      "bytes": 16075,
+      "response_ms": 63,
+      "title": "Заявка: Власна пропозиція | KRAI",
+      "description": "Надішли свої дані приватно команді KRAI для розгляду ролі або пропозиції співпраці.",
+      "h1": [
+        "Власна пропозиція"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/careers/apply",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/careers/apply",
+        "en": "http://127.0.0.1:8096/en/careers/apply",
+        "x-default": "http://127.0.0.1:8096/careers/apply"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "Organization"
+      ]
+    },
+    "/checkout": {
+      "status": 200,
+      "final_path": "/checkout",
+      "redirected": false,
+      "bytes": 13571,
+      "response_ms": 47,
+      "title": "Оформлення замовлення — KRAI NETWORK",
+      "description": "Безпечне оформлення замовлення KRAI NETWORK.",
+      "h1": [
+        "Оформлення ще недоступне"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/checkout",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/checkout",
+        "en": "http://127.0.0.1:8096/en/checkout",
+        "x-default": "http://127.0.0.1:8096/checkout"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "Organization"
+      ]
+    },
+    "/en/careers/apply": {
+      "status": 200,
+      "final_path": "/en/careers/apply",
+      "redirected": false,
+      "bytes": 14275,
+      "response_ms": 62,
+      "title": "Apply: Your proposal | KRAI",
+      "description": "Send your details privately to the KRAI team for this role or collaboration proposal.",
+      "h1": [
+        "Your proposal"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/careers/apply",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/careers/apply",
+        "en": "http://127.0.0.1:8096/en/careers/apply",
+        "x-default": "http://127.0.0.1:8096/careers/apply"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "Organization"
+      ]
+    },
+    "/en/checkout": {
+      "status": 200,
+      "final_path": "/en/checkout",
+      "redirected": false,
+      "bytes": 12167,
+      "response_ms": 63,
+      "title": "Checkout — KRAI NETWORK",
+      "description": "Secure KRAI NETWORK checkout.",
+      "h1": [
+        "Checkout is not available yet"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/checkout",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/checkout",
+        "en": "http://127.0.0.1:8096/en/checkout",
+        "x-default": "http://127.0.0.1:8096/checkout"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "Organization"
+      ]
+    },
+    "/en/opportunities/apply/franchise": {
+      "status": 200,
+      "final_path": "/en/opportunities/apply/franchise",
+      "redirected": false,
+      "bytes": 14597,
+      "response_ms": 78,
+      "title": "Apply: Your game project | KRAI",
+      "description": "Send your details privately to the KRAI team for this role or collaboration proposal.",
+      "h1": [
+        "Your game project"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/opportunities/apply/franchise",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/opportunities/apply/franchise",
+        "en": "http://127.0.0.1:8096/en/opportunities/apply/franchise",
+        "x-default": "http://127.0.0.1:8096/opportunities/apply/franchise"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "Organization"
+      ]
+    },
+    "/en/opportunities/apply/sponsorship": {
+      "status": 200,
+      "final_path": "/en/opportunities/apply/sponsorship",
+      "redirected": false,
+      "bytes": 14633,
+      "response_ms": 47,
+      "title": "Apply: Supporting the network | KRAI",
+      "description": "Send your details privately to the KRAI team for this role or collaboration proposal.",
+      "h1": [
+        "Supporting the network"
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/opportunities/apply/sponsorship",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/opportunities/apply/sponsorship",
+        "en": "http://127.0.0.1:8096/en/opportunities/apply/sponsorship",
+        "x-default": "http://127.0.0.1:8096/opportunities/apply/sponsorship"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "Organization"
+      ]
+    },
+    "/en/partners/application": {
+      "status": 200,
+      "final_path": "/en/partners/application",
+      "redirected": false,
+      "bytes": 12806,
+      "response_ms": 62,
+      "title": "Apply for a KRAI partnership",
+      "description": "Tell the KRAI team about your community, project and proposed collaboration.",
+      "h1": [
+        "Introduce your community."
+      ],
+      "lang": "en",
+      "canonical": "http://127.0.0.1:8096/en/partners/application",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/partners/application",
+        "en": "http://127.0.0.1:8096/en/partners/application",
+        "x-default": "http://127.0.0.1:8096/partners/application"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "Organization"
+      ]
+    },
+    "/opportunities/apply/franchise": {
+      "status": 200,
+      "final_path": "/opportunities/apply/franchise",
+      "redirected": false,
+      "bytes": 16439,
+      "response_ms": 94,
+      "title": "Заявка: Свій ігровий проєкт | KRAI",
+      "description": "Надішли свої дані приватно команді KRAI для розгляду ролі або пропозиції співпраці.",
+      "h1": [
+        "Свій ігровий проєкт"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/opportunities/apply/franchise",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/opportunities/apply/franchise",
+        "en": "http://127.0.0.1:8096/en/opportunities/apply/franchise",
+        "x-default": "http://127.0.0.1:8096/opportunities/apply/franchise"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "Organization"
+      ]
+    },
+    "/opportunities/apply/sponsorship": {
+      "status": 200,
+      "final_path": "/opportunities/apply/sponsorship",
+      "redirected": false,
+      "bytes": 16451,
+      "response_ms": 94,
+      "title": "Заявка: Підтримка розвитку | KRAI",
+      "description": "Надішли свої дані приватно команді KRAI для розгляду ролі або пропозиції співпраці.",
+      "h1": [
+        "Підтримка розвитку"
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/opportunities/apply/sponsorship",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/opportunities/apply/sponsorship",
+        "en": "http://127.0.0.1:8096/en/opportunities/apply/sponsorship",
+        "x-default": "http://127.0.0.1:8096/opportunities/apply/sponsorship"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "Organization"
+      ]
+    },
+    "/partners/application": {
+      "status": 200,
+      "final_path": "/partners/application",
+      "redirected": false,
+      "bytes": 14336,
+      "response_ms": 109,
+      "title": "Заявка на партнерство з KRAI",
+      "description": "Розкажи команді KRAI про спільноту, проєкт і бажаний формат співпраці.",
+      "h1": [
+        "Познайомимо наші спільноти."
+      ],
+      "lang": "uk",
+      "canonical": "http://127.0.0.1:8096/partners/application",
+      "alternates": {
+        "uk": "http://127.0.0.1:8096/partners/application",
+        "en": "http://127.0.0.1:8096/en/partners/application",
+        "x-default": "http://127.0.0.1:8096/partners/application"
+      },
+      "robots": "noindex,nofollow",
+      "schemas": [
+        "Organization"
+      ]
+    }
+  },
+  "assets": {
+    "/assets/css/atlas-careers.min.css?v=1795373709": {
+      "status": 200,
+      "bytes": 10346,
+      "response_ms": 31
+    },
+    "/assets/css/atlas-pages.min.css?v=1795373709": {
+      "status": 200,
+      "bytes": 67538,
+      "response_ms": 16
+    },
+    "/assets/css/atlas-shell.min.css?v=1795373709": {
+      "status": 200,
+      "bytes": 40700,
+      "response_ms": 0
+    },
+    "/assets/css/atlas.min.css?v=1795373709": {
+      "status": 200,
+      "bytes": 11988,
+      "response_ms": 31
+    },
+    "/assets/css/news-editorial.min.css?v=1795373709": {
+      "status": 200,
+      "bytes": 7284,
+      "response_ms": 15
+    },
+    "/assets/css/remaster.min.css?v=1795373709": {
+      "status": 200,
+      "bytes": 91880,
+      "response_ms": 16
+    },
+    "/assets/fonts/onest-cyrillic.woff2?v=1789939920": {
+      "status": 200,
+      "bytes": 15860,
+      "response_ms": 0
+    },
+    "/assets/fonts/onest-latin.woff2?v=1789939920": {
+      "status": 200,
+      "bytes": 33760,
+      "response_ms": 0
+    },
+    "/assets/icons/arrow-left.svg?v=1788169300": {
+      "status": 200,
+      "bytes": 248,
+      "response_ms": 16
+    },
+    "/assets/icons/arrow-right.svg?v=1788169300": {
+      "status": 200,
+      "bytes": 245,
+      "response_ms": 0
+    },
+    "/assets/icons/arrow-up-right.svg?v=1788169300": {
+      "status": 200,
+      "bytes": 217,
+      "response_ms": 0
+    },
+    "/assets/icons/arrows-clockwise.svg?v=1788169300": {
+      "status": 200,
+      "bytes": 503,
+      "response_ms": 15
+    },
+    "/assets/icons/book-open.svg?v=1788169302": {
+      "status": 200,
+      "bytes": 396,
+      "response_ms": 0
+    },
+    "/assets/icons/caret-down.svg?v=1788169303": {
+      "status": 200,
+      "bytes": 214,
+      "response_ms": 16
+    },
+    "/assets/icons/chart-line-up.svg?v=1788169303": {
+      "status": 200,
+      "bytes": 350,
+      "response_ms": 15
+    },
+    "/assets/icons/chat-circle.svg?v=1788169303": {
+      "status": 200,
+      "bytes": 319,
+      "response_ms": 0
+    },
+    "/assets/icons/check-circle.svg?v=1788169303": {
+      "status": 200,
+      "bytes": 339,
+      "response_ms": 0
+    },
+    "/assets/icons/copy.svg?v=1788169304": {
+      "status": 200,
+      "bytes": 279,
+      "response_ms": 16
+    },
+    "/assets/icons/discord-logo.svg?v=1788169305": {
+      "status": 200,
+      "bytes": 1116,
+      "response_ms": 15
+    },
+    "/assets/icons/envelope.svg?v=1788169306": {
+      "status": 200,
+      "bytes": 336,
+      "response_ms": 0
+    },
+    "/assets/icons/game-controller.svg?v=1788169308": {
+      "status": 200,
+      "bytes": 789,
+      "response_ms": 16
+    },
+    "/assets/icons/gift.svg?v=1788169308": {
+      "status": 200,
+      "bytes": 908,
+      "response_ms": 16
+    },
+    "/assets/icons/globe.svg?v=1788169308": {
+      "status": 200,
+      "bytes": 856,
+      "response_ms": 0
+    },
+    "/assets/icons/heart.svg?v=1788169309": {
+      "status": 200,
+      "bytes": 489,
+      "response_ms": 0
+    },
+    "/assets/icons/info.svg?v=1788169310": {
+      "status": 200,
+      "bytes": 348,
+      "response_ms": 15
+    },
+    "/assets/icons/list.svg?v=1788169310": {
+      "status": 200,
+      "bytes": 253,
+      "response_ms": 16
+    },
+    "/assets/icons/lock-simple.svg?v=1788169310": {
+      "status": 200,
+      "bytes": 275,
+      "response_ms": 0
+    },
+    "/assets/icons/magnifying-glass.svg?v=1788169311": {
+      "status": 200,
+      "bytes": 243,
+      "response_ms": 16
+    },
+    "/assets/icons/paper-plane-tilt.svg?v=1788169312": {
+      "status": 200,
+      "bytes": 429,
+      "response_ms": 15
+    },
+    "/assets/icons/shield-check.svg?v=1788169314": {
+      "status": 200,
+      "bytes": 536,
+      "response_ms": 0
+    },
+    "/assets/icons/shopping-cart-simple.svg?v=1788169314": {
+      "status": 200,
+      "bytes": 436,
+      "response_ms": 16
+    },
+    "/assets/icons/users-three.svg?v=1788169317": {
+      "status": 200,
+      "bytes": 689,
+      "response_ms": 15
+    },
+    "/assets/img/atlas/partner-bronze.webp?v=1795373071": {
+      "status": 200,
+      "bytes": 43264,
+      "response_ms": 16
+    },
+    "/assets/img/atlas/partner-diamond.webp?v=1795373091": {
+      "status": 200,
+      "bytes": 38882,
+      "response_ms": 0
+    },
+    "/assets/img/atlas/partner-gold.webp?v=1795373085": {
+      "status": 200,
+      "bytes": 55610,
+      "response_ms": 0
+    },
+    "/assets/img/atlas/partner-silver.webp?v=1795373076": {
+      "status": 200,
+      "bytes": 34338,
+      "response_ms": 16
+    },
+    "/assets/img/atlas/valley-1440.avif?v=1795372621": {
+      "status": 200,
+      "bytes": 104360,
+      "response_ms": 0
+    },
+    "/assets/img/atlas/valley-1902.avif?v=1795372622": {
+      "status": 200,
+      "bytes": 173094,
+      "response_ms": 15
+    },
+    "/assets/img/atlas/valley-480.webp?v=1795372072": {
+      "status": 200,
+      "bytes": 27528,
+      "response_ms": 0
+    },
+    "/assets/img/atlas/valley-960.avif?v=1795372621": {
+      "status": 200,
+      "bytes": 46397,
+      "response_ms": 16
+    },
+    "/assets/img/atlas/valley-960.webp?v=1795372072": {
+      "status": 200,
+      "bytes": 110828,
+      "response_ms": 0
+    },
+    "/assets/img/atlas/valley-mobile.avif?v=1795372622": {
+      "status": 200,
+      "bytes": 66680,
+      "response_ms": 16
+    },
+    "/assets/img/atlas/valley-mobile.webp?v=1795372364": {
+      "status": 200,
+      "bytes": 122116,
+      "response_ms": 0
+    },
+    "/assets/img/atlas/valley.webp?v=1795372073": {
+      "status": 200,
+      "bytes": 396852,
+      "response_ms": 15
+    },
+    "/assets/img/atlas/workshop-480.webp?v=1795372386": {
+      "status": 200,
+      "bytes": 38204,
+      "response_ms": 16
+    },
+    "/assets/img/atlas/workshop-960.webp?v=1795372386": {
+      "status": 200,
+      "bytes": 137198,
+      "response_ms": 15
+    },
+    "/assets/img/atlas/workshop.webp?v=1795372387": {
+      "status": 200,
+      "bytes": 297652,
+      "response_ms": 0
+    },
+    "/assets/img/krai/favicon-180.png?v=1788592682": {
+      "status": 200,
+      "bytes": 49803,
+      "response_ms": 16
+    },
+    "/assets/img/krai/favicon-192.png?v=1788592682": {
+      "status": 200,
+      "bytes": 55110,
+      "response_ms": 0
+    },
+    "/assets/img/krai/favicon-32.png?v=1788592682": {
+      "status": 200,
+      "bytes": 2889,
+      "response_ms": 31
+    },
+    "/assets/img/krai/favicon-512.png?v=1788592683": {
+      "status": 200,
+      "bytes": 314677,
+      "response_ms": 16
+    },
+    "/assets/img/krai/games/dayz-480.webp?v=1790611707": {
+      "status": 200,
+      "bytes": 14888,
+      "response_ms": 0
+    },
+    "/assets/img/krai/games/dayz-960.webp?v=1790611707": {
+      "status": 200,
+      "bytes": 51758,
+      "response_ms": 16
+    },
+    "/assets/img/krai/games/dayz.webp?v=1790611708": {
+      "status": 200,
+      "bytes": 145402,
+      "response_ms": 15
+    },
+    "/assets/img/krai/games/gmod-480.webp?v=1790611707": {
+      "status": 200,
+      "bytes": 20826,
+      "response_ms": 31
+    },
+    "/assets/img/krai/games/gmod-960.webp?v=1790611707": {
+      "status": 200,
+      "bytes": 69444,
+      "response_ms": 32
+    },
+    "/assets/img/krai/games/gmod.webp?v=1790611707": {
+      "status": 200,
+      "bytes": 190848,
+      "response_ms": 15
+    },
+    "/assets/img/krai/games/logos/krai-crest-192.webp?v=1790612546": {
+      "status": 200,
+      "bytes": 11496,
+      "response_ms": 0
+    },
+    "/assets/img/krai/games/minecraft-480.webp?v=1790611707": {
+      "status": 200,
+      "bytes": 24562,
+      "response_ms": 16
+    },
+    "/assets/img/krai/games/minecraft-960.webp?v=1790611707": {
+      "status": 200,
+      "bytes": 84268,
+      "response_ms": 31
+    },
+    "/assets/img/krai/games/minecraft.webp?v=1790611707": {
+      "status": 200,
+      "bytes": 226252,
+      "response_ms": 16
+    },
+    "/assets/img/krai/games/rust-480.webp?v=1790611707": {
+      "status": 200,
+      "bytes": 15374,
+      "response_ms": 0
+    },
+    "/assets/img/krai/games/rust-960.webp?v=1790611707": {
+      "status": 200,
+      "bytes": 52576,
+      "response_ms": 15
+    },
+    "/assets/img/krai/games/rust.webp?v=1790611707": {
+      "status": 200,
+      "bytes": 147936,
+      "response_ms": 0
+    },
+    "/assets/img/krai/modes/anarchy-economy-480.webp?v=1792638601": {
+      "status": 200,
+      "bytes": 31478,
+      "response_ms": 16
+    },
+    "/assets/img/krai/modes/anarchy-economy-960.webp?v=1792638601": {
+      "status": 200,
+      "bytes": 91620,
+      "response_ms": 0
+    },
+    "/assets/img/krai/modes/anarchy-economy.webp?v=1788698960": {
+      "status": 200,
+      "bytes": 155238,
+      "response_ms": 0
+    },
+    "/assets/img/krai/modes/dayz-stalker-rp-480.webp?v=1790004281": {
+      "status": 200,
+      "bytes": 20706,
+      "response_ms": 31
+    },
+    "/assets/img/krai/modes/dayz-stalker-rp-960.webp?v=1790004282": {
+      "status": 200,
+      "bytes": 76912,
+      "response_ms": 32
+    },
+    "/assets/img/krai/modes/dayz-stalker-rp.webp?v=1790004160": {
+      "status": 200,
+      "bytes": 190522,
+      "response_ms": 0
+    },
+    "/assets/img/krai/modes/dayz-vanilla-480.webp?v=1790004651": {
+      "status": 200,
+      "bytes": 15332,
+      "response_ms": 15
+    },
+    "/assets/img/krai/modes/dayz-vanilla-960.webp?v=1790004651": {
+      "status": 200,
+      "bytes": 50924,
+      "response_ms": 0
+    },
+    "/assets/img/krai/modes/dayz-vanilla.webp?v=1790004651": {
+      "status": 200,
+      "bytes": 121218,
+      "response_ms": 16
+    },
+    "/assets/img/krai/modes/editorial/rust-core-480.webp?v=1792638601": {
+      "status": 200,
+      "bytes": 22524,
+      "response_ms": 0
+    },
+    "/assets/img/krai/modes/editorial/rust-core-960.webp?v=1792638601": {
+      "status": 200,
+      "bytes": 72936,
+      "response_ms": 15
+    },
+    "/assets/img/krai/modes/editorial/rust-core.webp?v=1790443344": {
+      "status": 200,
+      "bytes": 159444,
+      "response_ms": 16
+    },
+    "/assets/img/krai/modes/gmod-darkrp-480.webp?v=1790004282": {
+      "status": 200,
+      "bytes": 18654,
+      "response_ms": 16
+    },
+    "/assets/img/krai/modes/gmod-darkrp-960.webp?v=1790004282": {
+      "status": 200,
+      "bytes": 56272,
+      "response_ms": 0
+    },
+    "/assets/img/krai/modes/gmod-darkrp.webp?v=1790004161": {
+      "status": 200,
+      "bytes": 125358,
+      "response_ms": 15
+    },
+    "/assets/img/krai/modes/home-picker/anarchy-plus-480.webp?v=1790608631": {
+      "status": 200,
+      "bytes": 14842,
+      "response_ms": 16
+    },
+    "/assets/img/krai/modes/home-picker/anarchy-plus-960.webp?v=1790608633": {
+      "status": 200,
+      "bytes": 55202,
+      "response_ms": 16
+    },
+    "/assets/img/krai/modes/home-picker/anarchy-plus.webp?v=1790607908": {
+      "status": 200,
+      "bytes": 161696,
+      "response_ms": 15
+    },
+    "/assets/img/krai/modes/home-picker/core-x2-480.webp?v=1790608639": {
+      "status": 200,
+      "bytes": 17712,
+      "response_ms": 16
+    },
+    "/assets/img/krai/modes/home-picker/core-x2-960.webp?v=1790608640": {
+      "status": 200,
+      "bytes": 67428,
+      "response_ms": 0
+    },
+    "/assets/img/krai/modes/home-picker/core-x2.webp?v=1790607913": {
+      "status": 200,
+      "bytes": 201922,
+      "response_ms": 15
+    },
+    "/assets/img/krai/modes/home-picker/darkrp-480.webp?v=1790608644": {
+      "status": 200,
+      "bytes": 16656,
+      "response_ms": 32
+    },
+    "/assets/img/krai/modes/home-picker/darkrp-960.webp?v=1790608645": {
+      "status": 200,
+      "bytes": 60800,
+      "response_ms": 15
+    },
+    "/assets/img/krai/modes/home-picker/darkrp.webp?v=1790607915": {
+      "status": 200,
+      "bytes": 175726,
+      "response_ms": 16
+    },
+    "/assets/img/krai/modes/home-picker/frontier-plus-480.webp?v=1790608637": {
+      "status": 200,
+      "bytes": 17702,
+      "response_ms": 16
+    },
+    "/assets/img/krai/modes/home-picker/frontier-plus-960.webp?v=1790608638": {
+      "status": 200,
+      "bytes": 71384,
+      "response_ms": 0
+    },
+    "/assets/img/krai/modes/home-picker/frontier-plus.webp?v=1790607911": {
+      "status": 200,
+      "bytes": 221482,
+      "response_ms": 15
+    },
+    "/assets/img/krai/modes/home-picker/rush-x10-480.webp?v=1790608641": {
+      "status": 200,
+      "bytes": 16070,
+      "response_ms": 0
+    },
+    "/assets/img/krai/modes/home-picker/rush-x10-960.webp?v=1790608643": {
+      "status": 200,
+      "bytes": 60428,
+      "response_ms": 16
+    },
+    "/assets/img/krai/modes/home-picker/rush-x10.webp?v=1790607914": {
+      "status": 200,
+      "bytes": 179794,
+      "response_ms": 0
+    },
+    "/assets/img/krai/modes/home-picker/smp-plus-480.webp?v=1790608629": {
+      "status": 200,
+      "bytes": 16420,
+      "response_ms": 15
+    },
+    "/assets/img/krai/modes/home-picker/smp-plus-960.webp?v=1790608630": {
+      "status": 200,
+      "bytes": 57860,
+      "response_ms": 0
+    },
+    "/assets/img/krai/modes/home-picker/smp-plus.webp?v=1790607907": {
+      "status": 200,
+      "bytes": 161552,
+      "response_ms": 16
+    },
+    "/assets/img/krai/modes/home-picker/stalker-rp-480.webp?v=1790608634": {
+      "status": 200,
+      "bytes": 17392,
+      "response_ms": 0
+    },
+    "/assets/img/krai/modes/home-picker/stalker-rp-960.webp?v=1790608635": {
+      "status": 200,
+      "bytes": 65346,
+      "response_ms": 31
+    },
+    "/assets/img/krai/modes/home-picker/stalker-rp.webp?v=1790607910": {
+      "status": 200,
+      "bytes": 193570,
+      "response_ms": 16
+    },
+    "/assets/img/krai/modes/minecraft-anarchy-plus-480.webp?v=1790004281": {
+      "status": 200,
+      "bytes": 20164,
+      "response_ms": 0
+    },
+    "/assets/img/krai/modes/minecraft-anarchy-plus-960.webp?v=1790004281": {
+      "status": 200,
+      "bytes": 57364,
+      "response_ms": 16
+    },
+    "/assets/img/krai/modes/minecraft-anarchy-plus.webp?v=1790004160": {
+      "status": 200,
+      "bytes": 115462,
+      "response_ms": 15
+    },
+    "/assets/img/krai/modes/minecraft-survival-plus-480.webp?v=1790004282": {
+      "status": 200,
+      "bytes": 31676,
+      "response_ms": 16
+    },
+    "/assets/img/krai/modes/minecraft-survival-plus-960.webp?v=1790004282": {
+      "status": 200,
+      "bytes": 100124,
+      "response_ms": 15
+    },
+    "/assets/img/krai/modes/minecraft-survival-plus.webp?v=1790004160": {
+      "status": 200,
+      "bytes": 219802,
+      "response_ms": 0
+    },
+    "/assets/img/krai/modes/rust-x10-plus-480.webp?v=1790004282": {
+      "status": 200,
+      "bytes": 22420,
+      "response_ms": 16
+    },
+    "/assets/img/krai/modes/rust-x10-plus-960.webp?v=1790004282": {
+      "status": 200,
+      "bytes": 74896,
+      "response_ms": 0
+    },
+    "/assets/img/krai/modes/rust-x10-plus.webp?v=1790004160": {
+      "status": 200,
+      "bytes": 172360,
+      "response_ms": 0
+    },
+    "/assets/img/krai/modes/rust-x2-vanilla-480.webp?v=1790004282": {
+      "status": 200,
+      "bytes": 17680,
+      "response_ms": 16
+    },
+    "/assets/img/krai/modes/rust-x2-vanilla-960.webp?v=1790004282": {
+      "status": 200,
+      "bytes": 61704,
+      "response_ms": 0
+    },
+    "/assets/img/krai/modes/rust-x2-vanilla.webp?v=1790004160": {
+      "status": 200,
+      "bytes": 152740,
+      "response_ms": 31
+    },
+    "/assets/img/krai/modes/survival-plus/survival-community-480.webp?v=1792638600": {
+      "status": 200,
+      "bytes": 46506,
+      "response_ms": 31
+    },
+    "/assets/img/krai/modes/survival-plus/survival-community-960.webp?v=1792638600": {
+      "status": 200,
+      "bytes": 144344,
+      "response_ms": 16
+    },
+    "/assets/img/krai/modes/survival-plus/survival-community.webp?v=1789904807": {
+      "status": 200,
+      "bytes": 287044,
+      "response_ms": 0
+    },
+    "/assets/img/krai/network-hero-640.webp?v=1790020863": {
+      "status": 200,
+      "bytes": 27008,
+      "response_ms": 0
+    },
+    "/assets/img/krai/network-hero.webp?v=1790004159": {
+      "status": 200,
+      "bytes": 161860,
+      "response_ms": 15
+    },
+    "/assets/img/krai/news/krai-network-update-480.webp?v=1792638601": {
+      "status": 200,
+      "bytes": 30740,
+      "response_ms": 0
+    },
+    "/assets/img/krai/news/krai-network-update-960.webp?v=1792638601": {
+      "status": 200,
+      "bytes": 103116,
+      "response_ms": 16
+    },
+    "/assets/img/krai/news/krai-network-update.webp?v=1790648435": {
+      "status": 200,
+      "bytes": 255672,
+      "response_ms": 0
+    },
+    "/assets/img/krai/partners/krai-partner-mark-v2.webp?v=1790629284": {
+      "status": 200,
+      "bytes": 4916,
+      "response_ms": 16
+    },
+    "/assets/img/krai/partners/partners-hero-960.webp?v=1790618136": {
+      "status": 200,
+      "bytes": 37040,
+      "response_ms": 15
+    },
+    "/assets/img/krai/partners/partners-hero.webp?v=1790618136": {
+      "status": 200,
+      "bytes": 118642,
+      "response_ms": 32
+    },
+    "/assets/img/krai/partners/tier-scene-bronze-mobile-v2.webp?v=1790629283": {
+      "status": 200,
+      "bytes": 6780,
+      "response_ms": 0
+    },
+    "/assets/img/krai/partners/tier-scene-bronze-v2.webp?v=1790629283": {
+      "status": 200,
+      "bytes": 16906,
+      "response_ms": 16
+    },
+    "/assets/img/krai/partners/tier-scene-diamond-mobile-v2.webp?v=1790629283": {
+      "status": 200,
+      "bytes": 7816,
+      "response_ms": 0
+    },
+    "/assets/img/krai/partners/tier-scene-diamond-v2.webp?v=1790629283": {
+      "status": 200,
+      "bytes": 19182,
+      "response_ms": 15
+    },
+    "/assets/img/krai/partners/tier-scene-gold-mobile-v2.webp?v=1790629283": {
+      "status": 200,
+      "bytes": 7156,
+      "response_ms": 0
+    },
+    "/assets/img/krai/partners/tier-scene-gold-v2.webp?v=1790629283": {
+      "status": 200,
+      "bytes": 17486,
+      "response_ms": 16
+    },
+    "/assets/img/krai/partners/tier-scene-silver-mobile-v2.webp?v=1790629283": {
+      "status": 200,
+      "bytes": 6526,
+      "response_ms": 16
+    },
+    "/assets/img/krai/partners/tier-scene-silver-v2.webp?v=1790629283": {
+      "status": 200,
+      "bytes": 16824,
+      "response_ms": 0
+    },
+    "/assets/img/krai/partners/ugc-avatar-controller.webp?v=1790618814": {
+      "status": 200,
+      "bytes": 28810,
+      "response_ms": 15
+    },
+    "/assets/img/krai/partners/ugc-banner-640.webp?v=1790618136": {
+      "status": 200,
+      "bytes": 20204,
+      "response_ms": 0
+    },
+    "/assets/img/krai/partners/ugc-banner.webp?v=1790618136": {
+      "status": 200,
+      "bytes": 50432,
+      "response_ms": 16
+    },
+    "/assets/img/krai/servers/arma-reforger-480.webp?v=1790434456": {
+      "status": 200,
+      "bytes": 19576,
+      "response_ms": 0
+    },
+    "/assets/img/krai/servers/arma-reforger-960.webp?v=1790434457": {
+      "status": 200,
+      "bytes": 70496,
+      "response_ms": 16
+    },
+    "/assets/img/krai/servers/arma-reforger.webp?v=1790434457": {
+      "status": 200,
+      "bytes": 159512,
+      "response_ms": 0
+    },
+    "/assets/img/news/night-of-lanterns-20261102/lantern-divider.webp": {
+      "status": 200,
+      "bytes": 132032,
+      "response_ms": 15
+    },
+    "/assets/img/news/night-of-lanterns-20261102/release-banner.webp": {
+      "status": 200,
+      "bytes": 237516,
+      "response_ms": 16
+    },
+    "/assets/img/news/night-of-lanterns-20261102/season-banner-480.webp?v=1793586713": {
+      "status": 200,
+      "bytes": 36046,
+      "response_ms": 0
+    },
+    "/assets/img/news/night-of-lanterns-20261102/season-banner-960.webp?v=1793586713": {
+      "status": 200,
+      "bytes": 108844,
+      "response_ms": 15
+    },
+    "/assets/img/news/night-of-lanterns-20261102/season-banner.webp?v=1793586714": {
+      "status": 200,
+      "bytes": 344160,
+      "response_ms": 0
+    },
+    "/assets/img/opportunities/modder-480.webp?v=1790439794": {
+      "status": 200,
+      "bytes": 15974,
+      "response_ms": 32
+    },
+    "/assets/img/opportunities/modder-960.webp?v=1790439794": {
+      "status": 200,
+      "bytes": 41578,
+      "response_ms": 0
+    },
+    "/assets/img/opportunities/modder.webp?v=1790437342": {
+      "status": 200,
+      "bytes": 84166,
+      "response_ms": 15
+    },
+    "/assets/img/remaster/guide-arrival-480.webp?v=1792638597": {
+      "status": 200,
+      "bytes": 35272,
+      "response_ms": 0
+    },
+    "/assets/img/remaster/guide-arrival-960.webp?v=1792638597": {
+      "status": 200,
+      "bytes": 115102,
+      "response_ms": 32
+    },
+    "/assets/img/remaster/guide-arrival.webp?v=1792638597": {
+      "status": 200,
+      "bytes": 220840,
+      "response_ms": 31
+    },
+    "/assets/img/remaster/world-builder-480.webp?v=1792638598": {
+      "status": 200,
+      "bytes": 37708,
+      "response_ms": 0
+    },
+    "/assets/img/remaster/world-builder-960.webp?v=1792638598": {
+      "status": 200,
+      "bytes": 114018,
+      "response_ms": 15
+    },
+    "/assets/img/remaster/world-builder.webp?v=1792638598": {
+      "status": 200,
+      "bytes": 218432,
+      "response_ms": 0
+    },
+    "/assets/js/remaster.js?v=1795373709": {
+      "status": 200,
+      "bytes": 10016,
+      "response_ms": 16
+    },
+    "/favicon.ico?v=1792637179": {
+      "status": 200,
+      "bytes": 2911,
+      "response_ms": 0
+    },
+    "/site.webmanifest?v=1788592697": {
+      "status": 200,
+      "bytes": 505,
+      "response_ms": 0
+    },
+    "/assets/img/krai/hero-space-v2.webp": {
+      "status": 200,
+      "bytes": 19304,
+      "response_ms": 16
+    }
+  }
+}

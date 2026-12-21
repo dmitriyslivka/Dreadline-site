@@ -1,0 +1,30 @@
+
+> check:static
+> node tests/static-check.mjs
+
+{
+  "result": "PASS",
+  "phpLinted": 156,
+  "requiredAssetsChecked": 26,
+  "lazyChunks": 2,
+  "mobileBreakpoints": {
+    "remaster.css": [
+      600,
+      360
+    ],
+    "remaster-pages.css": [
+      760,
+      420,
+      500
+    ]
+  },
+  "skippedDirectories": [
+    ".git",
+    ".claude",
+    ".codex",
+    ".cursor",
+    "node_modules",
+    "storage"
+  ],
+  "scope": "Local source, PHP syntax, route and build-asset presence checks; no browser or live-service assertions."
+}

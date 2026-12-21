@@ -1,0 +1,31 @@
+{
+  "checkedAtUtc": "2026-10-22T03:02:52.8296323Z",
+  "stopResult": "PASS both scoped ports closed",
+  "startResult": "PASS homepage HTTP200",
+  "databasePreserved": true,
+  "semanticTablesCompared": 8,
+  "beforeProcesses": [
+    {
+      "port": 8088,
+      "pid": 35180,
+      "commandLine": "\"C:\\Users\\warga\\AppData\\Local\\Microsoft\\WinGet\\Packages\\PHP.PHP.8.4_Microsoft.Winget.Source_8wekyb3d8bbwe\\php.exe\" -S 127.0.0.1:8088 -t \"C:\\Разработки\\03-Сайты\\KRAI Network Remaster\\public\" \"C:\\Разработки\\03-Сайты\\KRAI Network Remaster\\tools\\dev-router.php\""
+    },
+    {
+      "port": 3398,
+      "pid": 23432,
+      "commandLine": "\"C:\\Разработки\\03-Сайты\\KRAI MC Site\\tools\\db\\mariadb-11.4.5-winx64\\bin\\mysqld.exe\" --no-defaults --basedir=\"C:\\Разработки\\03-Сайты\\KRAI MC Site\\tools\\db\\mariadb-11.4.5-winx64\" --datadir=\"C:\\Разработки\\03-Сайты\\KRAI Network Remaster\\storage\\database\" --port=3398 --bind-address=127.0.0.1 --skip-name-resolve --pid-file=\"C:\\Разработки\\03-Сайты\\KRAI Network Remaster\\storage\\local-runtime\\database.pid\" --log-error=\"C:\\Разработки\\03-Сайты\\KRAI Network Remaster\\storage\\local-runtime\\database.log\""
+    }
+  ],
+  "afterProcesses": [
+    {
+      "port": 8088,
+      "pid": 5244,
+      "commandLine": "\"C:\\Users\\warga\\AppData\\Local\\Microsoft\\WinGet\\Packages\\PHP.PHP.8.4_Microsoft.Winget.Source_8wekyb3d8bbwe\\php.exe\" -S 127.0.0.1:8088 -t \"C:\\Разработки\\03-Сайты\\KRAI Network Remaster\\public\" \"C:\\Разработки\\03-Сайты\\KRAI Network Remaster\\tools\\dev-router.php\""
+    },
+    {
+      "port": 3398,
+      "pid": 8876,
+      "commandLine": "\"C:\\Разработки\\03-Сайты\\KRAI MC Site\\tools\\db\\mariadb-11.4.5-winx64\\bin\\mysqld.exe\" --no-defaults --basedir=\"C:\\Разработки\\03-Сайты\\KRAI MC Site\\tools\\db\\mariadb-11.4.5-winx64\" --datadir=\"C:\\Разработки\\03-Сайты\\KRAI Network Remaster\\storage\\database\" --port=3398 --bind-address=127.0.0.1 --skip-name-resolve --pid-file=\"C:\\Разработки\\03-Сайты\\KRAI Network Remaster\\storage\\local-runtime\\database.pid\" --log-error=\"C:\\Разработки\\03-Сайты\\KRAI Network Remaster\\storage\\local-runtime\\database.log\""
+    }
+  ]
+}

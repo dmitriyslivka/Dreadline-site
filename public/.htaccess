@@ -1,0 +1,40 @@
+# KRAI access hardening, 2026-11-01. Public sitemap/robots remain available.
+Options -Indexes -MultiViews
+
+DirectoryIndex index.php
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    # Deny internal paths before the front-controller rewrite.
+    RewriteRule ^(?:public/)?(?:app|bin|config|database|resources|storage|tests|tools|docs|design-system|vendor|node_modules|rp\.krai\.network)(?:/|$) - [F,L,NC]
+    RewriteRule (^|/)\.(?!well-known(?:/|$)) - [F,L,NC]
+    RewriteRule ^(?:public/)?design-preview[^/]*\.(?:html?|php)$ - [F,L,NC]
+    RewriteRule ^(?:public/)?assets/.*\.(?:php[0-9]*|phtml|phar)(?:[./~]|$) - [F,L,NC]
+    RewriteRule ^(?:composer\.(?:json|lock)|package(?:-lock)?\.json|php\.ini)$ - [F,L,NC]
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^ index.php [L,QSA]
+</IfModule>
+
+<IfModule mod_mime.c>
+    AddType image/avif .avif
+</IfModule>
+
+<IfModule mod_headers.c>
+    <FilesMatch "\.(?:css|js|avif|webp|png|jpg|jpeg|svg|ico|woff2)$">
+        Header set Cache-Control "public, max-age=31536000, immutable"
+    </FilesMatch>
+</IfModule>
+
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/plain text/css application/javascript application/json application/xml image/svg+xml
+</IfModule>
+
+<FilesMatch "(?i)(?:^\.|^design-preview[^/]*\.(?:html?|php)$|^(?:composer\.(?:json|lock)|package(?:-lock)?\.json|php\.ini)$|\.(?:ini|log|sql(?:\.gz)?|sqlite[0-9]*|bak|backup|old|orig|save|sw[op]|zip|tar|tgz|gz|7z|md)$)">
+    Require all denied
+</FilesMatch>
+
+# Only the front controller is an executable public PHP entry point.
+<FilesMatch "(?i)^(?!index\.php$).*\.(?:php[0-9]*|phtml|phar)(?:[.~]|$)">
+    Require all denied
+</FilesMatch>

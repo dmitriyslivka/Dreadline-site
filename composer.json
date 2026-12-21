@@ -1,0 +1,22 @@
+{
+    "name": "krai-network/engine",
+    "description": "Fast independent website engine for KRAI NETWORK",
+    "type": "project",
+    "license": "proprietary",
+    "require": {
+        "php": ">=8.2",
+        "ext-curl": "*",
+        "ext-json": "*",
+        "ext-mbstring": "*",
+        "ext-openssl": "*",
+        "ext-pdo": "*"
+    },
+    "scripts": {
+        "install-db": "php bin/install.php",
+        "health": "php bin/health-check.php",
+        "lint": "find app config public resources bin -name '*.php' -print0 | xargs -0 -n1 php -l"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}

@@ -1,0 +1,58 @@
+
+> check:weight
+> node tools/check-weight.mjs
+
+{
+  "result": "PASS",
+  "scope": "Build-asset gzip budgets; excludes HTML, images, fonts, server/network behavior and Core Web Vitals.",
+  "compression": "gzip level 9; separate compressed files are summed for lazy chunks",
+  "budgets": [
+    {
+      "name": "Remaster CSS",
+      "gzipBytes": 19071,
+      "gzipKiB": 18.62,
+      "limitKiB": 24,
+      "passed": true,
+      "assets": [
+        {
+          "file": "public/assets/css/remaster.min.css",
+          "rawBytes": 91897,
+          "gzipBytes": 19071
+        }
+      ]
+    },
+    {
+      "name": "Main public JavaScript",
+      "gzipBytes": 3577,
+      "gzipKiB": 3.49,
+      "limitKiB": 8,
+      "passed": true,
+      "assets": [
+        {
+          "file": "public/assets/js/remaster.js",
+          "rawBytes": 9962,
+          "gzipBytes": 3577
+        }
+      ]
+    },
+    {
+      "name": "Optional public JavaScript (globe and seasonal effects)",
+      "gzipBytes": 22272,
+      "gzipKiB": 21.75,
+      "limitKiB": 30,
+      "passed": true,
+      "assets": [
+        {
+          "file": "public/assets/js/remaster-chunks/remaster-season-K7HJR2YN.js",
+          "rawBytes": 2232,
+          "gzipBytes": 1174
+        },
+        {
+          "file": "public/assets/js/remaster-chunks/remaster-sphere-4WICWCHS.js",
+          "rawBytes": 45301,
+          "gzipBytes": 21098
+        }
+      ]
+    }
+  ]
+}
